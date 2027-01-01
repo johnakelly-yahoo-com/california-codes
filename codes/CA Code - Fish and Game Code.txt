@@ -5,7 +5,7 @@
 
 Source: Official California Legislative Information
         https://downloads.leginfo.legislature.ca.gov/
-Last Updated by State of California: October 02, 2026
+Last Updated by State of California: December 05, 2026
 
 
 ======================================================================
@@ -88,6 +88,43 @@ The masculine gender includes the feminine and the neuter.
 “Spouse” includes “registered domestic partner,” as required by Section 297.5 of the Family Code.
 
 (History: Added by Stats. 2016, Ch. 50, Sec. 41.   (SB 1005)   Effective January 1, 2017.)
+-------------------------------------------
+
+9.4.
+
+(a) (1) Any provision that prohibits discrimination on the basis of sex, discrimination on the basis of gender, or similar discrimination shall also be interpreted as prohibiting sex discrimination, as defined in this section.
+
+(2) In case of a conflict between the provisions of this section and other provisions of this code that set forth the scope of sex discrimination, gender discrimination, or similar discrimination, the provisions
+ that would result in greater protections of individuals based on sex, gender, or similar discrimination shall prevail.
+
+(3) This section shall not be construed to impair or diminish any other civil rights protection that is broader in scope.
+
+(b) For purposes of this section, the following definitions shall apply:
+
+(1) “Discrimination” includes, but is not limited to, harassment.
+
+(2) “Pregnancy or related medical conditions” includes, but is not limited to, childbirth, abortion, lactation, miscarriage, fertility, and contraception.
+
+(3) “Sex discrimination” includes, but is not limited to,
+ discrimination based on any of the following actual or perceived characteristics or actions:
+
+(A) Assigned sex or gender category, including female, male, or nonbinary.
+
+(B) Degree of conformity to sex or gender stereotypes.
+
+(C) Gender, including gender identity, gender expression, and access to, and use of, gender affirming care and other related health care.
+
+(D) Pregnancy or related medical conditions.
+
+(E) Decisionmaking, access to care, or potential or actual use of a drug, device, product, or service relating to pregnancy or related medical conditions.
+
+(F) Sexual orientation.
+
+(G) Variations in sex characteristics, including intersex traits or differences in sex development.
+
+(c) This section reflects the existing protections of Sections 1, 1.1, 7, and 8 of Article I of the California Constitution recognizing the individual rights to pursue and obtain safety, happiness, and privacy, ensuring equal protection of the laws, protecting the ability to enter or pursue a business, profession, vocation, or employment, and protecting an individual’s reproductive freedom. This section shall be liberally construed to effectuate the purposes of these constitutional protections.
+
+(History: Added by Stats. 2026, Ch. 952, Sec. 14.   (AB 2563)   Effective January 1, 2027.)
 -------------------------------------------
 
 10.
@@ -2877,7 +2914,7 @@ Licenses of each class shall be uniquely numbered. Every license shall contain i
 
 1052.
 
-It is unlawful for any person to do any of the following:
+Except as authorized pursuant to Section 1054.6, it is unlawful for any person to do any of the following:
 
 (a) Transfer any license, tag, stamp, permit, application, or reservation.
 
@@ -2891,7 +2928,31 @@ It is unlawful for any person to do any of the following:
 
 (f) Alter, mutilate, deface, duplicate, or counterfeit any license, tag, permit, permit application form, band, or seal, or entries thereon, to evade the provisions of this code, or any regulations adopted pursuant thereto.
 
-(History: Amended by Stats. 2007, Ch. 285, Sec. 14.   Effective January 1, 2008.)
+(g) This section shall remain in effect only until January 1, 2033, and as of that date is repealed.
+
+(History: Amended by Stats. 2026, Ch. 589, Sec. 1.   (AB 2207)   Effective January 1, 2027.   Repealed as of January 1, 2033, by its own provisions.   See later operative version added by Sec. 2 of Stats. 2026, Ch. 589.)
+-------------------------------------------
+
+1052.
+
+It is unlawful for any person to do any of the following:
+
+(a) Transfer any license, tag, stamp, permit, application, or reservation.
+
+(b) Use or possess any license, tag, stamp, permit, application, or reservation that was not lawfully issued to the user or possessor thereof or that was obtained by fraud, deceit, or the use of a fake or counterfeit application form.
+
+(c) Use or possess any fake or counterfeit license, tag, stamp, permit, permit application form, band, or seal, made or used for the purpose of evading any of the provisions of this code, or regulations adopted pursuant
+ thereto.
+
+(d) Predate, fail to date, or alter any date of any license, tag, or permit.
+
+(e) Postdate the date of application or the date of issuance of the license, tag, or permit. This subdivision does not apply to the date that a license, tag, or permit is valid.
+
+(f) Alter, mutilate, deface, duplicate, or counterfeit any license, tag, permit, permit application form, band, or seal, or entries thereon, to evade the provisions of this code, or any regulations adopted pursuant thereto.
+
+(g) This section shall go into effect on January 1, 2033.
+
+(History: Repealed (in Sec. 1) and added by Stats. 2026, Ch. 589, Sec. 2.   (AB 2207)   Effective January 1, 2027.   Operative January 1, 2033, by its own provisions.)
 -------------------------------------------
 
 1052.5.
@@ -2952,6 +3013,33 @@ Every person while engaged in taking any bird, mammal, fish, amphibian, or repti
 The department may issue and shall collect payment for any entitlement, document, or authorization for which a fee is authorized pursuant to this code.
 
 (History: Amended by Stats. 1992, Ch. 1370, Sec. 5.   Effective October 27, 1992.)
+-------------------------------------------
+
+1054.6.
+
+(a) Notwithstanding Section 1052, the commission shall establish a hunting tag transfer program that authorizes a person to transfer a tag, subject to the following conditions:
+
+(1) The person transfers a tag issued to them pursuant to Section 331, 332, 4332, 4751, or 4902.
+
+(2) The person is the parent, legal guardian, or grandparent of the person to whom the tag is transferred.
+
+(3) On the date of the transfer, the transferee is 17 years of age or younger, possesses a valid hunting license, and is otherwise eligible to obtain the applicable
+ tag.
+
+(4) The transferee is accompanied during the take authorized by the applicable tag by their parent, legal guardian, or grandparent, or any combination of those persons.
+
+(5) If the tag was obtained pursuant to a modified-preference point drawing, as defined in the commission’s regulations, a transferee shall not lose any preference points for the particular species as a result of the transfer of the tag pursuant to the program. The transferor shall not receive any reinstatement of preference points lost as a result of drawing a tag.
+
+(6) For a tag for a particular species that may only be drawn once, a person may transfer that tag to a transferee. The ineligibility to draw another tag for that particular species shall apply
+ to the transferor and not to the transferee.
+
+(b) The department shall collect a fee from the transferor to cover the reasonable cost of transferring a tag pursuant to this section and shall deposit the revenues from the fee into the Big Game Management Account created pursuant to Section 3953.
+
+(c) The commission shall adopt regulations to implement this section.
+
+(d) This section shall remain in effect only until January 1, 2033, and as of that date is repealed.
+
+(History: Added by Stats. 2026, Ch. 589, Sec. 3.   (AB 2207)   Effective January 1, 2027.   Repealed as of January 1, 2033, by its own provisions.)
 -------------------------------------------
 
 1054.8.
@@ -3440,7 +3528,7 @@ For the purposes of this chapter, the Members of the Legislature shall constitut
 
 
 
-  ARTICLE 3. Powers and Purposes [1345. - 1356.]
+  ARTICLE 3. Powers and Purposes [1345. - 1357.]
 
 1345.
 
@@ -3618,6 +3706,18 @@ The net proceeds of the sale or other disposition of real property used as a fis
 The board, when it prioritizes the use of available funds for proposed acquisitions, with regard to the priority of a proposal to acquire forestland, may consider and take into account the potential of that proposed acquisition to beneficially reduce or sequester greenhouse gas emissions. The board may use policies, protocols, or other relevant information developed by the California Climate Action Registry as a basis for determining a project’s potential to reduce or sequester greenhouse gas emissions.
 
 (History: Added by Stats. 2006, Ch. 469, Sec. 1.   Effective January 1, 2007.)
+-------------------------------------------
+
+1357.
+
+(a) The board may award regional landscape grants to regional entities to implement regional priority strategies developed pursuant to Section 4208.1 of the Public Resources Code.
+
+(b) Before the issuance of regional landscape grants pursuant to subdivision (a), the board, in collaboration with the Wildfire and Forest Resilience Task Force, shall establish guidelines for funding regional landscape grants pursuant to subdivision (a) to contribute to the achievement of the goals of California’s Wildfire and Forest Resilience Action Plan issued in January 2021, and any subsequent updates to that plan developed pursuant to Section 4771 of the Public Resources Code. Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the
+ Government Code shall not apply to the development and adoption of guidelines used for funding these grants.
+
+(c) For purposes of this section, “regional entity” has the same meaning as defined in Section 4208 of the Public Resources Code.
+
+(History: Added by Stats. 2026, Ch. 768, Sec. 2.   (AB 2513)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -4593,6 +4693,27 @@ Lands, or lands and water, acquired for public shooting grounds, state marine (e
 (History: Amended by Stats. 2000, Ch. 385, Sec. 2.   Effective January 1, 2001.)
 -------------------------------------------
 
+1528.5.
+
+(a) All revenues generated from the sale of waterfowl hunting reservation applications and daily and season-long entry passes from Type A and Type B Wildlife Areas, as defined under the commission’s regulations, shall be deposited into the Waterfowl Management Areas Operations and Maintenance Fund that is hereby created in the State Treasury to permit separate accountability. Upon appropriation by the Legislature, moneys in the fund shall be expended by the department for both of the following purposes:
+
+(1) Operation and maintenance of Type A and Type B Wildlife Areas.
+
+(2) Reasonable administrative costs directly related to the public hunting programs for Type A and Type B Wildlife
+ Areas.
+
+(b) The funds in the Waterfowl Management Areas Operations and Maintenance Fund shall augment, and shall not replace, current spending levels for the operation and maintenance of Type A and Type B Wildlife Areas.
+
+(c) (1) On or before October 1, 2033, the department shall prepare and submit a report to the appropriate policy and budget committees of the Legislature. The report shall include, but is not limited to, detailed information on annual department expenditure on the operations and maintenance and administration of, and other hunting or public use program-related activities on, department-managed lands for fiscal years 2026–27 to 2031–32, inclusive, including detailed revenue sources for and expenditures from the Waterfowl Management Areas Operations and Maintenance Fund, as applicable, and any other revenue sources, including agricultural
+ leases. Expenditures shall be provided by location. 
+
+(2) For purposes of the report described in paragraph (1), data collection efforts shall avoid duplication and data collected for other purposes shall be used to the extent feasible.
+
+(3) A report submitted pursuant to paragraph (1) shall be submitted in compliance with Section 9795 of the Government Code.
+
+(History: Added by Stats. 2026, Ch. 913, Sec. 1.   (AB 1987)   Effective January 1, 2027.)
+-------------------------------------------
+
 1529.
 
 The output of any state game farm shall be distributed on public lands or where the department determines that the output will receive adequate protection and be most likely to thrive and multiply.
@@ -5167,7 +5288,7 @@ CHAPTER 6.5. Habitat Restoration and Enhancement Act [1650. - 1657.]
 
 This chapter shall be known, and may be cited, as the Habitat Restoration and Enhancement Act.
 
-(History: Added by Stats. 2014, Ch. 604, Sec. 2.   (AB 2193)   Effective January 1, 2015.   Repealed as of January 1, 2027, pursuant to Section 1657.)
+(History: Added by Stats. 2014, Ch. 604, Sec. 2.   (AB 2193)   Effective January 1, 2015.   Repealed as of January 1, 2032, pursuant to Section 1657.)
 -------------------------------------------
 
 1651.
@@ -5176,120 +5297,154 @@ As used in this chapter:
 
 (a) “Fish passage guidelines” means those guidelines specified in the department’s California Salmonid Stream Habitat Restoration Manual and the National Marine Fisheries Service, Southwest Region, Guidelines for Salmonid Passage at Stream Crossings, and subsequent amendments or updates to either document.
 
-(b) “Habitat restoration or enhancement project” means a project with the primary purpose of improving fish and wildlife habitat. A habitat restoration or enhancement project shall meet the eligibility requirements for the State Water Resources Control Board’s Order for Clean Water Act Section 401 General Water Quality Certification
- for Small Habitat Restoration Projects, or its current equivalent at the time the project proponent submits a written request pursuant to Section 1652 or 1653. The order or current equivalent may include programmatic waivers or waste discharge requirements for small habitat restoration projects.
+(b) “Habitat restoration or enhancement project” means a project that meets both of the following criteria:
+
+(1) The project has the primary purpose of improving the habitat of native fish, wildlife, or plant species.
+
+(2) The project meets the eligibility requirements for the State Water Resources Control Board’s Order for Clean Water Act Section 401 General Water Quality Certification for Small Habitat Restoration Projects, or its
+ current equivalent at the time the project proponent submits a written request pursuant to Section 1652 or 1653. The order or current equivalent may include programmatic waivers or waste discharge requirements for small habitat restoration projects.
 
 (c) “Project proponent” means a person, public agency, or nonprofit organization seeking to implement a habitat restoration or enhancement project.
 
 (d) “Species recovery plan” means a guidance document prepared by a government agency that identifies recovery actions, based upon the best scientific and commercial data available, necessary for the protection and recovery of listed species.
 
-(History: Added by Stats. 2014, Ch. 604, Sec. 2.   (AB 2193)   Effective January 1, 2015.   Repealed as of January 1, 2027, pursuant to Section 1657.)
+(History: Amended by Stats. 2026, Ch. 818, Sec. 1.   (AB 2045)   Effective January 1, 2027.   Repealed as of January 1, 2032, pursuant to Section 1657.)
 -------------------------------------------
 
 1652.
 
-(a) A project proponent may submit a written request to approve a habitat restoration or enhancement project to the director pursuant to this section if the project has not received certification pursuant to the State Water Resources Control Board’s Order for Clean Water Act Section 401 General Water Quality Certification for Small Habitat Restoration Projects, or its current equivalent at the time the project proponent submits the written request. If the project has received certification pursuant to that order, or its current equivalent, the project proponent may submit a request for approval of the project pursuant to Section 1653.
+(a) A project proponent seeking the department’s approval of a habitat restoration or enhancement project shall submit a written request for approval of the project to the department pursuant to this section if the project has not received certification pursuant to the State Water Resources Control Board’s Order for Clean Water Act Section 401 General Water Quality Certification
+ for Small Habitat Restoration Projects, or its current equivalent at the time the project proponent submits the written request. If the project has received certification pursuant to that order, or its current equivalent, the project proponent may submit a request for approval of the project pursuant to Section 1653.
 
-(b) A written request to approve a habitat restoration or enhancement project pursuant to
- this section shall contain all of the following:
+(b) A written request to approve a habitat restoration or enhancement project pursuant to this section shall contain all of the following:
 
-(1) The name, address, title, organization, telephone number, and email address of the natural person or persons who will be the main point of contact for the project proponent.
+(1) The name, address, title, organization, telephone number, and email address of the natural person or persons who will be the main point
+ of contact for the project proponent.
 
-(2) A full description of the habitat restoration or enhancement project that includes the designs and techniques to be used for the project, restoration or enhancement methods, an estimate of temporary restoration- or enhancement-related disturbance, project schedule, anticipated activities, and how the project is expected to result in a net benefit to any affected habitat and species, consistent with paragraph (4) of subdivision (c).
+(2) A full description of the habitat restoration or enhancement project that includes the designs and techniques to be used for the project, restoration or enhancement methods, an estimate of temporary restoration- or enhancement-related disturbance, project schedule, anticipated activities, and how the project meets the criteria of a habitat restoration or enhancement project listed in subdivision (b) of Section 1651 and is expected to result in a net benefit to any affected habitat and species, consistent with paragraph (3) of subdivision
+ (d).
 
-(3) An assessment of the project area that provides a description of the existing flora and fauna and the potential presence of sensitive species or habitat. The
- assessment shall include preproject photographs of the project area that include a descriptive title, date taken, the photographic monitoring point, and photographic orientation.
+(3) An assessment of the project area that provides a description of the existing flora and fauna and the potential presence of sensitive species or habitat. The assessment shall include preproject photographs of the project area that include a descriptive title, date taken, the photographic monitoring point, and photographic orientation.
 
-(4) A geographic description of the project site including maps, land ownership information, and other relevant location information.
+(4) If any biological surveys have been conducted
+ for the project, the results of those surveys.
 
-(5) A description of the environmental protection measures incorporated into the project design, so that no potentially significant adverse effects on the environment, as defined in Section 15382 of Title 14 of the California Code of Regulations, are likely to occur with application of the specified environmental protection measures. Environmental protection measures may include, but are not limited to, appropriate seasonal work limitations, measures to avoid and minimize impacts to water quality and potentially present species protected by state and federal law, and the
- use of qualified professionals for standard preconstruction surveys where protected species are potentially present.
+(5) If the project may result in the take of species protected by state law, a list of those species that may be taken, the type of take, and the mechanisms of take.
 
-(6) Substantial evidence to support a conclusion that the project meets the requirements set forth in this section. Substantial evidence shall include references to relevant design criteria and environmental protection measures found in the documents specified in paragraph (4) of subdivision (c).
+(6) A geographic description of the project site including maps, land ownership information, and other relevant location information.
 
-(7) A certifying statement that the project will comply with the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code), which may include, but not be limited to, the requirements of Section 15333 of Title 14 of the California Code of Regulations.
+(7) If the project includes a design plan prepared by a professional engineer, a design plan that is at least 65 percent complete.
 
-(c) Notwithstanding any other law, within 60 days after receiving a written request to approve a habitat
- restoration or enhancement project, the director shall approve a habitat restoration or enhancement project if the director determines that the written request includes all of the required information set forth in subdivision (b), and the project meets all of the following requirements:
+(8) A description of the environmental protection measures incorporated into the project design, so that no potentially significant adverse effects on the environment, as defined in Section 15382 of Title 14 of the California Code of Regulations, are likely to occur with application of the specified environmental protection measures. Environmental protection measures may
+ include, but are not limited to, appropriate seasonal work limitations, measures to avoid and minimize impacts to water quality and potentially present species protected by state and federal law, and the use of qualified professionals for standard preconstruction surveys where protected species are potentially present.
 
-(1) The project purpose is voluntary habitat restoration and the project is not required as mitigation.
+(9) Substantial evidence to support a conclusion that the project meets the requirements set forth in this section. Substantial evidence shall include references to relevant design criteria and environmental protection measures found in the documents specified
+ in paragraph (3) of subdivision (d).
 
-(2) The project is not part of a regulatory permit for a nonhabitat restoration or enhancement construction activity, a regulatory settlement, a regulatory enforcement action, or a court order.
+(10) A certifying statement that the project will comply with the California Environmental Quality Act (Division 13 (commencing with Section 21000) of the Public Resources Code), which may include, but not be
+ limited to, the requirements of Section 15333 of Title 14 of the California Code of Regulations.
 
-(3) The project meets the eligibility requirements of the State Water Resources Control Board’s Order for Clean Water Act Section 401 General Water Quality Certification for Small Habitat Restoration Projects, or its current equivalent at the
- time the project proponent submits the written request, but has not received certification pursuant to that order or its equivalent.
+(11) The fees required pursuant to Section 1655.
 
-(4) The project is consistent with, or identified in, sources that describe best available restoration and enhancement methodologies, including one or more of the following:
+(c) Within 60 days after
+ the department has received a written request pursuant to subdivision (a), the department shall make one of the following determinations:
 
-(A) Federal- and state-listed species recovery plans or published protection measures, or previously approved department agreements and permits issued for voluntary habitat restoration or enhancement projects.
+(1) Approve the request as submitted.
+
+(2) Deny the request and inform the
+ project proponent of the reason or reasons for the denial.
+
+(d) The department’s approval or denial of a request pursuant to subdivision (c) shall be based on whether the project meets all of the following criteria:
+
+(1) The request contains all of the information required by subdivision (b).
+
+(2) The project is a habitat restoration or enhancement project as defined in subdivision (b) of Section 1651.
+
+(3) The project is consistent
+ with, or identified in, sources that describe best available restoration and enhancement methodologies, including one or more of the following:
+
+(A) Federal- and state-listed species recovery plans or published protection measures, or previously approved department agreements and permits issued for habitat restoration or enhancement projects.
 
 (B) Department and National Marine Fisheries Service fish screening criteria or fish passage guidelines.
 
 (C) The department’s California Salmonid Stream Habitat Restoration Manual.
 
-(D) Guidance documents and practice manuals that describe best available habitat restoration or enhancement methodologies that are utilized or approved by the department.
+(D) Guidance documents and practice manuals that describe best
+ available habitat restoration or enhancement methodologies that are used or approved by the department.
 
-(5) The project will not result in cumulative adverse environmental impacts that are significant when viewed in connection with the effects of past, current, or probable future projects.
+(4) The project will not result in cumulative adverse environmental impacts that are significant when viewed in connection with the effects of past, current, or probable future
+ projects.
 
-(d) If the director determines that the written request does not contain all of the information required by subdivision (b), or fails to meet the requirements set forth in subdivision (c), or both, the director shall deny the written request and inform the project proponent of the reason or reasons for the denial.
+(e) The project proponent shall submit a notice of completion to the department no later than 30 days after the project approved pursuant to this section is completed. The notice of completion shall demonstrate that the project has been carried out in accordance with the
+ department’s approval pursuant to this section. The notice of completion shall include a map of the project location, including the final boundaries of the restoration area or areas and postproject photographs. Each photograph shall include a descriptive title, date taken, photographic monitoring point, and photographic orientation.
 
-(e) The project proponent shall submit a notice of completion to the department no later than 30 days after the project approved pursuant to
- this section is completed. The notice of completion shall demonstrate that the project has been carried out in accordance with the project’s description. The notice of completion shall include a map of the project location, including the final boundaries of the restoration area or areas and postproject photographs. Each photograph shall include a descriptive title, date taken, photographic monitoring point, and photographic orientation.
+(f) (1) The project proponent shall submit a monitoring report describing whether the restoration project is meeting each of the restoration goals stated in the project application. Each report shall include photographs with a descriptive title, date taken, photographic
+ monitoring point, and photographic orientation.
 
-(f) The project proponent shall submit a monitoring report describing whether the restoration project is meeting each of the restoration goals stated in the project application. Each report shall include photographs with a descriptive title, date taken, photographic monitoring point, and photographic orientation. The monitoring reports for Section 401 Water Quality Certification or waste discharge requirements of the State Water Resources Control Board or a regional water quality control board, or for department
- or federal voluntary habitat restoration programs, including, but not limited to, the Fisheries Restoration Grant Program, may be submitted in lieu of this requirement.
+(2) The monitoring reports for Section 401 Water Quality Certification or waste discharge requirements of the State Water Resources Control Board or a regional water quality control board, or for department or federal voluntary habitat restoration programs, including, but not limited to, the Fisheries Restoration Grant Program, may be submitted in lieu of the requirement set forth in paragraph (1).
 
-(History: Amended by Stats. 2015, Ch. 303, Sec. 165.   (AB 731)   Effective January 1, 2016.   Repealed as of January 1, 2027, pursuant to Section 1657.)
+(History: Amended by Stats. 2026, Ch. 818, Sec. 2.   (AB 2045)   Effective January 1, 2027.   Repealed as of January 1, 2032, pursuant to Section 1657.)
 -------------------------------------------
 
 1653.
 
-(a) A project proponent may submit a written request to approve a habitat restoration or enhancement project to the director pursuant to this section if the project has received certification pursuant to the State Water Resources Control Board’s Order for Clean Water Act Section 401 General Water Quality Certification for Small Habitat Restoration Projects, or its current equivalent at the time the project proponent submits the written request.
+(a) A project proponent seeking the department’s approval of a habitat restoration or enhancement project shall submit a written request for approval of the project to the department pursuant to this section if the project has received certification pursuant to the State Water Resources Control Board’s Order for Clean Water Act Section 401 General Water Quality Certification
+ for Small Habitat Restoration Projects, or its current equivalent at the time the project proponent submits the written request.
 
-(b) A written request to approve a habitat restoration or enhancement project pursuant to this section shall include all of the following:
+(b) A written request to approve a habitat restoration or enhancement project pursuant to this section shall contain all of the following:
 
-(1) Notice that the project proponent has received a notice of applicability that
- indicates that the project is authorized pursuant to the State Water Resources Control Board’s Order for Clean Water Act Section 401 General Water Quality Certification for Small Habitat Restoration Projects, or its equivalent at the time the project proponent submits the written request.
+(1) Notice that the project proponent has received a notice of applicability that indicates that the project is authorized pursuant to the State
+ Water Resources Control Board’s Order for Clean Water Act Section 401 General Water Quality Certification for Small Habitat Restoration Projects, or its equivalent at the time the project proponent submits the written request.
 
 (2) A copy of the notice of applicability.
 
 (3) A copy of the notice of intent provided to the State Water Resources Control Board or a regional water quality control board.
 
-(4) A description of species protection measures incorporated into the project design, but not already included in the notice of intent, to avoid and minimize impacts to potentially present species protected by state and federal law, such as appropriate seasonal work limitations and the use of qualified professionals for standard preconstruction surveys where
- protected species are potentially present.
+(4) If any biological surveys have been conducted for the project, the results of those surveys.
 
-(5) The fees required pursuant to Section 1655.
+(5) If the project may result in the take of species protected by state law, a list of those species that may be taken, the type of take, and the mechanisms of take.
 
-(c) Upon receipt of the notice specified in paragraph (1) of subdivision (b), the director shall immediately have published in the General Public Interest section of the California Regulatory Notice Register the receipt of that notice.
+(6) A description of measures incorporated into the project
+ to avoid and minimize impacts to species protected by state law, such as appropriate seasonal work limitations and the use of qualified professionals for standard preconstruction surveys.
 
-(d) Within 30 days after the director has received the notice of applicability described in subdivision (b), the director shall determine whether the written request accompanying the notice of applicability is complete.
+(7) If the project includes a design plan prepared by a professional engineer, a design plan that is at least 65 percent complete.
 
-(e) If the director determines within that 30-day period, based upon substantial evidence, that the written request is not complete, then the project may be authorized under Section 1652.
+(8) The fees required pursuant to Section 1655.
 
-(f) The director shall immediately publish the determination pursuant to subdivision (d) in the General Public Interest section of the California Regulatory Notice Register.
+(c) Within 30 days after the department has received a written request pursuant to subdivision (a), the department shall make one of the following determinations:
 
-(g) The project proponent shall submit the monitoring plan, monitoring report, and notice of completion to the department as required by the State Water Resources Control Board’s Order for Clean Water Act Section 401 General Water Quality Certification for Small Habitat Restoration Projects, or its current equivalent at the time the project proponent submits the written request. The order or its current equivalent may include programmatic waivers or waste discharge requirements for small scale restoration projects.
+(1) Approve the request
+ as submitted.
 
-(History: Amended by Stats. 2015, Ch. 303, Sec. 166.   (AB 731)   Effective January 1, 2016.   Repealed as of January 1, 2027, pursuant to Section 1657.)
+(2) Deny the request and inform the project proponent of the reason or reasons for the denial.
+
+(d) The department’s approval or denial of a request pursuant to subdivision (c) shall be based on whether the project meets both of the following criteria:
+
+(1) The request contains all of the information required by subdivision (b).
+
+(2) The project is a habitat restoration or enhancement project as defined in subdivision (b) of Section 1651.
+
+(e) The project proponent shall submit the monitoring plan, monitoring report, and notice of
+ completion to the department as required by the State Water Resources Control Board’s Order for Clean Water Act Section 401 General Water Quality Certification for Small Habitat Restoration Projects, or its current equivalent at the time the project proponent submits the written request. The order or its current equivalent may include programmatic waivers or waste discharge requirements for small-scale
+ restoration projects.
+
+(History: Amended by Stats. 2026, Ch. 818, Sec. 3.   (AB 2045)   Effective January 1, 2027.   Repealed as of January 1, 2032, pursuant to Section 1657.)
 -------------------------------------------
 
 1654.
 
-(a) The director’s approval of a habitat restoration or enhancement project pursuant to Section 1652 or 1653 shall be in lieu of any other permit, agreement, license, or other approval issued by the department, including, but not limited to, those issued pursuant to Chapter 6 (commencing with Section 1600) and Chapter 10 (commencing with Section 1900) of this division and Chapter 1.5 (commencing with Section 2050) of Division 3.
+(a) (1) Subject to paragraph (2), the department’s approval of a habitat restoration or enhancement project pursuant to Section 1652 or 1653 shall be in lieu of any other permit, agreement, license, or other approval issued by the department that may be required for a habitat restoration or enhancement project, including, but not limited to, those issued pursuant to
+ Chapter 6 (commencing with Section 1600), Chapter 6.7 (commencing with Section 1670), and Chapter 10 (commencing with Section 1900) of this division, Chapter 1.5 (commencing with Section 2050) of Division 3, and Sections 3511, 4700, 5050, and 5515.
+
+(2) (A) The department’s approval of a habitat restoration or enhancement project only includes take authorization for the species listed by the project proponent pursuant to either paragraph (5) of subdivision (b) of Section 1652 or paragraph (5) of subdivision (b) of Section 1653.
+
+(B) The department shall ensure that every habitat restoration or enhancement project that the department approves includes appropriate measures to avoid and minimize its adverse impacts to species protected by state law.
 
 (b) This chapter shall not be construed as expanding the scope of projects requiring a permit, agreement, license, or other approval issued by the department.
 
-(c) (1) If the director determines at any time that the
- project is no longer consistent with subdivision (c) of Section 1652 or subdivision (b) of Section 1653, as applicable, due to a material change between the project as submitted and the project being implemented or a change in the environmental circumstances in the area of implementation, the director shall notify the project proponent in writing and project implementation shall be suspended. Written notice from the director shall be delivered in person, by certified mail, or by electronic communication to the project proponent and shall specify the reasons why approval of the project was suspended. The approval for a project shall not be revoked pursuant to this subdivision unless it has first been suspended pursuant to this subdivision.
+(c) Pursuant to Section 818.4 of the Government Code, the department and any other state agency exercising authority under this section shall not be liable with regard to any determination or authorization made pursuant to this section.
 
-(2) Within 30 days of receipt of a notice of suspension, the project proponent may file an objection with the director. Any objection shall be in writing and state the reasons why the project proponent objects
- to the suspension. The project proponent may provide additional environmental protection measures, design modifications, or other evidence that the project is consistent with subdivision (c) of Section 1652 or subdivision (b) of Section 1653, as applicable, and request that the notice of suspension be lifted and approval granted.
-
-(3) The director shall revoke approval or lift the suspension of project approval within 30 days after receiving the project proponent’s objection pursuant to paragraph (2).
-
-(d) Pursuant to Section 818.4 of the Government Code, the department and any other state agency exercising authority under this section shall not be liable with regard to any determination or authorization made pursuant to this section.
-
-(History: Amended by Stats. 2015, Ch. 303, Sec. 167.   (AB 731)   Effective January 1, 2016.   Repealed as of January 1, 2027, pursuant to Section 1657.)
+(History: Amended by Stats. 2026, Ch. 818, Sec. 4.   (AB 2045)   Effective January 1, 2027.   Repealed as of January 1, 2032, pursuant to Section 1657.)
 -------------------------------------------
 
 1655.
@@ -5298,28 +5453,31 @@ As used in this chapter:
 
 (b) The department may enter into an agreement to accept funds from any public agency, person, business entity, or organization to achieve the purposes of this chapter. The department shall deposit any funds so received in the account. The funds received shall supplement existing resources for department administration and permitting of projects and programs included in this chapter.
 
-(c) The department shall assess an application fee for a project submitted to the department pursuant to Section 1652 or 1653 consistent with the fees
- adopted by the department pursuant to Chapter 6 (commencing with Section 1600), but the application fee shall not exceed the reasonable administrative and implementation costs of the department relating to the project.
+(c) On or before January 1, 2030, the department shall establish an application fee schedule for requests for department approval submitted
+ pursuant to Section 1652 or 1653. The application fee schedule may use a graduated schedule. The department shall annually adjust the fees pursuant to Section 713 after the application fee schedule is established. The application fee shall not exceed the reasonable administrative and implementation costs of the department related to the projects.
 
-(d) Moneys in the account shall be available to the department, upon appropriation by the Legislature, for the purposes of administering and implementing this chapter.
+(d) Until the application fee schedule required pursuant to subdivision (c) is established, the department shall assess an application fee for requests for departmental approval submitted pursuant to Section 1652 or 1653 consistent with the fees adopted by the department pursuant to Chapter 6 (commencing with Section 1600). The application fee shall not exceed the reasonable administrative and implementation costs of the department related to the projects.
 
-(History: Added by Stats. 2014, Ch. 604, Sec. 2.   (AB 2193)   Effective January 1, 2015.   Repealed as of January 1, 2027, pursuant to Section 1657.)
+(e) Moneys in the account shall be available to the department, upon appropriation by the Legislature, for the purposes of administering and implementing this chapter.
+
+(History: Amended by Stats. 2026, Ch. 818, Sec. 5.   (AB 2045)   Effective January 1, 2027.   Repealed as of January 1, 2032, pursuant to Section 1657.)
 -------------------------------------------
 
 1656.
 
-(a) The department shall submit a report no later than December 31, 2020, and an additional report no later than December 31, 2025, on the implementation of this chapter to the Legislature that shall include, but not be limited to, the number, type, and geographical distribution of approved projects, funding adequacy, and recommendations for changes and improvements in the program.
+(a) The department shall submit a report no later than December 31, 2020, an additional report no later than December 31, 2025, and an additional report no later than December 31, 2029, on the implementation of this chapter to the Legislature that shall include, but not be limited to, the number, type, and geographical distribution of approved projects, funding adequacy, and recommendations for changes and improvements in the program.
 
-(b) A report to be submitted pursuant to subdivision (a) shall be submitted in compliance with Section 9795 of the Government Code.
+(b) A report to be submitted pursuant to subdivision (a) shall be submitted in compliance with Section 9795 of the Government
+ Code.
 
-(History: Amended by Stats. 2021, Ch. 735, Sec. 1.   (SB 716)   Effective January 1, 2022.   Repealed as of January 1, 2027, pursuant to Section 1657.)
+(History: Amended by Stats. 2026, Ch. 818, Sec. 6.   (AB 2045)   Effective January 1, 2027.   Repealed as of January 1, 2032, pursuant to Section 1657.)
 -------------------------------------------
 
 1657.
 
-This chapter shall remain in effect only until January 1, 2027, and as of that date is repealed.
+This chapter shall remain in effect only until January 1, 2032, and as of that date is repealed.
 
-(History: Amended by Stats. 2021, Ch. 735, Sec. 2.   (SB 716)   Effective January 1, 2022.   Repealed as of January 1, 2027, by its own provisions.   Note: Repeal affects Chapter 6.5, commencing with Section 1650.)
+(History: Amended by Stats. 2026, Ch. 818, Sec. 7.   (AB 2045)   Effective January 1, 2027.   Repealed as of January 1, 2032, by its own provisions.   Note: Repeal affects Chapter 6.5, commencing with Section 1650.)
 -------------------------------------------
 
 
@@ -5767,20 +5925,20 @@ CHAPTER 7.4. Department-Managed Lands [1745. - 1745.2.]
 
 (b) (1) Department-managed lands shall be operated on a nonprofit basis by the department.
 
-(2) The department may enter
- into contracts or other agreements for the management and operation of department-managed lands with nonprofit conservation groups, recognized under Section 501(c) of the Internal Revenue Code, or resource conservation districts, as described in Chapter 3 (commencing with Section 9151) of Division 9 of the Public Resources Code.
+(2) The department may enter into contracts or other agreements for the management and
+ operation of department-managed lands with nonprofit conservation groups, recognized under Section 501(c) of the Internal Revenue Code, or resource conservation districts, as described in Chapter 3 (commencing with Section 9151) of Division 9 of the Public Resources Code.
 
 (A) The contracts or other agreements authorized pursuant to this paragraph are not subject to Part 2 (commencing with Section 10100) of Division 2 of the Public Contract Code or Article 6 (commencing with Section 999) of Chapter 6 of Division 4 of the Military and Veterans Code.
 
-(B) The contracts or other agreements authorized pursuant to this paragraph shall adhere to the goals and objectives included in an approved management plan and shall be consistent with the purpose for which the lands were acquired and managed by the department. Any changes to the
- management plan shall be subject to public review and comment.
+(B) The contracts or other agreements authorized pursuant to this paragraph shall adhere to the goals and objectives included in an approved management plan and shall be consistent with the purpose for which the lands were acquired and managed by the department. Any changes to the management plan shall be subject to public review and
+ comment.
 
 (c) Multiple recreational use of department-managed lands is desirable and that use shall be encouraged by the commission. Except for hunting and fishing purposes, only minimum facilities to permit other forms of multiple recreational use, such as camping, picnicking, boating, or swimming, shall be provided.
 
 (d) (1) Hunting, fishing, wildlife viewing, wildlife photography, conservation education, and fish and wildlife research are priority uses compatible with department-managed lands, except for ecological reserves where uses shall be considered on an individual basis.
 
-(2) Public uses of department-managed lands not described in paragraph (1), or subdivision (c) or (f), shall be authorized by regulations adopted by the commission.
- The commission may require the purchase of a special use permit for these other uses.
+(2) Public uses of department-managed lands not described in paragraph (1), or subdivision (c) or (f), shall be authorized by regulations adopted by the commission. The commission may require the purchase of a special
+ use permit for these other uses.
 
 (e) Except as provided in Section 1765 and subdivision (h), and to defray the costs associated with multiple use, the commission may determine and fix the amount of, and the department shall collect, fees for any use privileges. Only persons holding valid hunting licenses may apply for or obtain shooting permits for department-managed lands.
 
@@ -5792,29 +5950,28 @@ CHAPTER 7.4. Department-Managed Lands [1745. - 1745.2.]
 
 (2) To the extent feasible, the department shall allow nonconsumptive users to purchase an entry permit onsite.
 
-(3) The department shall use the Automated License Data System to sell an entry permit.
+(3) The department shall use the Automated License Data System to sell an entry permit for consumptive use, and may use the Automated License Data System to sell an entry permit for nonconsumptive use.
 
-(4) A nonconsumptive user shall have an entry permit in his or her immediate possession while on department-managed lands.
+(4) A nonconsumptive user shall have an entry permit in their immediate possession while on department-managed lands.
 
-(h) Failure to obtain a permit as required pursuant to this section shall be an infraction as described in Section 12002.2.1. A person in possession of a valid
- hunting license, sport fishing license, or trapping license shall be exempt from a requirement to obtain a permit.
+(h) Failure to obtain a permit as required pursuant to this section shall be an infraction as
+ described in Section 12002.2.1. A person in possession of a valid hunting license, sport fishing license, or trapping license shall be exempt from a requirement to obtain a permit.
 
 (i) The moneys generated pursuant to this section shall be deposited in the Native Species Conservation and Enhancement Account within the Fish and Game Preservation Fund, and shall be available, upon appropriation by the Legislature, to the department for the management and operation of its lands. To the extent that the department is able to identify the source of the fee revenue collected, the department shall provide no less than 35 percent of the funds generated pursuant to this section to the department-managed lands from which the fee revenues were collected.
 
-(j) The commission and department may continue to allow free access to a department-managed land if the commission or department finds the best interests of that area would be served by not fixing a fee for
- use privileges.
+(j) The commission and department may continue to allow free access to a department-managed land if the commission or department finds the
+ best interests of that area would be served by not fixing a fee for use privileges.
 
-(History: Added by Stats. 2012, Ch. 597, Sec. 1.   (SB 1249)   Effective January 1, 2013.)
+(History: Amended by Stats. 2026, Ch. 913, Sec. 2.   (AB 1987)   Effective January 1, 2027.)
 -------------------------------------------
 
 1745.1.
 
 (a) Notwithstanding any other provision of this code, the department may lease department-managed lands for agricultural activities, including, but not limited to, grazing, where consistent with the purpose for which the lands were acquired and compatible with the department’s approved management plan for the area, if available.
 
-(b) The moneys collected from agricultural leases entered into pursuant to subdivision (a) shall be deposited by the department into the Wildlife Restoration Fund or the Fish and Game Preservation Fund and, upon appropriation by the Legislature, may be used to support the management, maintenance, restoration, and operations of department-managed
- lands.
+(b) The moneys collected from agricultural leases entered into pursuant to subdivision (a) shall be deposited by the department into the Wildlife Restoration Fund or the Fish and Game Preservation Fund and, upon appropriation by the Legislature, shall be used to support the management, maintenance, restoration, and operations of department-managed lands.
 
-(History: Amended by Stats. 2021, Ch. 115, Sec. 8.   (AB 148)   Effective July 22, 2021.)
+(History: Amended by Stats. 2026, Ch. 913, Sec. 3.   (AB 1987)   Effective January 1, 2027.)
 -------------------------------------------
 
 1745.2.
@@ -5898,9 +6055,9 @@ The Legislature finds and declares all of the following:
 
 1758.
 
-The department shall annually provide an opportunity for licensed hunters to comment and make recommendations on the public hunting programs, including anticipated habitat conditions in the hunting areas on Type A and Type B Wildlife Areas, as defined under the commission’s regulations, through public meetings or other public outreach. In complying with this section, the department may hold regional meetings on its hunting programs for several different wildlife areas.
+The department shall annually provide an opportunity for licensed hunters to comment and make recommendations on the public hunting programs, including anticipated wetland floodup and habitat conditions in the hunting areas on Type A and Type B Wildlife Areas, as defined under the commission’s regulations, through public meetings or other public outreach. In complying with this section, the department may hold regional meetings on its hunting programs for several different wildlife areas.
 
-(History: Added by Stats. 2013, Ch. 387, Sec. 2.   (SB 749)   Effective January 1, 2014.)
+(History: Amended by Stats. 2026, Ch. 913, Sec. 4.   (AB 1987)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -7295,37 +7452,35 @@ For purposes of this chapter, the following definitions apply:
 
 (b) “California Endangered Species Act” means the act established pursuant to Chapter 1.5 (commencing with Section 2050) of Division 3.
 
-(c) “Conserve” or “conservation” means to
- use, and the use of, methods and procedures that are necessary to bring species listed pursuant to Chapter 1.5 (commencing with Section 2050) of Division 3 to the point at which the measures provided pursuant to Chapter 1.5 (commencing with Section 2050) of Division 3 are no longer necessary, and for species that are not listed to maintain or enhance the condition of the species so that listing will not become necessary.
+(c) “Conserve” or “conservation” means to use, and the use of, methods and procedures that are necessary to bring species listed pursuant to Chapter 1.5 (commencing with Section 2050) of Division 3 to the point at which the measures provided pursuant to Chapter 1.5 (commencing with Section 2050) of Division 3 are no longer necessary, and for species that are not listed to maintain or enhance the condition of the species so that listing will not become necessary.
 
 (d) “Dead western Joshua tree” means a western Joshua tree that meets at least one of the following criteria:
 
 (1) Has not burned and has no green leaves, no new growth on the main stem, and no basal sprouts.
 
-(2) Has partially or fully burned at least 18 months prior and otherwise satisfies paragraph (1).
+(2) Has partially or fully burned at least 18
+ months prior and otherwise satisfies paragraph (1).
 
-(3) Has fallen and is completely
- detached from its roots or has fallen and its roots are no longer in contact with the soil.
+(3) Has fallen and is completely detached from its roots or has fallen and its roots are no longer in contact with the soil.
 
-(e) “Desert native plant specialist” means an arborist certified by the International Society of Arborists, or an individual with at least five years of professional experience with relocation or restoration of native California desert vegetation.
+(e) “Desert native plant specialist” means an arborist certified by the International Society of Arboriculture, or an individual with at least five years of professional experience with relocation or restoration of native California desert vegetation.
 
 (f) “Fee” means the elective fee described in subdivisions (d) and (e) of Section 1927.3, which is to be deposited into the fund.
 
 (g) “Fund” means the Western Joshua Tree Conservation Fund as described in Section 1927.5.
 
-(h) “Multifamily residence” means an apartment building, rowhouse, town house, condominium, or manufactured building that consists of two or more attached dwelling units designed for occupancy by two or
- more families living independently of one another.
+(h) “Multifamily residence” means an apartment building, rowhouse, town house, condominium, or manufactured building that consists of two or more attached dwelling units designed for occupancy by two or more families living independently of one another.
 
 (i) “Public works project” means a project involving the erection, construction, alteration, repair, or improvement of any public structure, building, road, or other public improvement of any kind.
 
 (j) “Relocated” or “relocation” means the removal of a living western Joshua tree and a sufficient portion of its root mass from the ground and transplanting it.
 
-(k) “Single-family residence” means a single detached building that has been, or will be, constructed and used as living facilities, including provisions for sleeping, eating, cooking, and sanitation, as required by the California Building Standards Code, for not more than one household.
+(k) “Single-family residence” means a single detached
+ building that has been, or will be, constructed and used as living facilities, including provisions for sleeping, eating, cooking, and sanitation, as required by the California Building Standards Code, for not more than one household.
 
-(l) “Western Joshua tree” means Yucca brevifolia, an
- evergreen, tree-like plant that has been treated as a member of the asparagus family (Asparagaceae).
+(l) “Western Joshua tree” means Yucca brevifolia, an evergreen, tree-like plant that has been treated as a member of the asparagus family (Asparagaceae).
 
-(History: Added by Stats. 2023, Ch. 51, Sec. 5.   (SB 122)   Effective July 10, 2023.   Conditionally operative pursuant to Section 1927.2.)
+(History: Amended by Stats. 2026, Ch. 813, Sec. 1.   (AB 1663)   Effective January 1, 2027.   Conditionally operative pursuant to Section 1927.2.)
 -------------------------------------------
 
 1927.2.
@@ -7338,13 +7493,13 @@ For purposes of this chapter, the following definitions apply:
 
 (3) The Natural Community Conservation Planning Act (Chapter 10 (commencing with Section 2800) of Division 3).
 
-(b) During any period in which the western Joshua tree has been designated by the commission as a candidate for
- listing under the California Endangered Species Act, any person or public agency seeking a take authorization for the western Joshua tree may obtain a take authorization as provided by the California Endangered Species Act or by electing to pay the fees set forth in Section 1927.3.
+(b) During any period in which the western Joshua tree has been designated
+ by the commission as a candidate for listing under the
+ California Endangered Species Act, any person or public agency seeking a take authorization for the western Joshua tree may obtain a take authorization as provided by the California Endangered Species Act or by electing to pay the fees set forth in Section 1927.3.
 
 (c) (1) This chapter is a change in state law, within the meaning of paragraph (1) of subdivision (c) of Section 2075.5, that has a direct and significant impact on the commission’s determination as to whether the petitioned action is warranted. Pursuant to subdivision (c) of Section 2075.5, the commission shall reopen the administrative record for the commission’s determination for the purpose of assessing the impact of the conservation program established by this chapter.
 
-(2) In making the assessment described in paragraph (1), the commission shall consider all of the
- following:
+(2) In making the assessment described in paragraph (1), the commission shall consider all of the following:
 
 (A) The effectiveness of any conservation measures funded through expenditures of fees by the department pursuant to Section 1927.5.
 
@@ -7354,26 +7509,27 @@ For purposes of this chapter, the following definitions apply:
 
 (D) Any recommendations submitted to the commission by the department pursuant to subdivision (a) of Section 1927.8.
 
-(E) The fee adjustments, if any, adopted by the department pursuant to subdivision (b) of Section 1927.8.
+(E) The fee adjustments, if
+ any, adopted by the department pursuant to subdivision (b) of Section 1927.8.
 
-(F) An updated status review to be submitted to the
- commission by the department no later than January 1, 2033, unless the commission directs the department to submit the updated status review sooner.
+(F) An updated status review to be submitted to the commission by the department no later than January 1, 2033, unless the commission directs the department to submit the updated status review sooner.
 
 (d) If the commission determines that listing the western Joshua tree as endangered or threatened pursuant to the California Endangered Species Act is not warranted, this chapter shall remain operative and the authorization of take of a western Joshua tree shall be pursuant to this chapter.
 
-(e) If the commission determines that listing the western Joshua tree as endangered or threatened pursuant to the California Endangered Species Act is warranted, this chapter shall become inoperative and the authorization of take of a western Joshua tree shall only be pursuant to Chapter 1.5 (commencing with Section 2050) of Division 3 or pursuant to the Natural Community Conservation Planning Act (Chapter 10 (commencing with Section 2800) of
- Division 3).
+(e) If the commission determines that listing the western Joshua tree as endangered or threatened pursuant to the California Endangered Species Act is
+ warranted, this chapter shall become inoperative and the authorization of take of a western Joshua tree shall only be pursuant to Chapter 1.5 (commencing with Section 2050) of Division 3 or pursuant to the Natural Community Conservation Planning Act (Chapter 10 (commencing with Section 2800) of Division 3).
 
 (f) Upon the approval of a natural community conservation plan that provides for the conservation of the western Joshua tree as a covered species, the authorization of take of a western Joshua tree for any project or activity covered by the plan shall only be pursuant to Chapter 10 (commencing with Section 2800) of Division 3.
 
-(g) The provisions of the Native Plant Protection Act (Chapter 10 (commencing with Section 1900)), and the California Desert Native Plants Act (Division 23 (commencing with Section 80001) of the Food and Agricultural Code), shall not apply to the western Joshua tree.
+(g) The provisions of the Native Plant Protection Act (Chapter 10 (commencing with Section 1900)), and the California Desert Native Plants Act
+ (Division 23 (commencing with Section 80001) of the Food and Agricultural Code), shall not apply to the western Joshua tree.
 
-(h) This section shall not preclude the department from authorizing, by permit or memorandum of understanding, the taking, possession, purchase, or sale within the state of a western Joshua tree to aid the conservation
- and recovery of the western Joshua tree, or entering into memoranda of understanding with California Native American tribes to provide for the taking and possession of western Joshua trees for tribal cultural purposes, or as otherwise required by applicable law.
+(h) The department may authorize, by permit or memorandum of understanding, the taking, possession, purchase, or sale within the state of a western Joshua tree to aid the conservation and recovery of the western Joshua tree, and may enter into memoranda of understanding with California Native American tribes to provide for the taking, possession, purchase, or sale of western Joshua trees for tribal cultural purposes.
 
-(i) Any authorization issued by the department pursuant to Section 2081 or 2084, before the enactment of this chapter, to import, export, take, possess, purchase, or sell a western Joshua tree shall be valid and remain in effect after the enactment of this chapter pursuant to the terms of the authorization.
+(i) Any authorization issued by the department pursuant to Section 2081 or 2084, before the enactment of this chapter, to import, export, take, possess, purchase, or sell a western Joshua tree shall be valid and remain in effect after the
+ enactment of this chapter pursuant to the terms of the authorization.
 
-(History: Added by Stats. 2023, Ch. 51, Sec. 5.   (SB 122)   Effective July 10, 2023.)
+(History: Amended by Stats. 2026, Ch. 813, Sec. 2.   (AB 1663)   Effective January 1, 2027.)
 -------------------------------------------
 
 1927.3.
@@ -7558,10 +7714,10 @@ For purposes of this chapter, the following definitions apply:
 
 (a) The department may issue a permit to authorize either the removal or trimming of dead western Joshua trees or the trimming of live western Joshua trees.
 
-(1) Upon receipt of a permit and payment of any applicable administrative fees, a property owner or its agent may remove a detached dead western Joshua tree or the detached limb of a western Joshua tree. All other removals and all trimming of western Joshua trees authorized by permits issued pursuant to this subdivision shall be completed by a desert native plant specialist.
+(1) Upon receipt of a permit and payment of any applicable administrative fees, a property owner or their agent may remove a detached dead western Joshua tree or the detached limb of a western Joshua tree. All other removals and all trimming of western Joshua trees authorized by permits issued pursuant to this subdivision shall be completed by a desert native plant specialist.
 
-(2) The department may issue permits pursuant to this section, without payment of fees or other mitigation, provided that the dead western Joshua trees
- or any limbs to be removed meet one of the following:
+(2) The department may issue permits pursuant to this section, without payment of fees or other
+ mitigation, provided that the dead western Joshua trees or any limbs to be removed meet one of the following:
 
 (A) Have fallen over and are within 30 feet of a structure.
 
@@ -7569,37 +7725,37 @@ For purposes of this chapter, the following definitions apply:
 
 (C) Create an imminent threat to public health or safety.
 
-(3) A property owner seeking a permit pursuant to this subdivision shall submit a permit request to the department on a form to be provided by the department that requires the following information:
+(3) A property owner or their agent seeking a permit pursuant to this subdivision shall submit a permit request to the department on a form to be provided by the department that requires all of the following information:
 
-(A) The name, telephone number, mailing address, and email address of the property owner seeking the permit.
+(A) The name,
+ telephone number, mailing address, and email address of the property owner or their agent seeking the permit.
 
-(B) The street address of the property on which the western Joshua trees to be removed or trimmed are
- located. If no street address is available, the property owner shall include the assessor’s parcel number.
+(B) The street address of the property on which the western Joshua trees to be removed or trimmed are located. If no street address is available, the property owner or their agent shall include the assessor’s parcel number.
 
 (C) Photographs of the western Joshua trees that visually depict the dead trees or the trees to be trimmed and that demonstrate that the western Joshua tree meets one or more of the requirements of paragraph (2).
 
-(D) A signed attestation from the property owner or signed certification by a desert native plant specialist that the tree meets the definition of a dead western Joshua tree.
-
-(4) (A) Within 30 days of receipt of a request for a permit pursuant to subparagraph (A) or (B) of paragraph (2), the department shall either issue a permit allowing for the removal or trimming, or deny the request if the request does not demonstrate a permit can be issued pursuant to this section.
+(4) (A) Within 30 days of receipt of a request for a permit pursuant to subparagraph (A) or subparagraph (B) of paragraph (2), the department shall either issue
+ a permit allowing for the removal or trimming, or deny the request if the request does not demonstrate a permit can be issued pursuant to this section.
 
 (B) Within 10 days of receipt of a request for a permit pursuant to subparagraph (C) of paragraph (2), the department shall either issue a permit allowing for the removal or trimming, or deny the request if the request does not demonstrate a permit can be issued pursuant to this section.
 
-(C) If the department issues a permit, it shall provide the property owner 60 days in which to complete the removal or trimming. The department may extend this 60-day period in writing at its discretion.
+(C) If the department issues a permit, it shall provide the property owner or their agent 60 days in which to complete the removal or trimming. The department may extend this 60-day period in writing at its discretion.
 
-(D) If the department denies the permit request, the property owner may resubmit the request with additional information and photographs. Resubmissions pursuant to this subdivision shall be processed as new permit requests.
+(D) If the department denies the permit request, the property owner
+ or their agent may resubmit the request with additional information and photographs. Resubmissions pursuant to this subdivision shall be processed as new permit requests.
 
-(5) Within 30 days of completing the removal or
- trimming of one or more western Joshua trees in accordance with a permit issued pursuant to this section, the property owner shall submit, by mail or email, photographs of the site at which the western Joshua trees were removed or trimmed pursuant to the permit.
+(5) Within 30 days of completing the removal or trimming of one or more western Joshua trees in accordance with a permit issued pursuant to this section, the property owner or their agent shall submit, by mail or email, photographs of the site at which the western Joshua trees were removed or trimmed pursuant to the permit.
 
-(b) The department may enter into an agreement with any county or city to delegate to the county or city the ability to authorize the removal or trimming of dead western Joshua trees or the trimming of live western Joshua trees, provided that the county or city ensures that all permits issued satisfy the requirements of subdivision (a). The county or city shall be required to submit to the department quarterly reports documenting the number of permits issued, the number and size class of western Joshua trees authorized to be removed or trimmed, and any other information specified in the agreement with the department. A county or city entering into an agreement pursuant to this
- subdivision may impose a reasonable fee to cover the administrative costs of issuing the permit.
+(b) The department may enter into an agreement with any county or city to delegate to the county or city the ability to authorize the removal or trimming of dead western Joshua trees or the trimming of live western Joshua trees, provided that the county or city ensures that all permits
+ issued satisfy the requirements of subdivision (a). The county or city shall be required to submit to the department quarterly reports documenting the number of permits issued, the number and size class of western Joshua trees authorized to be removed or trimmed, and any other information specified in the agreement with the department. A county or city entering into an agreement pursuant to this subdivision may impose a reasonable fee to cover the administrative costs of issuing the permit.
 
-(c) (1) The department retains express authority to suspend or revoke an agreement with any county or city to delegate to the county or city the ability to authorize the removal or trimming of dead western Joshua trees or the trimming of live western Joshua trees in the event the department determines the county or city has violated the terms of the agreement or this chapter, the county or city fails to implement or enforce the terms of the agreement or this chapter, or the local population of western Joshua trees within, or in the vicinity of, that county or city needs further protection. A county or city that has entered into an agreement with the department shall conduct an annual assessment of the status of the local population of western Joshua trees within the county or city and submit the assessment to the department.
- The department shall determine if the population needs further protection to provide for the conservation of the species.
+(c) (1) The department retains express authority to suspend or revoke an agreement with any county or city to delegate to the county or city the ability to authorize the removal or trimming of dead western Joshua trees or the trimming of live western Joshua trees in the event the department determines the county or city has violated
+ the terms of the agreement or this chapter, the county or city fails to implement or enforce the terms of the agreement or this chapter, or the local population of western Joshua trees within, or in the vicinity of, that county or city needs further protection. A county or city that has entered into an agreement with the department shall conduct an annual assessment of the status of the local population of western Joshua trees within the county or city and submit the assessment to the department. The department shall determine if the population needs further protection to provide for the conservation of the species.
 
-(2) The department shall adopt standardized survey and assessment methods for the annual assessment required pursuant to paragraph (1), including requiring that a desert native plant specialist conduct the assessment. Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code shall not apply to the development, adoption, or amendment of standardized survey and assessment methods pursuant to this paragraph.
+(2) The department shall adopt standardized survey and assessment methods for the annual assessment required pursuant to paragraph (1), including requiring that a desert native plant specialist conduct the assessment. Chapter 3.5
+ (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code shall not apply to the development, adoption, or amendment of standardized survey and assessment methods pursuant to this paragraph.
 
-(History: Added by Stats. 2023, Ch. 51, Sec. 5.   (SB 122)   Effective July 10, 2023.   Conditionally operative pursuant to Section 1927.2.)
+(History: Amended by Stats. 2026, Ch. 813, Sec. 3.   (AB 1663)   Effective January 1, 2027.   Conditionally operative pursuant to Section 1927.2.)
 -------------------------------------------
 
 1927.5.
@@ -7646,22 +7802,11 @@ For purposes of this chapter, the following definitions apply:
 
 (a) Beginning in 2026, and at least every two years thereafter, the commission shall review the status of the western Joshua tree and the effectiveness of the conservation plan in conserving the species at a public meeting to be held before August 31. Concurrent with each review conducted pursuant to this section, the department shall make recommendations to the commission, as necessary, for amendments to the conservation plan to ensure the conservation of the western Joshua tree.
 
-(b) The department shall annually adjust the fees provided for in Section 1927.3 pursuant to Section 713. By
- June 30, 2027, and every three years thereafter, the department shall adopt and subsequently amend regulations pursuant to Section 702 adjusting the fees as necessary to ensure the conservation of the species. The department shall use total cost accounting when determining the adequacy of the fees for ensuring conservation of the species, including ensuring sufficient funds for land acquisition or conservation easement costs, monitoring costs, restoration costs, transaction costs, and the amount of endowments for land management or easement stewardship costs consistent with Chapter 4.6 (commencing with Section 65965) of Division 1 of Title 7 of the Government Code and Part 7 (commencing with Section 18501) of Division 9 of the Probate
- Code.
-
-(History: Amended by Stats. 2026, Ch. 816, Sec. 3.   (AB 1808)   Effective September 29, 2026.   Conditionally operative pursuant to Section 1927.2.    Superseded January 1, 2027; see amendment by Stats. 2026, Ch. 816.)
--------------------------------------------
-
-1927.8.
-
-(a) Beginning in 2026, and at least every two years thereafter, the commission shall review the status of the western Joshua tree and the effectiveness of the conservation plan in conserving the species at a public meeting to be held before August 31. Concurrent with each review conducted pursuant to this section, the department shall make recommendations to the commission, as necessary, for amendments to the conservation plan to ensure the conservation of the western Joshua tree.
-
 (b) The department shall annually adjust the fees provided for in Section 1927.3
  pursuant to Section 713. By June 30, 2027, and every three years thereafter, the department shall adopt and subsequently amend regulations pursuant to Section 702 adjusting the fees as necessary to ensure the conservation of the species. The department shall consider making the fees proportionate to the impact of a project and the use of tiered fees by project type, size, or other criteria. The department shall use total cost accounting when determining the adequacy of the fees for ensuring
  conservation of the species, including ensuring sufficient funds for land acquisition or conservation easement costs, monitoring costs, restoration costs, transaction costs, and the amount of endowments for land management or easement stewardship costs consistent with Chapter 4.6 (commencing with Section 65965) of Division 1 of Title 7 of the Government Code and Part 7 (commencing with Section 18501) of Division 9 of the Probate Code.
 
-(History: Amended by Stats. 2026, Ch. 816, Sec. 3.5.   (AB 1808)   Effective September 29, 2026.   Operative January 1, 2027, pursuant to Sec. 4 of Stats. 2026, Ch. 816.   Conditionally operative pursuant to Section 1927.2.)
+(History: Amended by Stats. 2026, Ch. 816, Sec. 3.5.   (AB 1808)   Effective September 29, 2026.   Conditionally operative pursuant to Section 1927.2.)
 -------------------------------------------
 
 1927.9.
@@ -7979,7 +8124,7 @@ The department may adopt guidelines and criteria to aid in the implementation of
 
 ======================================================================
 
-DIVISION 3. FISH AND GAME GENERALLY [2000. - 2954.]
+DIVISION 3. FISH AND GAME GENERALLY [2000. - 2975.]
 
 
 
@@ -9064,9 +9209,10 @@ The department shall, by January 30 of every third year, beginning January 30, 1
 
 2080.
 
-No person or public agency shall import into this state, export out of this state, or take, possess, purchase, or sell within this state, any species, or any part or product thereof, that the commission determines to be an endangered species or a threatened species, or attempt any of those acts, except as otherwise provided in this chapter, the Native Plant Protection Act (Chapter 10 (commencing with Section 1900) of this code), or the California Desert Native Plants Act (Division 23 (commencing with Section 80001) of the Food and Agricultural Code).
+No person or public agency shall import into this state, export out of this state, or take, possess, purchase, or sell within this state, any species, or any part or product thereof, that the commission determines to be an endangered species or a threatened species, or attempt any of those acts, except as otherwise provided in this chapter, the Native Plant Protection Act (Chapter 10 (commencing with Section 1900) of Division 2), the California Desert Native Plants Act (Division 23 (commencing with Section 80001) of the Food and Agricultural
+ Code), or Section 3960.7.
 
-(History: Amended by Stats. 2018, Ch. 329, Sec. 9.   (SB 473)   Effective January 1, 2019.)
+(History: Amended by Stats. 2026, Ch. 820, Sec. 1.   (SB 1135)   Effective January 1, 2027.)
 -------------------------------------------
 
 2080.1.
@@ -9219,10 +9365,9 @@ The department may authorize acts that are otherwise prohibited pursuant to Sect
 
 (a) Through permits or memorandums of understanding, the department may authorize individuals, public agencies, universities, zoological gardens, and scientific or educational institutions, to import, export, take, or possess any endangered species, threatened species, or candidate species for scientific, educational, or management purposes.
 
-(b) The department may authorize, by permit, the take of endangered species, threatened species, and candidate species if all of the following conditions are met:
+(b) The department may authorize, by permit, the take of endangered species, threatened species, candidate species, and species proposed for listing, as defined in subdivision (c) of Section 2081.3, if all of the following conditions are met:
 
-(1) The take is incidental to an otherwise lawful
- activity.
+(1) The take is incidental to an otherwise lawful activity.
 
 (2) The impacts of the authorized take shall be minimized and fully mitigated. The measures required to meet this obligation shall be roughly proportional in extent to the impact of the authorized taking on the species. Where various measures are available to meet this obligation, the measures required shall maintain the applicant’s objectives to the greatest extent possible. All required measures shall be capable of successful implementation. For purposes of this section only, impacts of taking include all impacts on the species that result from any act that would cause the proposed taking.
 
@@ -9231,14 +9376,17 @@ The department may authorize acts that are otherwise prohibited pursuant to Sect
 
 (B) For purposes of this section, transportation funding identified in the State Highway System Management Plan shall be presumed to ensure adequate funding for the long-term maintenance of a habitat connectivity or wildlife corridor structure on the state highway system, but not for the habitat on or around the structure. To ensure adequate funding to maintain the habitat on or around the structure, the applicant shall provide an endowment.
 
-(c) No permit may be issued pursuant to subdivision (b) if issuance of the permit would jeopardize the continued existence of the species. The department shall make this determination based on the best scientific and other information that is reasonably available, and shall include consideration of the
- species’ capability to survive and reproduce, and any adverse impacts of the taking on those abilities in light of (1) known population trends; (2) known threats to the species; and (3) reasonably foreseeable impacts on the species from other related projects and activities.
+(4) The department has sufficient information to determine the impact of the authorized take on, and compliance with paragraphs (2) and (3) for, the species proposed for listing.
+
+(c) No permit may be issued pursuant to subdivision (b) if issuance of the permit would jeopardize the continued existence of the species. The department shall make this
+ determination based on the best scientific and other information that is reasonably available, and shall include consideration of the species’ capability to survive and reproduce, and any adverse impacts of the taking on those abilities in light of (1) known population trends; (2) known threats to the species; and (3) reasonably foreseeable impacts on the species from other related projects and activities.
 
 (d) The department shall adopt regulations to aid in the implementation of subdivision (b) and the requirements of Division 13 (commencing with Section 21000) of the Public Resources Code, with respect to authorization of take. The department may seek certification pursuant to Section 21080.5 of the Public Resources Code to implement subdivision (b).
 
-(e) Commencing January 1, 2019, the department shall post each new permit issued pursuant to subdivision (b) on its internet website within 15 days of the effective date of the permit.
+(e) Commencing January 1, 2019, the department shall post each new permit issued pursuant to subdivision (b) on its internet
+ website within 15 days of the effective date of the permit.
 
-(History: Amended by Stats. 2023, Ch. 57, Sec. 1.   (SB 145)   Effective July 10, 2023.)
+(History: Amended by Stats. 2026, Ch. 357, Sec. 2.   (AB 550)   Effective January 1, 2027.)
 -------------------------------------------
 
 2081.1.
@@ -9340,6 +9488,29 @@ The permits, memoranda of understanding, plan, agreements, and amendments theret
  to this section shall only be used for the purposes of this article.
 
 (History: Amended by Stats. 2023, Ch. 132, Sec. 41.   (AB 1760)   Effective January 1, 2024.)
+-------------------------------------------
+
+2081.3.
+
+(a) If a species proposed for listing becomes listed as an endangered, threatened, or candidate species pursuant to this chapter, then further authorization or approval shall not be required for a take of that species proposed for listing, if all of the following conditions are met:
+
+(1) The species proposed for listing was included as a covered species in a permit previously issued by the department pursuant to subdivision (b) of Section 2081 for incidental take.
+
+(2) The incidental take is caused by a renewable electrical generation facility, as defined in Section 25741 of the Public Resources Code.
+
+(3) The take is in
+ compliance with the terms of Section 2081.
+
+(b) On or before January 31, 2033, the department shall compile and post a summary table on its internet website that includes, at a minimum, all of the following information for calendar years 2027 to 2032, inclusive:
+
+(1) The projects that included a species proposed for listing as a covered species in a take authorization pursuant to Section 2081, including identification of the species concerned and if the species proposed for listing advanced to candidacy or listing.
+
+(2) Any additional relevant information as determined by the department.
+
+(c) For purposes of this section, “species proposed for listing” means a species recommended by the department or petitioned by an interested party for listing as an
+ endangered or threatened species pursuant to this chapter before the commission determines if the species will be designated as a candidate species.
+
+(History: Added by Stats. 2026, Ch. 357, Sec. 3.   (AB 550)   Effective January 1, 2027.)
 -------------------------------------------
 
 2081.4.
@@ -13187,6 +13358,206 @@ On or before June 30 of each fiscal year, the agency shall report on its interne
 
 
 
+CHAPTER 14. California Wildlife Coexistence Act [2960. - 2975.]
+
+
+
+  ARTICLE 1. General Provisions [2960. - 2963.]
+
+2960.
+
+This chapter shall be known, and may be cited, as the California Wildlife Coexistence Act.
+
+(History: Added by Stats. 2026, Ch. 820, Sec. 2.   (SB 1135)   Effective January 1, 2027.)
+-------------------------------------------
+
+2961.
+
+It is the policy of the state that the management of wildlife shall include an emphasis on the safe coexistence of humans and wildlife through department-led efforts to reduce, minimize, and mitigate conflicts. These efforts shall also seek to align with the state’s conservation, public safety, environmental planning, and climate adaptation goals and to be accomplished through coordination and cooperation between the department and wildlife coexistence partners.
+
+(History: Added by Stats. 2026, Ch. 820, Sec. 2.   (SB 1135)   Effective January 1, 2027.)
+-------------------------------------------
+
+2962.
+
+For purposes of this chapter, “wildlife coexistence partners” means local, state, and federal agencies, nonprofit organizations, federally recognized tribes, non-federally recognized California Native American tribes included on the contact list maintained by the Native American Heritage Commission, other entities, and academic programs.
+
+(History: Added by Stats. 2026, Ch. 820, Sec. 2.   (SB 1135)   Effective January 1, 2027.)
+-------------------------------------------
+
+2963.
+
+The department may adopt regulations to avoid or minimize human-wildlife conflict or to implement the provisions of this chapter.
+
+(History: Added by Stats. 2026, Ch. 820, Sec. 2.   (SB 1135)   Effective January 1, 2027.)
+-------------------------------------------
+
+
+
+  ARTICLE 2. The Wildlife Coexistence Program [2965. - 2967.]
+
+2965.
+
+Upon appropriation by the Legislature, the department shall establish the Wildlife Coexistence Program to manage and promote wildlife coexistence by conducting all of the following activities:
+
+(a) Managing, tracking, and responding to wildlife calls, reports, and incident responses related to human-wildlife conflict, depredation, animal welfare, and
+ wildlife health issues.
+
+(b) Avoiding, minimizing, and mitigating conflicts between humans and wildlife by proactively and continuously implementing best practices that emphasize effective, economically and logistically feasible, and ecologically appropriate nonlethal conflict resolution solutions developed using best available science and indigenous knowledge.
+
+(c) Investigating, documenting, and analyzing reported human-wildlife incidents, including, but not limited to, depredation, perceived or actual human-wildlife conflicts,
+ animal welfare, and wildlife health issues.
+
+(d) Maintaining a statewide wildlife incident reporting tool.
+
+(e) Consistent with existing law, supporting community-based efforts in coordination with wildlife coexistence partners and providing technical assistance, resources, and recommendations.
+
+(f) Conducting ongoing public outreach and education.
+
+(g) Implementing the provisions of this chapter.
+
+(History: Added by Stats. 2026, Ch. 820, Sec. 2.   (SB 1135)   Effective January 1, 2027.)
+-------------------------------------------
+
+2966.
+
+Upon appropriation by the Legislature, including the cost for implementation, the department may provide resources to wildlife coexistence partners to support efforts required for the Wildlife Coexistence Program pursuant to Section 2965 and the California Wolf-Livestock Coexistence and Compensation Program pursuant to Section
+ 2970.
+
+(History: Added by Stats. 2026, Ch. 820, Sec. 2.   (SB 1135)   Effective January 1, 2027.)
+-------------------------------------------
+
+2967.
+
+On or before July 1, 2028, the department shall include on its internet website, accessible to the public, all of the following information:
+
+(a) The annual number, general locations, and species involved in reported human-wildlife conflicts and department responses pursuant to Section
+ 2965.
+
+(b) An inventory of known types of proactive wildlife coexistence activities available to the department within each region and statewide, including community-based and tribal efforts.
+
+(c) Descriptions of resources provided pursuant to Section 2966, including recipients, regions, and dollar amounts.
+
+(d) Depredation permits issued by
+ species, damage type, and regions.
+
+(e) The outcomes of the California Wolf-Livestock Coexistence and Compensation Program pursuant to Section 2970, including a list of any resources funded by activity, county, and wolf pack.
+
+(f) The department shall update this information each year on or before January 31.
+
+(History: Added by Stats. 2026, Ch. 820, Sec. 2.   (SB 1135)   Effective January 1, 2027.)
+-------------------------------------------
+
+
+
+  ARTICLE 3. The California Wolf-Livestock Coexistence and Compensation Program [2970. - 2970.]
+
+2970.
+
+(a) The Wolf-Livestock Compensation Pilot Program established pursuant to the annual Budget Act of 2021 shall be renamed the California Wolf-Livestock Coexistence and Compensation Program.
+
+(b) Upon appropriation by the Legislature, including the cost for implementation, the department shall establish the California Wolf-Livestock Coexistence and Compensation Program to
+ provide resources to eligible participants for all of the following:
+
+(1) Providing equipment, information, and resources for practices used to proactively and nonlethally deter wolf attacks on livestock.
+
+(2) Compensation for confirmed or probable losses of livestock verified by the department to have been caused by wolves.
+
+(3) Compensation for indirect impacts on livestock from the presence of wolves.
+
+(c) (1) At least 50 percent of the funds appropriated to the program shall be used for purposes of paragraph (1) of subdivision (b).
+
+(2) If the balance of funds for the
+ program falls below one million dollars ($1,000,000), at least 25 percent of the funds appropriated to the program shall be used for purposes of paragraph (1) of subdivision (b).
+
+(3) If the balance falls below one hundred thousand dollars ($100,000), funds appropriated to the program are not required to, but may, be used for purposes of paragraph (1) of subdivision (b).
+
+(d) (1) To be eligible for any resources from the program for the purposes of paragraphs (2) and (3) of subdivision (b), a participant within an area defined by the department as pack territory or an area of wolf activity shall have adopted, implemented, and documented, as practicable, proper and ongoing deployment of proactive, nonlethal conflict reduction measures approved by the
+ department.
+
+(2) Outside an area identified by the department as pack territory
+ or an area of wolf activity, a participant is eligible for program resources for up to two confirmed or probable losses within any 12-month period. Eligibility for compensation for subsequent losses is contingent upon the participant adopting, implementing, and documenting, as practicable, proper and ongoing deployment of proactive, nonlethal conflict reduction measures approved by the department.
+
+(e) In determining eligibility for the program for purposes of subdivision (d), the department shall consider all relevant factors relating to the practicability of adopting, implementing, and documenting proper and ongoing deployment of proactive, nonlethal conflict reduction measures approved by the department, including, but not limited to, the following:
+
+(1) The
+ availability of funds appropriated pursuant to paragraph (1) of subdivision (b).
+
+(2) The costs to a participant of implementing proactive, nonlethal conflict reduction measures.
+
+(3) The extent that routine agricultural practices and animal husbandry practices, or alterations in those practices undertaken in response to the presence of wolves, may represent adequate proactive, nonlethal conflict reduction measures.
+
+(4) The extent that a permittee or lessee is contractually approved to implement certain proactive, nonlethal conflict reduction measures.
+
+(5) The extent that a participant had sufficient time to implement proactive, nonlethal conflict reduction
+ measures before suffering
+ additional losses.
+
+(6) Whether terrain conditions exist that would impede the effectiveness of proactive, nonlethal conflict reduction measures.
+
+(History: Added by Stats. 2026, Ch. 820, Sec. 2.   (SB 1135)   Effective January 1, 2027.)
+-------------------------------------------
+
+
+
+  ARTICLE 4. The Wildlife Coexistence Technical Advisory Committee [2975. - 2975.]
+
+2975.
+
+(a) Upon appropriation by the Legislature, the department shall establish the Wildlife Coexistence Technical Advisory Committee to provide technical guidance, public input, and programmatic recommendations related to the department’s wildlife coexistence efforts.
+
+(b) The advisory committee shall advise the department on all of the following:
+
+(1) Best available science, indigenous knowledge, and management practices for reducing human-wildlife conflict.
+
+(2) Development, implementation, and evaluation of wildlife coexistence programs.
+
+(3) Program metrics, data collection standards, and reporting practices.
+
+(4) Equity and geographic balance in program design, resource allocation, and funding distribution.
+
+(5) Opportunities for coordination and collaboration with wildlife coexistence partners.
+
+(c) The advisory committee shall consist of no fewer than 11 and no more than 15 members, appointed by the director, representing expertise or experience in one or more of the following areas, with no more than two people from each category:
+
+(1) Public safety.
+
+(2) Wildlife biology or ecology.
+
+(3) Human-wildlife conflict mitigation or coexistence practices.
+
+(4) Tribal natural resource management or indigenous knowledge.
+
+(5) Conservation or environmental
+ interests.
+
+(6) Rural community.
+
+(7) Agricultural interests.
+
+(8) Animal behavior or veterinary science.
+
+(9) Land
+ management or wildlife connectivity.
+
+(10) Urban community or local government interests.
+
+(11) Wildlife rehabilitation.
+
+(d) Members shall serve three-year terms and may
+ be reappointed. Initial appointments may include shorter terms to ensure staggering.
+
+(e) Members of the advisory committee shall serve without compensation.
+
+(f) The advisory committee shall meet at least twice per year, or more frequently at the request of the department.
+
+(g) The department shall consider, but is not required to adopt, recommendations made by the advisory committee.
+
+(History: Added by Stats. 2026, Ch. 820, Sec. 2.   (SB 1135)   Effective January 1, 2027.)
+-------------------------------------------
+
+
+
 ======================================================================
 
 DIVISION 4. BIRDS AND MAMMALS [3000. - 4903.]
@@ -15478,6 +15849,13 @@ The department shall develop a statewide elk management plan, consistent with th
 (History: Added by Stats. 2012, Ch. 595, Sec. 5.   (SB 1221)   Effective January 1, 2013.)
 -------------------------------------------
 
+3960.7.
+
+Notwithstanding Section 3960, the pursuit of wolves by dogs that are guarding or protecting livestock or crops on property owned, leased, or rented by the owner of the dogs, is not prohibited if the dogs are maintained with, and remain in reasonable proximity to, the livestock or crops being guarded or protected.
+
+(History: Added by Stats. 2026, Ch. 820, Sec. 3.   (SB 1135)   Effective January 1, 2027.)
+-------------------------------------------
+
 3961.
 
 (a) Whenever an employee of the department is not present to carry out the provisions of Section 3960 with respect to any dog inflicting injury or immediately threatening to inflict injury to any deer, elk, or prong-horned antelope during the closed season for these mammals, any property owner, lessee, person holding a permit for the purpose of grazing livestock, or their employee, may seize or dispatch the dog if it is found on their land or premises without the permission of the person who is in immediate possession of the land. If the dog has on it any readily visible identification tag or license tag as prescribed by Section 30951 of the Food and Agricultural Code, and the dog is found in the act of immediately threatening to injure deer, elk, or prong-horned antelope, the dog may only
@@ -16161,12 +16539,9 @@ Any person legally killing a deer in this state shall have the tag for that deer
 
 4370.
 
-(a) In every area in which deer may lawfully be taken during the general open season there is an archery season for the taking of deer with bow and arrow. The season for each area shall be as the commission may prescribe, with a minimum interposing interval of three days immediately preceding the regular open season on deer in that area. Except as provided in subdivision (b), a person taking or attempting to take deer during such archery season shall neither carry, nor have under his or her immediate control, any firearm of any kind.
+In every area in which deer may lawfully be taken during the general open season there is an archery season for the taking of deer with bow and arrow. The season for each area shall be as the commission may prescribe, with a minimum interposing interval of three days immediately preceding the regular open season on deer in that area.
 
-(b) A peace officer listed in Chapter 4.5 (commencing with Section 830) of Title 3 of Part 2 of the Penal Code, whether active or honorably retired, may
- carry a firearm capable of being concealed on his or her person while engaged in the taking of deer with bow and arrow in accordance with subdivision (a), but shall not take or attempt to take deer with the firearm.
-
-(History: Amended by Stats. 2012, Ch. 711, Sec. 1.   (SB 1367)   Effective January 1, 2013.)
+(History: Amended by Stats. 2026, Ch. 132, Sec. 1.   (AB 1912)   Effective January 1, 2027.)
 -------------------------------------------
 
 4371.
@@ -17278,13 +17653,13 @@ The department shall adopt regulations to carry out Section 5653 and may adopt r
 
 5654.
 
-(a) (1) The director, after a notification of a spill or discharge, as those terms are defined in Section 8670.3 of the Government Code, where any fishing, including all commercial, recreational, and nonlicensed subsistence fishing, may take place, or where aquaculture operations are taking place, may close all waters in the vicinity of the spill or discharge or where the spilled or discharged material has spread, or is likely to spread, to the take of all fish or shellfish, or may restrict the take or possession of all fish or shellfish, in those waters. In determining where a spill or discharge is likely to spread, the director shall consult with the Administrator of the Office of Spill Prevention and Response. At the time of closure, the department shall make all reasonable efforts to notify the public of
- the closure, including notification to commercial and recreational fishing organizations, and posting of warnings on public piers and other locations where subsistence fishing is known to occur. The department shall coordinate, when possible, with local and regional agencies and organizations to expedite public notification.
+(a) (1) The director, after a notification of a spill or discharge, as those terms are defined in Section 8670.3 of the Government Code, where any fishing, including all commercial, recreational, and nonlicensed subsistence fishing, may take place, or where aquaculture operations are taking place, may close all waters in the vicinity of the spill or discharge or where the spilled or discharged material has spread, or is likely to spread, to the take of all fish or shellfish, or may restrict the take or possession of all fish or shellfish in those waters. In determining where a spill or discharge is likely to
+ spread, the director shall consult with the Administrator of the Office of Spill Prevention and Response. At the time of closure, the department shall make all reasonable efforts to notify the public of the closure, including notification to commercial and recreational fishing organizations, and posting of warnings on public piers and other locations where subsistence fishing is known to occur. The department shall coordinate, when possible, with local and regional agencies and organizations to expedite public notification.
 
-(2) Closure pursuant to paragraph (1) shall be required if the Office of Environmental Health Hazard Assessment finds that a public health threat exists or is likely to exist. In determining the need for a closure, the director shall initiate consultation with the Office of Environmental Health Hazard Assessment no later than 24 hours after a notification of a spill or discharge regarding the likelihood of a public health threat, if any of the following conditions are met:
+(2) Closure pursuant to paragraph (1) shall be required if the Office of Environmental Health Hazard Assessment finds that a public health threat exists or is likely to exist. In determining the need for a closure, the director shall initiate consultation with the Office of Environmental Health Hazard Assessment no later than 24 hours after a notification of a spill or discharge regarding the likelihood of a public health
+ threat, if any of the following conditions are met:
 
-(A) There is a reported volume of one or more barrels of oil spilled or discharged in
- inland or estuarine waters or enclosed bays.
+(A) There is a reported volume of one or more barrels of oil spilled or discharged in inland or estuarine waters or enclosed bays.
 
 (B) There is a reported volume of one or more barrels of oil spilled or discharged and the oil is impacting coastal shorelines.
 
@@ -17292,34 +17667,34 @@ The department shall adopt regulations to carry out Section 5653 and may adopt r
 
 (3) If none of the conditions in paragraph (2) are met, the director may consult with the Office of Environmental Health Hazard Assessment regarding the likelihood of a public health threat.
 
-(b) Within 48 hours after a closure pursuant to subdivision (a), both of the following shall occur:
+(b) Within 48 hours after a closure pursuant to subdivision (a), both of the following
+ shall occur:
 
-(1) The Office of Environmental Health Hazard Assessment shall assess the danger posed to the public from fishing in the area
- where the spill or discharge occurred or spread, and the danger of consuming fish or shellfish taken in the area where the spill or discharge occurred or spread.
+(1) The Office of Environmental Health Hazard Assessment shall assess the danger posed to the public from fishing in the area where the spill or discharge occurred or spread, and the danger of consuming fish or shellfish taken in the area where the spill or discharge occurred or spread.
 
 (2) The director shall, in consultation with the Office of Environmental Health Hazard Assessment, determine whether the areas closed to the take of fish or shellfish should be revised to prevent any potential take or consumption of any fish or shellfish that may have been contaminated by the spill or discharge, as determined pursuant to paragraph (1).
 
-(c) Within 48 hours after a closure pursuant to subdivision (a), or as soon as is feasible, the director, in consultation with the Office of Environmental Health Hazard Assessment, shall assess and determine the potential danger from consuming fish or shellfish that have been contained in a recirculating seawater tank onboard a vessel that may become contaminated by the
- vessel’s movement through an area where the spill or discharge occurred or spread.
+(c) Within 48 hours after a closure pursuant to subdivision (a), or as soon as is feasible, the director, in consultation with the Office of Environmental Health Hazard
+ Assessment, shall assess and determine the potential danger from consuming fish or shellfish that have been contained in a recirculating seawater tank onboard a vessel that may become contaminated by the vessel’s movement through an area where the spill or discharge occurred or spread.
 
 (d) If the Office of Environmental Health Hazard Assessment finds in the assessment pursuant to subdivision (b) that there is no significant risk to the public or to the fisheries, the director may immediately reopen a closed area and waive the testing requirements of subdivision (e).
 
-(e) Except under the conditions specified in subdivision (d), after complying with subdivisions (a) and (b), the director, in consultation with the Office of Environmental Health Hazard Assessment, within seven days after a closure, shall order expedited tests of fish or shellfish that would have been open for take for commercial, recreational, or subsistence purposes in the closed area if not for the closure, to determine the levels of contamination, if any, and whether the fish or shellfish is safe for human
- consumption.
+(e) Except under the conditions specified in subdivision (d), after complying with subdivisions (a) and (b), the director, in consultation with the Office of Environmental Health Hazard Assessment, within seven days after a closure, shall order expedited tests of fish or shellfish that would have been open for take for
+ commercial, recreational, or subsistence purposes in the closed area if not for the closure, to determine the levels of contamination, if any, and whether the fish or shellfish is safe for human consumption.
 
 (f) (1) As soon as possible after receiving a notification from the Office of Environmental Health Hazard Assessment that no threat to human health exists from the spill or discharge or that no contaminant from the spill or discharge is present that could contaminate fish or shellfish, the director shall reopen the areas closed pursuant to this section in a manner that promotes fair and orderly fisheries. The director shall maintain a closure in any remaining portion of the closed area where the Office of Environmental Health Hazard Assessment finds contamination from the spill or discharge persists that may adversely affect human health.
 
-(2) The director, in consultation with the commission, may also maintain a closure in any remaining portion of the closed area where commercial fishing or aquaculture occurs and where the department determines,
- pursuant to this paragraph, that contamination from the spill or discharge persists that may cause the waste of commercial fish or shellfish as regulated by Section 7701.
+(2) The
+ director, in consultation with the commission, may also maintain a closure in any remaining portion of the closed area where commercial fishing or aquaculture occurs and where the department determines, pursuant to this paragraph, that contamination from the spill or discharge persists that may cause the waste of commercial fish or shellfish as regulated by Section 7701.
 
 (g) To the extent feasible, the director shall consult with representatives of commercial and recreational fishing associations and subsistence fishing communities regarding the extent and duration of a closure, testing protocols, and findings. If a spill or discharge occurs within the lands governed by a Native American tribe or affects waters flowing through tribal lands, or tribal fisheries, the director shall consult with the affected tribal governments.
 
-(h) The director shall, and the Office of Environmental Health Hazard Assessment may, seek full reimbursement from the responsible party or parties for the spill or discharge for all reasonable costs incurred by the department or the Office of Environmental
- Health Hazard Assessment, respectively, in carrying out this section, including, but not limited to, all testing.
+(h) The director shall, and the Office of Environmental
+ Health Hazard Assessment may, seek full reimbursement from the responsible party or parties for the spill or discharge for all reasonable costs incurred by the department or the Office of Environmental Health Hazard Assessment, respectively, in carrying out this section, including, but not limited to, all testing.
 
 (i) It is unlawful to take any fish or shellfish from any waters closed pursuant to this section or to otherwise violate any restriction imposed pursuant to this section.
 
-(History: Amended by Stats. 2025, Ch. 237, Sec. 1.   (SB 839)   Effective January 1, 2026.)
+(History: Amended by Stats. 2026, Ch. 57, Sec. 36.   (SB 1433)   Effective January 1, 2027.)
 -------------------------------------------
 
 5655.
@@ -20539,30 +20914,51 @@ This section, and any regulations of the commission relating thereto, shall supe
 
 7380.
 
-(a) In addition to a valid California sport fishing license and any applicable sport license stamp issued pursuant to this code, after January 1, 1993, a person taking steelhead trout in inland waters shall have in his or her possession a valid nontransferable steelhead trout fishing report-restoration card issued by the department. The cardholder shall record certain fishing information on the card as designated by the department. The month, day, and location fished shall be recorded before the cardholder begins fishing for the day and when the cardholder moves to another location listed on the back of the report-restoration card. The cardholder shall immediately record catch information upon keeping a steelhead trout and immediately record catch information regarding released steelhead trout whenever the cardholder finishes fishing for the day, or moves to another location listed on the back of the report-restoration card. The cardholder shall return the card to the department on a schedule or date established by the department.
+(a) In addition to a valid California sport fishing license and any applicable sport license stamp issued pursuant to this code, after January 1, 1993, a person taking steelhead trout in inland waters shall have in their possession a valid nontransferable steelhead trout fishing report-restoration card issued by the department. The cardholder shall record certain fishing information on the card as designated by the department. The month, day, and location fished shall be recorded before the cardholder begins fishing for the day and when the cardholder moves to another location listed on the back of the report-restoration card. The cardholder shall immediately record catch information upon keeping a steelhead trout and immediately record catch
+ information regarding released steelhead trout whenever the cardholder finishes fishing for the day, or moves to another location listed on the back of the report-restoration card. The cardholder shall return the card to the department on a schedule or date established by the department.
 
-(b) The base fee for the card shall be five dollars ($5) for the 2004 license year, which may be adjusted annually thereafter pursuant to Section 713. The funds received by the department from the sale of the card shall be deposited in the Fish and Game Preservation Fund and shall be available for expenditure upon appropriation by the Legislature. The department shall maintain the internal accountability necessary to ensure that all restrictions and requirements pertaining to the expenditure of these funds are met.
+(b) The base fee for the card shall be five dollars ($5) for the 2004 license year, which may be adjusted annually thereafter pursuant to Section 713. The funds received by the department from the sale of the card shall be deposited in the Fish and Game Preservation Fund and shall be available for expenditure upon appropriation by the Legislature. The department
+ shall maintain the internal accountability necessary to ensure that all restrictions and requirements pertaining to the expenditure of these funds are met.
 
-(c) The commission shall adopt regulations necessary to implement this section. These regulations shall include, but not be limited to, procedures necessary to obtain appropriate steelhead trout resources management information, a requirement that the card contain a statement explaining potential uses of the funds received as authorized by Section 7381, and a requirement that the cards be returned to the department.
+(c) (1) A person who does not return a steelhead trout fishing report-restoration card by the date established by the department shall be assessed a late or nonreturn fee, and the department shall not sell a steelhead trout fishing report-restoration card for a subsequent year to that person until the late or nonreturn fee is paid in full.
 
-(History: Amended by Stats. 2006, Ch. 297, Sec. 1.   Effective January 1, 2007.   Repealed as of January 1, 2027, pursuant to Section 7382.)
+(2) The base fee for the late or nonreturn fee shall be twenty dollars ($20) for the 2028
+ license year, and may be adjusted annually thereafter pursuant to Section 713.
+
+(3) The funds received by the department from late or nonreturn fee assessments shall be treated in the same manner as the card revenue pursuant to subdivision (b).
+
+(4) The department or commission shall not waive the late or
+ nonreturn fee established pursuant to this subdivision.
+
+(d) The commission shall adopt regulations necessary to implement this section. These regulations shall include, but not be limited to, procedures necessary to obtain appropriate steelhead trout resources management information, a requirement that the card contain a statement explaining potential uses of the funds received as authorized by Section 7381, and a requirement that the cards be returned to the department.
+
+(History: Amended by Stats. 2026, Ch. 707, Sec. 1.   (SB 1393)   Effective January 1, 2027.   Repealed as of January 1, 2032, pursuant to Section 7382.)
 -------------------------------------------
 
 7381.
 
 (a) Revenue received pursuant to Section 7380 may be expended, upon appropriation by the Legislature, only to monitor, restore, or enhance steelhead trout resources consistent with Sections 6901 and 6902, and to administer the fishing report-restoration card program. The department shall submit all proposed expenditures, including proposed expenditures for administrative purposes, to the Advisory Committee on Salmon and Steelhead Trout for review and comment before submitting a request for inclusion of the appropriation in the annual Budget Act. The committee may recommend revisions in any proposed expenditure to the Legislature and the commission.
 
-(b) The department shall report to the Legislature on or before July 1,
- 2025, regarding the steelhead trout fishing report-restoration card program’s projects undertaken using revenues derived pursuant to that program, the benefits derived, and its recommendations for revising the fishing report-restoration card requirement, if any. The report submitted pursuant to this subdivision shall be submitted in compliance with Section 9795 of the Government Code.
+(b) (1) The department shall report to the Legislature on or before July 1, 2030, regarding the steelhead trout fishing report-restoration card program’s projects undertaken using revenues derived pursuant to that program, the benefits derived, and its recommendations for revising the fishing report-restoration card requirement, if any.
 
-(History: Amended by Stats. 2024, Ch. 72, Sec. 4.   (SB 156)   Effective July 2, 2024.   Repealed as of January 1, 2027, pursuant to Section 7382.)
+(2) In the main body of the report, described in paragraph (1), the department shall do all of the following:
+
+(A) Report on the number of card sales and related card return rates.
+
+(B) Evaluate and discuss the constraints and uncertainty of the fishing effort data.
+
+(C) Describe how the report card data is used in conjunction with other relevant, credible science, as defined in Section 33, to inform management decisions.
+
+(3) The report submitted pursuant to this subdivision shall be submitted in compliance with Section 9795 of the Government Code.
+
+(History: Amended by Stats. 2026, Ch. 707, Sec. 2.   (SB 1393)   Effective January 1, 2027.   Repealed as of January 1, 2032, pursuant to Section 7382.)
 -------------------------------------------
 
 7382.
 
-This article shall remain in effect only until January 1, 2027, and as of that date is repealed.
+This article shall remain in effect only until January 1, 2032, and as of that date is repealed.
 
-(History: Amended by Stats. 2024, Ch. 72, Sec. 5.   (SB 156)   Effective July 2, 2024.   Repealed as of January 1, 2027, by its own provisions.   Note: Repeal affects Article 6, commencing with Section 7380.)
+(History: Amended by Stats. 2026, Ch. 707, Sec. 3.   (SB 1393)   Effective January 1, 2027.   Repealed as of January 1, 2032, by its own provisions.   Note: Repeal affects Article 6, commencing with Section 7380.)
 -------------------------------------------
 
 
@@ -22924,7 +23320,7 @@ Whenever it is necessary to prevent overutilization or to ensure efficient and e
 
 
 
-  ARTICLE 6. Crab [8275. - 8285.]
+  ARTICLE 6. Crab [8275. - 8286.]
 
 8275.
 
@@ -22963,18 +23359,17 @@ Except as provided in Section 8276.2 or 8277:
 
 (1) “California Dungeness Crab Fishing Gear Working Group” means the California Dungeness Crab Fishing Gear Working Group established by the department, in partnership with the Ocean Protection Council and the National Marine Fisheries Service, on September 21, 2015, and as defined by its most recent charter as it may be amended from time to time.
 
-(2) “Risk assessment and mitigation program” means the program developed by the California Dungeness Crab Fishing Gear Working Group, as that program may be amended from time to time until the regulations are adopted pursuant to subdivision (b), to identify and assess elevated levels of
- entanglement risk and determine the need for management options to reduce the risk of entanglement.
+(2) “Risk assessment and mitigation program” means the program developed by the California Dungeness Crab Fishing Gear Working Group, as that program may be amended from time to time until the regulations
+ are adopted pursuant to subdivision (b), to identify and assess elevated levels of entanglement risk and determine the need for management options to reduce the risk of entanglement.
 
-(b) The department, in consultation with the California Dungeness Crab Fishing Gear Working Group and other stakeholders, shall adopt regulations establishing criteria and protocols to evaluate and respond to the potential risk of marine life entanglement. The regulations shall include, but are not limited to, the risk assessment and mitigation program, and the use of alternative gear only after the season is open pursuant to the risk assessment and
- mitigation program that may otherwise be prohibited as prescribed by the department.
- Upon the effective date of the regulations, the director may restrict the take of Dungeness crab pursuant to the protocols and criteria.
+(b) The department, in consultation with the California Dungeness Crab Fishing Gear Working Group and other stakeholders, shall adopt regulations establishing criteria and protocols to evaluate and respond to the potential risk of marine life entanglement. The regulations shall include, but are not limited to, the risk assessment and mitigation program, and the use of alternative gear only after the season is open pursuant to the risk assessment and mitigation program that may otherwise be prohibited as prescribed by the department. Upon the effective date of the regulations, the director may restrict the take of Dungeness crab pursuant to the
+ protocols and criteria.
 
 (c) Unless otherwise prescribed by regulation, it is unlawful to take or possess Dungeness crab from any waters closed, or otherwise violate any restriction on take imposed, pursuant to this section.
 
-(d) This section shall remain in effect only until January 1, 2030, and as of that date is repealed.
+(d) This section shall remain in effect only until January 1, 2037, and as of that date is repealed.
 
-(History: Amended by Stats. 2023, Ch. 876, Sec. 12.   (SB 500)   Effective January 1, 2024.   Repealed as of January 1, 2030, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 707, Sec. 4.   (SB 1393)   Effective January 1, 2027.   Repealed as of January 1, 2037, by its own provisions.)
 -------------------------------------------
 
 8276.2.
@@ -22983,8 +23378,8 @@ Except as provided in Section 8276.2 or 8277:
 
 (b) (1) On or about November 1 of each year, the director may authorize one or more operators of commercial fishing vessels to take and land a limited number of Dungeness crab for the purpose of quality testing according to a testing program conducted by, or on behalf of, the Pacific States Marine Fisheries Commission or an entity approved by the department.
 
-(2) (A) The
- meat extracted from Dungeness crab tested pursuant to paragraph (1) may be sold by the entity approved by the department and revenues from that sale may be used for purposes of managing the testing program. Revenues shall be deposited in an account managed and overseen by the Pacific States Marine Fisheries Commission.
+(2) (A) The meat
+ extracted from Dungeness crab tested pursuant to paragraph (1) may be sold by the entity approved by the department and revenues from that sale may be used for purposes of managing the testing program. Revenues shall be deposited in an account managed and overseen by the Pacific States Marine Fisheries Commission.
 
 (B) For purposes of the testing program, the department shall develop guidelines after consulting with representatives of the California Dungeness crab industry, which shall include California delegates to the Tri-State Dungeness Crab Commission or members of the California Dungeness Crab Task Force, or both. The guidelines shall include the following:
 
@@ -22996,12 +23391,12 @@ Except as provided in Section 8276.2 or 8277:
 (iii) Guidelines that establish measures to track crab caught for purposes of the testing program, including, but not limited to, the guideline that all crab caught and sold for the testing program shall be canned.
 
 (c) The director shall order the opening of the Dungeness crab season in Districts 6, 7, 8, and 9 on December 1 if the quality tests authorized in subdivision (b) indicate the Dungeness crabs are not soft-shelled or low quality. The entity authorized to conduct the approved testing program may test, or cause to be
- tested, crabs taken for quality and soft shells pursuant to the approved testing program. If the tests are conducted on or about November 1 and result in a finding that Dungeness crabs are soft-shelled or low quality, the director shall authorize a second test to be conducted on or about November 15 pursuant to the approved testing program. If the second test results in a finding that Dungeness crabs are soft-shelled or low quality, the director may order the season opening delayed for a period of 15 days and may authorize a third test to be conducted on or about December 1. If the third test results in a finding that Dungeness crabs remain soft-shelled or of low quality, the director may order the season opening delayed for a period of an additional 15 days and authorize a fourth test to be conducted. This procedure may continue to be followed, except that tests shall not be conducted after
- January 15 for that season, and the season opening shall not be delayed by the director later than January 15.
+ tested, crabs taken for quality and soft shells pursuant to the approved testing program. If the tests are conducted on or about November 1 and result in a finding that Dungeness crabs are soft-shelled or low quality, the director shall authorize a second test to be conducted on or about November 15 pursuant to the approved testing program. If the second test results in a finding that Dungeness crabs are soft-shelled or low quality, the director may order the season opening delayed for a period of 15 days and may authorize a third test to be conducted on or about December 1. If the third test results in a finding that Dungeness crabs remain soft-shelled or of low quality, the director may order the season opening delayed for a period of an additional 15 days and authorize a fourth test to be conducted. This procedure may continue to be followed, except that tests shall not be conducted after January
+ 15 for that season, and the season opening shall not be delayed by the director later than January 15.
 
-(d) This section shall become inoperative on April 1, 2029, and, as of January 1, 2030, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2030, deletes or extends the dates on which it becomes inoperative and is repealed.
+(d) This section shall become inoperative on January 1, 2037, and, as of January 1, 2038, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2038, deletes or extends the dates on which it becomes inoperative and is repealed.
 
-(History: Amended by Stats. 2018, Ch. 663, Sec. 3.   (SB 1310)   Effective September 21, 2018.   Inoperative April 1, 2029.    Repealed as of January 1, 2030, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 707, Sec. 5.   (SB 1393)   Effective January 1, 2027.   Inoperative January 1, 2037, by its own provisions.    Repealed as of January 1, 2038, by its own provisions.)
 -------------------------------------------
 
 8276.3.
@@ -23010,10 +23405,10 @@ Except as provided in Section 8276.2 or 8277:
 
 (b) If there is any delay in the opening of the Dungeness crab season pursuant to Section 8276.2, the opening date in Districts 6, 7, 8, and 9 shall be preceded by a 64-hour gear setting period, as ordered by the director.
 
-(c) This section shall become inoperative on April 1, 2029, and, as of January 1, 2030, is repealed, unless a later enacted statute, that becomes
- operative on or before January 1, 2030, deletes or extends the dates on which it becomes inoperative and is repealed.
+(c) This section shall become inoperative on January 1, 2037, and, as of January 1, 2038, is repealed, unless a later enacted statute, that becomes
+ operative on or before January 1, 2038, deletes or extends the dates on which it becomes inoperative and is repealed.
 
-(History: Amended by Stats. 2018, Ch. 663, Sec. 4.   (SB 1310)   Effective September 21, 2018.   Inoperative April 1, 2029.    Repealed as of January 1, 2030, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 707, Sec. 6.   (SB 1393)   Effective January 1, 2027.   Inoperative January 1, 2037, by its own provisions.    Repealed as of January 1, 2038, by its own provisions.)
 -------------------------------------------
 
 8276.4.
@@ -23024,7 +23419,8 @@ Except as provided in Section 8276.2 or 8277:
 
 (2) One nonvoting representative of the University of California Sea Grant, appointed by the University of California Sea Grant.
 
-(3) Seven members appointed by the Chair of the Ocean Protection Council following a public solicitation for nominations, as follows:
+(3) Seven members appointed by the Chair of the Ocean Protection Council following a public
+ solicitation for nominations, as follows:
 
 (A) One voting and one nonvoting member representing sport fishing interests.
 
@@ -23038,8 +23434,7 @@ Except as provided in Section 8276.2 or 8277:
 
 (A) Three members from Crescent City.
 
-(B) One member from
- Trinidad.
+(B) One member from Trinidad.
 
 (C) Two members from Eureka.
 
@@ -23057,56 +23452,56 @@ Except as provided in Section 8276.2 or 8277:
 
 (b) (1) Elected members in each port shall represent the following production levels:
 
-(A) For ports with one elected
- member, the member shall represent both the upper and lower production levels.
+(A) For ports with one elected member, the member shall represent both the upper and lower production levels.
 
 (B) For ports with two elected members, one member shall represent the upper production level and one member shall represent the lower production level.
 
 (C) For ports with three elected members, one member shall represent the upper production level, one member shall represent the lower production level, and one member shall represent both the upper and lower production levels.
 
-(2) Upper and lower production levels shall be determined in relation to the average landing, during the five-year period before the beginning of an election cycle, of valid crab permitholders who landed a minimum of 25,000 pounds of crab during that period.
+(2) Upper and lower production levels shall be determined in relation to the average
+ landing, during the five-year period before the beginning of an election cycle, of valid crab permitholders who landed a minimum of 25,000 pounds of crab during that period.
 
-(c) Elections shall be held every three years
- in each port, on a staggered basis across ports, in coordination with the department or the Ocean Protection Council and with support from an administrative team of the Dungeness crab task force. In an election year, all elected members in a port shall be subject to reelection. There is no limit on the number of terms that may be served by any person.
+(c) Elections shall be held every three years in each port, on a staggered basis across ports, in coordination with the department or the Ocean Protection Council and with support from an administrative team of the Dungeness crab task force. In an election year, all elected members in a port shall be subject to reelection. There is no limit on the number of terms that may be served by any person.
 
-(d) (1) Each member appointed pursuant to paragraph (1), (2), or (3) of subdivision (a) shall select an alternate to serve and, if applicable, vote in the member’s place in case of the member’s absence from, or disqualification from participating in, a meeting of the task force. If the position of a member appointed pursuant to one of those paragraphs becomes vacant, the alternate member shall serve until the position is filled as required pursuant to that paragraph.
+(d) (1) Each member appointed pursuant to paragraph (1), (2), or (3) of subdivision (a) shall select an alternate to serve and, if applicable, vote in the member’s place in case of the member’s absence
+ from, or disqualification from participating in, a meeting of the task force. If the position of a member appointed pursuant to one of those paragraphs becomes vacant, the alternate member shall serve until the position is filled as required pursuant to that paragraph.
 
-(2) Each elected member shall select an
- alternate in the same port and production level to serve and vote in the member’s place in case of the member’s absence from, or disqualification from participating in, a meeting of the task force. If the position of the member becomes vacant, the alternate shall serve and vote in the member’s place until the next election is held in the port pursuant to subdivision (c).
+(2) Each elected member shall select an alternate in the same port and production level to serve and vote in the member’s place in case of the member’s absence from, or disqualification from participating in, a meeting of the task force. If the position of the member becomes vacant, the alternate shall serve and vote in the member’s place until the next election is held in the port pursuant to subdivision (c).
 
 (e) The Dungeness crab task force shall do all of the following:
 
-(1) Review and evaluate the commercial Dungeness crab management measures described in Section 8276.5, and make recommendations to the Joint Committee on Fisheries and Aquaculture, the department, and the commission, no later than January 15, 2022, and by January 15 of every third year thereafter through 2028.
+(1) Review and evaluate the commercial Dungeness crab management measures described in Section 8276.5, and make recommendations to the Joint Committee on Fisheries and Aquaculture, the department, and the commission, no later than January 15, 2022, and by January 15 of every third year thereafter through 2038.
 
-(2) Make recommendations by the dates specified in paragraph (1) on all of
- the following: the need for a permanent Dungeness crab advisory committee, the economic impact of the program described in Section 8276.5 on permitholders of different tiers and the economies of different ports, the cost of the program to the department, including enforcement costs, the viability of a buyout program for the permitholders described in subparagraph (G) of paragraph (1) of subdivision (a) of Section 8276.5, refining commercial Dungeness crab management, and the need for statutory changes to accomplish task force objectives.
+(2) Make recommendations by the dates specified in paragraph (1) on all of the following: the need for a permanent Dungeness crab advisory committee, the economic impact of the program described in Section 8276.5 on permitholders of different tiers and the economies of different ports, the cost of the program to the department, including enforcement costs, the viability of a buyout program for the permitholders described in subparagraph (G) of paragraph (1) of subdivision (a) of Section 8276.5, refining commercial
+ Dungeness crab management, and the need for statutory changes to accomplish task force objectives.
 
 (3) In considering commercial Dungeness crab management options, prioritize the review of pot limit restriction options, current and future commercial fishery effort, season modifications, essential fishery information needs, and short- and long-term objectives for improved management.
 
-(f) The task force may establish subcommittees of specific
- user groups from the task force membership to focus on issues specific to commercial harvest or crab processing. The subcommittees shall report their recommendations, if any, to the task force.
+(f) The task force may establish subcommittees of specific user groups from the task force membership to focus on issues specific to commercial harvest or crab processing. The subcommittees shall report their recommendations, if any, to the task force.
 
-(g) The Ocean Protection Council may include in a grant funding to cover department staffing costs, as well as travel costs for task force participants as specified in paragraph (1) of subdivision (a).
+(g) The Ocean Protection Council may include in a grant funding to cover department staffing
+ costs, as well as travel costs for task force participants as specified in paragraph (1) of subdivision (a).
 
 (h) Except as otherwise provided in Section 8276.5, a recommendation shall be forwarded to the Joint Committee on Fisheries and Aquaculture, the department, and the commission upon an affirmative vote of at least two-thirds of the voting members of the task force.
 
-(i) Eligibility to take crab in state waters and offshore for commercial purposes may be subject to restrictions, including, but not limited to, restrictions on the
- number of traps utilized by that person, if either of the following occurs:
+(i) Eligibility to take crab in state waters and offshore for commercial purposes may be subject to restrictions, including, but not limited to, restrictions on the number of traps utilized by that person, if either of the following occurs:
 
-(1) A person holds a California Dungeness crab permit with California landings of less than 5,000 pounds between November 15, 2003, and July 15, 2008, inclusive, as reported in California landings receipts.
+(1) A person holds a California Dungeness crab permit with California landings of less than 5,000 pounds between
+ November 15, 2003, and July 15, 2008, inclusive, as reported in California landings receipts.
 
 (2) A person has purchased a Dungeness crab permit on or after July 15, 2008, from a permitholder whose California landings were less than 5,000 pounds between November 15, 2003, and July 15, 2008, inclusive, as reported in California landings receipts.
 
-(j) This section shall become inoperative on April 1, 2029, and, as of January 1, 2030, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2030, deletes or extends the dates on which it becomes inoperative and is repealed.
+(j) This section shall become inoperative on January 1, 2037, and, as of January 1, 2038, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2038, deletes or extends the dates on which it becomes inoperative and is repealed.
 
-(History: Amended by Stats. 2021, Ch. 757, Sec. 4.   (SB 80)   Effective October 9, 2021.   Inoperative April 1, 2029.    Repealed as of January 1, 2030, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 707, Sec. 7.   (SB 1393)   Effective January 1, 2027.   Inoperative January 1, 2037, by its own provisions.    Repealed as of January 1, 2038, by its own provisions.)
 -------------------------------------------
 
 8276.5.
 
-(a) In consultation with the Dungeness crab task force, or its appointed representatives, the director shall adopt a program, by March 31, 2013, for Dungeness crab trap limits for all California permits. Unless the director finds that there is consensus in the Dungeness crab industry that modifications to the following requirements are more desirable, with evidence of consensus, including, but not limited to, the record of the Dungeness crab task force, the program shall include all of the following requirements:
+(a) In consultation with the Dungeness crab task force, or its appointed representatives, the director shall adopt a program, on or before March 31, 2013, for Dungeness crab trap limits for all California permits. Unless the director finds that there is consensus in the Dungeness crab industry that modifications to the following requirements are more desirable, with evidence of consensus, including, but not limited to, the record of the Dungeness crab task force, the program shall include all of the following requirements:
 
-(1) The program shall contain seven tiers of Dungeness crab trap limits based on California landings receipts under California permits between November 15, 2003, and July 15, 2008, as follows:
+(1) The program shall contain seven tiers of Dungeness crab trap limits based on California landings receipts under California permits between November 15,
+ 2003, and July 15, 2008, as follows:
 
 (A) The 55 California permits with the highest California landings shall receive a maximum allocation of 500 trap tags.
 
@@ -23122,64 +23517,83 @@ Except as provided in Section 8276.2 or 8277:
 
 (G) The California permits described in paragraphs (1) and (2) of subdivision (i) of Section 8276.4 shall receive a maximum allocation of 175 trap tags.
 
-(2) Participants in the program shall meet all of the following requirements:
+(2) A participant in the program shall meet all of the following requirements:
 
-(A) Unless a participant receives a waiver pursuant to paragraph (3), pay a biennial fee for each trap tag issued pursuant to this section to pay the pro rata share of costs of the program, including, but not limited to, informing permitholders of the program, collecting fees, acquiring
- and sending trap tags to permitholders, paying for a portion of enforcement costs, and monitoring the results of the program. The fee shall not exceed five dollars ($5) per trap, per two-year period. All of the trap tags allocated to each permit pursuant to subdivision (a) shall be purchased by the permitholder or the permit shall be void.
+(A) Unless a
+ participant receives a waiver pursuant to paragraph (3), pay a biennial fee for each trap tag issued pursuant to this section to pay the pro rata share of costs of the program, including, but not limited to, informing permitholders of the program, collecting fees, acquiring and sending trap tags to permitholders, paying for a portion of enforcement costs, and monitoring the results of the program. The fee shall not exceed five dollars ($5) per trap, per two-year period. All of the trap tags allocated to each permit pursuant to subdivision (a) shall be purchased by the permitholder or the permit shall be void.
 
 (B) Purchase a biennial crab trap limit permit of not more than one thousand dollars ($1,000) per two-year period to pay for the department’s reasonable regulatory costs.
 
 (C) Not lease a crab trap tag, and transfer a tag only as part of a transaction to purchase a California permitted crab vessel.
 
-(D) A Dungeness crab trap that is fished shall contain a trap tag that is fastened to the main buoy, and an additional tag provided by the permitholder attached to the trap. The
- department shall mandate the information that is required to appear on both buoy and trap tags.
+(D) A Dungeness crab trap that is fished shall contain a trap tag that is fastened to the main buoy, and an additional tag provided by the permitholder attached to the trap. The department shall mandate the information that is required to appear on both buoy and trap tags.
 
-(3) The department shall issue a participant a waiver from the biennial fee for each trap tag described in subparagraph (A) of paragraph (2) if the participant is unable to fish due to mandatory military service and the participant submits a request for a waiver to the department at the same time that the participant renews the permit issued pursuant to subparagraph (B) of paragraph (2). A participant who receives a waiver pursuant to this paragraph shall not apply to the department to fish for Dungeness crab during the first year of the waiver, but may apply to fish for Dungeness crab during the second year of the waiver if the participant pays the full cost of the biennial fee for each trap tag. The department shall not limit the number of times a participant may request a waiver.
+(3) The department shall issue a participant a waiver from the biennial fee for each trap tag described in subparagraph (A) of paragraph (2) if the participant is unable to fish due to mandatory military service and the participant submits a request for a waiver to the department at the same time that the participant renews the permit issued pursuant to subparagraph (B) of
+ paragraph (2). A participant who receives a waiver pursuant to this paragraph shall not apply to the department to fish for Dungeness crab during the first year of the waiver, but may apply to fish for Dungeness crab during the second year of the waiver if the participant pays the full cost of the biennial fee for each trap tag. The department shall not limit the number of times a participant may request a waiver.
 
-(4) Notwithstanding subparagraph (D) of paragraph (2), a vessel may transit state waters with Dungeness crab traps that are not tagged pursuant to subparagraph (D) of paragraph (2) if the traps contain either a valid Oregon or Washington trap tag, no crab species are onboard the vessel, and the traps are not deployed in state waters.
+(4) Notwithstanding subparagraph (D) of paragraph (2), a vessel may transit state waters with Dungeness crab traps that are not tagged pursuant to subparagraph (D) of paragraph (2) if the traps contain either a valid Oregon or Washington trap tag, the traps are not deployed in state waters, and all of the conditions required pursuant to Section 8286 are met.
 
 (5) The department shall annually provide an accounting of all costs associated with the crab trap limit program. The department shall use excess funds collected to reduce the cost of the crab trap limit permit fee or tag fee in subsequent years of the program.
 
-(6) Permitholders may replace lost tags by application to the department and payment of a fee not to exceed the reasonable costs incurred by the department. The department may waive or reduce a fee in the case of catastrophic loss of tags.
+(6) A permitholder may replace lost tags by application to the department and payment of a fee not to exceed the reasonable costs incurred by the department. The department may waive or reduce a fee in the case of catastrophic loss of tags.
 
 (b) (1) In addition to criminal penalties authorized by law, a violation of the requirements of the program created pursuant to this section shall be subject to the following civil penalties:
 
-(A) Conviction of a first offense shall result in a fine of not less than two hundred fifty dollars ($250) and not more than one thousand dollars ($1,000) per illegal trap or fraudulent tag.
+(A) Conviction
+ of a first offense shall result in a fine of not less
+ than two hundred fifty dollars ($250) and not more than one thousand dollars ($1,000) per illegal trap or fraudulent tag.
 
 (B) Conviction of a second offense shall result in a fine of not less than five hundred dollars ($500) and not more than two thousand five hundred dollars ($2,500) per illegal trap or fraudulent tag, and the permit may be suspended for one year.
 
-(C) Conviction of a third offense shall result in a fine of not less than one thousand dollars ($1,000) and not more
- than five thousand dollars ($5,000) per illegal trap or fraudulent tag, and the permit may be permanently revoked.
+(C) Conviction of a third offense shall result in a fine of not less than one thousand dollars ($1,000) and not more than five thousand dollars ($5,000) per illegal trap or fraudulent tag, and the permit may be permanently revoked.
 
-(2) The severity of a penalty within the ranges described in this subdivision shall be based on a determination whether the violation was willful or negligent and other factors.
+(2) The severity of a penalty within the ranges described in this subdivision shall be based on a determination whether
+ the violation was willful or negligent and other factors.
 
 (3) The portion of monetary judgments for noncompliance that are paid to the department shall be deposited in the Dungeness Crab Account created pursuant to subdivision (e).
 
-(c) For the purposes of this section, a proposed recommendation that receives an affirmative vote of at least two-thirds of the voting members of the Dungeness crab task force may be transmitted to the director or the Legislature as a recommendation, shall be considered to be the consensus of the task force, and shall be considered to be evidence of consensus
- in the Dungeness crab industry. Any proposed recommendation that does not receive a vote sufficient to authorize transmittal to the director or Legislature as a recommendation shall be evidence of a lack of consensus by the Dungeness crab task force, and shall be considered to be evidence of a lack of consensus in the crab industry.
+(c) For the purposes of this section, a proposed recommendation that receives an affirmative vote of at least two-thirds of the voting members of the Dungeness crab task force may be transmitted to the director or the Legislature as a recommendation, shall be considered to be the consensus of the task force, and shall be considered to be evidence of consensus in the Dungeness crab industry. Any proposed recommendation that does not receive a vote sufficient to authorize transmittal to the director or Legislature as a recommendation shall be evidence
+ of a lack of consensus by the Dungeness crab task force, and shall be considered to be evidence of a lack of consensus in the crab industry.
 
 (d) The director may modify the program adopted pursuant to subdivision (a), if consistent with the requirements of this section, after consultation with the Dungeness crab task force or its representatives and after the task force has had 60 days or more to review the proposed modifications and recommend any proposed changes. The director may implement the modifications earlier than 60 days after it is sent to the Dungeness crab task force for review, if recommended by the task force.
 
-(e) The Dungeness Crab Account is hereby established in the Fish
- and Game Preservation Fund and the fees collected pursuant to this section shall be deposited in that account. The money in the account shall be used as follows:
+(e) The Dungeness Crab Account is hereby established in the Fish and Game Preservation Fund and the fees collected pursuant to this section shall be deposited
+ in that account. The moneys in the account shall be used as follows:
 
 (1) By the department, upon appropriation by the Legislature, for administering and enforcing the program.
 
-(2) In each fiscal year through the 2029 fiscal year, upon appropriation by the Legislature, of the amount remaining in the account after an allocation pursuant to paragraph (1), the sum of one hundred fifty thousand dollars ($150,000), if available, shall be allocated to the council to support the administration and facilitation of the Dungeness crab task force.
+(2) In each fiscal year through the 2037 fiscal year, upon appropriation by the Legislature, of the amount remaining in the account after an allocation pursuant to paragraph (1), the sum of one hundred fifty thousand dollars ($150,000), if available, shall be allocated to the council to support the administration and facilitation of the Dungeness crab task force.
 
-(f) For purposes of meeting the necessary expenses of initial organization and operation of the program until fees may be collected, or other funding sources may be received, the department may
- borrow money as needed for these expenses from the council. The borrowed money shall be repaid within one year from the fees collected or other funding sources received. The council shall give high priority to providing funds or services to the department, in addition to loans, to assist in the development of the program, including, but not limited to, the costs of convening the Dungeness crab task force, environmental review, and the department’s costs of attending meetings with task force members.
+(3) Beginning in fiscal year 2027, and every two fiscal years thereafter through fiscal year 2037, the amount remaining in the account, not to exceed the remaining balance in the account
+ after the allocations pursuant to paragraphs (1) and (2) are made, and if the account has a prudent reserve, as determined in collaboration with the department and the Department of Finance, shall be made available for appropriation by the Legislature to the Pacific States Marine Fisheries Commission pursuant to Section 8276.6.
+
+(f) For purposes of meeting the necessary expenses of initial organization and operation of the program until fees may be collected, or other funding sources may be received, the department may borrow moneys as needed for these expenses from the council. The borrowed moneys shall be repaid within one year from the fees collected or other funding sources received. The council shall give high priority to providing funds or services to the department, in addition to loans, to assist in the development of the program, including,
+ but not limited to, the costs of convening the Dungeness crab task force, environmental review, and the department’s costs of attending meetings with task force members.
 
 (g) (1) It is the intent of the Legislature that the department, the council, and the Dungeness crab task force work with the Pacific States Marine Fisheries Commission and the Tri-State Dungeness Crab Commission to resolve any issues pertaining to moving the fair start line south to the border of California and Mexico.
 
-(2) For purposes of this subdivision, the
- resolution of issues pertaining to the fair start line shall be limited to assessing the positive and negative implications of including District 10 in the tri-state agreement, including working with the Tri-State Dungeness Crab Commission to amend Oregon and Washington laws to include District 10 in the regular season fair start clause, and discussion of providing different rules for District 10 with regard to preseason quality testing.
+(2) For purposes of this subdivision, the resolution of issues pertaining to the fair start line shall be limited to assessing the positive and negative implications of including District 10 in the tri-state agreement, including working with the Tri-State Dungeness Crab
+ Commission to amend Oregon and Washington laws to include District 10 in the regular season fair start clause, and discussion of providing different rules for District 10 with regard to preseason quality testing.
 
 (h) For purposes of this section, “council” means the Ocean Protection Council established pursuant to Section 35600 of the Public Resources Code.
 
-(i) This section shall become inoperative on April 1, 2029, and, as of January 1, 2030, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2030, deletes or extends the dates on which it becomes inoperative and is repealed.
+(i) This section shall become inoperative on January 1, 2037, and, as of January 1, 2038, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2038, deletes or extends the dates on which it becomes inoperative and is repealed.
 
-(History: Amended by Stats. 2023, Ch. 132, Sec. 155.   (AB 1760)   Effective January 1, 2024.   Inoperative April 1, 2029.    Repealed as of January 1, 2030, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 707, Sec. 8.   (SB 1393)   Effective January 1, 2027.   Inoperative January 1, 2037, by its own provisions.    Repealed as of January 1, 2038, by its own provisions.)
+-------------------------------------------
+
+8276.6.
+
+(a) Upon appropriation by the Legislature, the department shall provide the Pacific States Marine Fisheries Commission with funding from the Dungeness Crab Account established pursuant to Section 8276.5, consistent with the California Dungeness Crab Task Force spending plan developed pursuant to subdivision (b).
+
+(b) (1) The California Dungeness Crab Task Force shall, on or before December 31, 2027, and by December 31 annually thereafter, develop and submit to the Legislature a spending plan for the funds provided pursuant to subdivision (a).
+
+(2) The task force shall submit the plan
+ pursuant to paragraph (1) in accordance with Section 9795 of the Government Code.
+
+(c) This section shall become inoperative on January 1, 2037, and, as of January 1, 2038, is repealed.
+
+(History: Added by Stats. 2026, Ch. 707, Sec. 9.   (SB 1393)   Effective January 1, 2027.   Inoperative January 1, 2037, by its own provisions.    Repealed as of January 1, 2038, by its own provisions.)
 -------------------------------------------
 
 8277.
@@ -23227,19 +23641,19 @@ It is unlawful to sell any Dungeness crab taken in any of the following waters:
 
 (2) The same vessel was used to take, possess onboard, or land Dungeness crab for commercial purposes, from ocean waters outside of the delayed waters, before the opening of the delayed waters for the season.
 
-(b) For purposes of this section, a delay in the opening of ocean waters for the commercial Dungeness crab
- fishing season has occurred in either of the following circumstances:
+(b) For purposes of this section, a
+ delay in the opening of ocean waters for the commercial Dungeness crab fishing season has occurred in either of the following circumstances:
 
 (1) The opening of those waters for the season has been delayed pursuant to Section 5523 or 8276.2 or the regulations adopted pursuant to Section 8276.1.
 
 (2) The opening of those waters for the season has been delayed in Oregon or Washington due to the tri-state quality testing program or by a closure to prevent a risk to human health or a risk of marine life entanglement.
 
-(c) A violation of this section does not constitute a misdemeanor. Pursuant to Section 7857, the commission shall revoke the Dungeness crab vessel permit that was issued for use on the vessel that was used in violation of this section.
+(c) A violation of this section does not constitute a misdemeanor. Pursuant to Section 7857, the commission shall revoke the Dungeness crab vessel permit that was issued for use on the vessel that was used
+ in violation of this section.
 
-(d) This section shall become inoperative on April 1, 2029, and,
- as of January 1, 2030, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2030, deletes or extends the dates on which it becomes inoperative and is repealed.
+(d) This section shall become inoperative on January 1, 2037, and, as of January 1, 2038, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2038, deletes or extends the dates on which it becomes inoperative and is repealed.
 
-(History: Amended by Stats. 2021, Ch. 757, Sec. 6.   (SB 80)   Effective October 9, 2021.   Inoperative April 1, 2029.    Repealed as of January 1, 2030, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 707, Sec. 10.   (SB 1393)   Effective January 1, 2027.   Inoperative January 1, 2037, by its own provisions.    Repealed as of January 1, 2038, by its own provisions.)
 -------------------------------------------
 
 8280.
@@ -23260,15 +23674,15 @@ It is unlawful to sell any Dungeness crab taken in any of the following waters:
 
 (b) A person shall not be issued a new, original Dungeness crab vessel permit. A Dungeness crab vessel permit may be issued only pursuant to a renewal or transfer of an existing permit as provided in Section 8280.2 or 8280.3.
 
-(c) A permit issued pursuant to paragraph (3) of subdivision (b) of
- this section, as this section read on August 1, 2018, or any prior version of that paragraph, shall become immediately null and void upon the death of the permittee.
+(c) A permit issued pursuant to paragraph (3) of subdivision (b) of this section, as this section read on August
+ 1, 2018, or any prior version of that paragraph, shall become immediately null and void upon the death of the permittee.
 
-(d) In addition to criminal penalties authorized by law, a person who fishes without a Dungeness crab vessel permit, or who uses a Dungeness crab vessel permit to fish illegally on another vessel other than the permitted one, shall be subject to a fine not more than twenty thousand dollars ($20,000) and, at the discretion of the department, revocation of the person’s fishing license for a period not to exceed five years and revocation of the commercial boat registration license for a period not to exceed five
- years.
+(d) In addition to criminal penalties authorized by law, a person who fishes without a Dungeness crab vessel permit, or who uses a Dungeness crab vessel permit to fish illegally on another vessel other than the permitted one, shall be subject to a fine not more than twenty thousand dollars ($20,000) and, at the discretion of the department, revocation of the person’s fishing license for a period not to exceed five years and revocation of the commercial boat registration license for a period not to exceed five years.
 
-(e) This section shall become inoperative on April 1, 2029, and, as of January 1, 2030, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2030, deletes or extends the dates on which it becomes inoperative and is repealed.
+(e) This section shall become inoperative on January 1, 2037, and, as of January 1, 2038, is repealed, unless a later enacted statute,
+ that becomes operative on or before January 1, 2038, deletes or extends the dates on which it becomes inoperative and is repealed.
 
-(History: Amended by Stats. 2018, Ch. 663, Sec. 9.   (SB 1310)   Effective September 21, 2018.   Inoperative April 1, 2029.    Repealed as of January 1, 2030, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 707, Sec. 11.   (SB 1393)   Effective January 1, 2027.   Inoperative January 1, 2037, by its own provisions.    Repealed as of January 1, 2038, by its own provisions.)
 -------------------------------------------
 
 8280.2.
@@ -23280,14 +23694,15 @@ It is unlawful to sell any Dungeness crab taken in any of the following waters:
 
 (c) A Dungeness crab vessel permit shall be issued only to the owner of a vessel taking crab by traps. A permit shall not be issued to the owner of a vessel using trawl or other nets unless the owner of that vessel qualifies for a permit pursuant to paragraph (1) of subdivision (b) of Section 8280.1, as that section read on August 1, 2018, or any prior version of that paragraph. A trawl or other net vessel authorized under this code to take Dungeness crab incidental to the taking of fish in trawl or other nets shall not be required to possess a Dungeness crab vessel permit.
 
-(d) Dungeness crab vessel permits shall not be combined or otherwise aggregated for the purpose of replacing smaller vessels in the fishery with a larger vessel, and a permit shall not be divided or otherwise separated for the purpose of replacing a vessel in the fishery with two or more smaller vessels.
+(d) Dungeness crab vessel permits shall not be combined or otherwise aggregated for the purpose of replacing smaller vessels in the fishery with a larger
+ vessel, and a permit shall not be divided or otherwise separated for the purpose of replacing a vessel in the fishery with two or more smaller vessels.
 
-(e) Applications for renewal of all Dungeness crab vessel permits shall be received by the department, or, if mailed, postmarked, by April 30 of each year. In order for a vessel to retain eligibility, a permit shall be obtained each year subsequent to the initial permit year and the vessel shall be registered pursuant to Section 7881. The vessel owner shall have a valid commercial fishing license issued to that person pursuant to Section 7852 that has not been suspended or revoked.
- Minimum landings of Dungeness crab shall not be required annually to be eligible for a Dungeness crab vessel permit.
+(e) Applications for renewal of a Dungeness crab vessel permit shall be received by the department, or, if mailed, postmarked, by April 30 of each year. In order for a vessel to retain eligibility, a permit shall be obtained each year subsequent to the initial permit year and the vessel shall be registered pursuant to Section 7881. The vessel owner shall have a valid commercial fishing license issued to that person pursuant to Section 7852 that has not been suspended or revoked. Minimum landings of Dungeness crab shall not be required annually to be eligible for a Dungeness crab vessel permit.
 
-(f) This section shall become inoperative on April 1, 2029, and, as of January 1, 2030, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2030, deletes or extends the dates on which it becomes inoperative and is repealed.
+(f) This section shall
+ become inoperative on January 1, 2037, and, as of January 1, 2038, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2038, deletes or extends the dates on which it becomes inoperative and is repealed.
 
-(History: Amended by Stats. 2018, Ch. 663, Sec. 10.   (SB 1310)   Effective September 21, 2018.   Inoperative April 1, 2029.    Repealed as of January 1, 2030, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 707, Sec. 12.   (SB 1393)   Effective January 1, 2027.   Inoperative January 1, 2037, by its own provisions.    Repealed as of January 1, 2038, by its own provisions.)
 -------------------------------------------
 
 8280.3.
@@ -23296,8 +23711,8 @@ It is unlawful to sell any Dungeness crab taken in any of the following waters:
 
 (b) Notwithstanding Article 9 (commencing with Section 8100) of Chapter 1 and except as provided in this section, a Dungeness crab vessel permit shall not be transferred.
 
-(c) (1) The owner of a vessel to whom a Dungeness crab vessel permit has been issued shall transfer the permit for the use of that vessel upon the sale of the vessel by the permitholder to the person purchasing
- the vessel, except that the permit shall not be transferred if the vessel is more than five feet longer in length overall, as determined by a licensed marine surveyor, than the baseline length on the permit. Thereafter, upon notice to the department, the person purchasing the vessel may use the vessel for the taking and landing of Dungeness crab for any and all of the unexpired portion of the permit year, and that person is eligible for a permit pursuant to this article for the use of that vessel in subsequent years. The person purchasing the vessel shall not transfer the permit for use of that vessel in the Dungeness crab fishery to another replacement vessel during the same permit year.
+(c) (1) The owner of a vessel to whom a Dungeness crab vessel permit has been issued shall transfer the permit for the use of that vessel upon the sale of the vessel by the permitholder to the
+ person purchasing the vessel, except that the permit shall not be transferred if the vessel is more than five feet longer in length overall, as determined by a licensed marine surveyor, than the baseline length on the permit. Thereafter, upon notice to the department, the person purchasing the vessel may use the vessel for the taking and landing of Dungeness crab for any and all of the unexpired portion of the permit year, and that person is eligible for a permit pursuant to this article for the use of that vessel in subsequent years. The person purchasing the vessel shall not transfer the permit for use of that vessel in the Dungeness crab fishery to another replacement vessel during the same permit year.
 
 (2) A permit described in subdivision (c) of Section 8280.1 shall not be transferred pursuant to this subdivision.
 
@@ -23306,67 +23721,66 @@ It is unlawful to sell any Dungeness crab taken in any of the following waters:
 
 (e) (1) The owner of a permitted vessel may transfer the permit to a vessel of greater capacity as follows:
 
-(A) If the person the permit is to be transferred to purchased the vessel of greater capacity on or before November 15, 1995, the vessel of greater capacity may not be more than 10 feet longer in length
- overall than the baseline length on the permit.
+(A) If the person the permit is to be transferred to purchased the vessel of greater capacity on or before November 15, 1995, the vessel of greater capacity shall not be more than 10 feet longer in length overall
+ than the baseline length on the permit.
 
-(B) If the person the permit is to be transferred to purchased the vessel of greater capacity after November 15, 1995, the vessel of greater capacity may not be more than five feet longer in length overall than the baseline length on the permit.
+(B) If the person the permit is to be transferred to purchased the vessel of greater capacity after November 15, 1995, the vessel of greater capacity shall not be more than five feet longer in length overall than the baseline length on the permit.
 
 (2) A permit described in subdivision (c) of Section 8280.1 shall not be transferred pursuant to this subdivision.
 
 (f) (1) The department may authorize the owner of a permitted vessel to transfer the permit to a replacement vessel that was owned by the person the permit is to be transferred to on or before April 1, 1996, that does not fish with trawl nets that is greater than five feet longer in length overall than the
  baseline length on the permit, if all of the following conditions are satisfied:
 
-(A) A vessel of a larger size is essential to the proposed
- permitholder for participation in another fishery other than a trawl net fishery.
+(A) A vessel of a larger size is essential to the proposed permitholder for participation in another fishery other than a trawl net fishery.
 
 (B) The owner of the permitted vessel held a permit on or before January 1, 1995, for the fishery for which a larger vessel is needed and has participated in that fishery.
 
 (C) The permit for the vessel from which the permit is to be transferred qualified pursuant to paragraph (1) of subdivision (b) of Section 8280.1, as that section read on August 1, 2018, or any prior version of that paragraph.
 
-(D) The vessel to which the permit is to be transferred does not exceed 20 feet longer in length overall than the baseline length on the permit and the vessel to which the permit is to be transferred does not exceed 60 feet in length
- overall.
+(D) The vessel to which the permit is to be
+ transferred does not exceed 20 feet longer in length overall than the baseline length on the permit and the vessel to which the permit is to be transferred does not exceed 60 feet in length overall.
 
 (E) A permit was not previously transferred to the same replacement vessel.
 
 (2) A permit described in subdivision (c) of Section 8280.1 shall not be transferred pursuant to this subdivision.
 
-(g) A transfer of a permit to a larger vessel shall not be allowed more than one time. If a permit is transferred to a larger vessel, any Dungeness crab vessel permit for that permit year or any subsequent permit years for that larger vessel shall not be transferred to another larger vessel. The department shall not thereafter issue a Dungeness crab vessel permit for the use of the original vessel from which the permit was transferred, except that the original vessel may be used to take or land Dungeness crab after
- that transfer if its use is authorized pursuant to another Dungeness crab vessel permit subsequently transferred to that vessel pursuant to subdivision (d), (e), or (f).
+(g) A transfer of a permit to a larger vessel shall not be allowed more than one time. If a permit is transferred to a larger vessel, any Dungeness crab vessel permit for that permit year or any subsequent permit years for that larger vessel shall not be transferred to another larger vessel. The department shall not thereafter issue
+ a Dungeness crab vessel permit for the use of the original vessel from which the permit was transferred, except that the original vessel may be used to take or land Dungeness crab after that transfer if its use is authorized pursuant to another Dungeness crab vessel permit subsequently transferred to that vessel pursuant to subdivision (d), (e), or (f).
 
-(h) (1) Upon the written approval of the department, the owner of a vessel to whom the Dungeness crab vessel permit has been issued, which has California Dungeness crab landings made with trap gear documented on department electronic fish tickets and which has had California Dungeness crab landings amounting to not less than 5,000 pounds cumulative for the past two Dungeness crab seasons, may temporarily transfer the permit to a replacement vessel for which use in the Dungeness crab fishery is not permitted pursuant to this article that is of equivalent size and capacity of the originally permitted vessel, no greater than 10 feet longer in length overall than
- the vessel from which the permit is transferred, for a period of not more than six months during the current permit year if the vessel for which the permit was issued is seriously damaged, suffers major mechanical breakdown, or is lost or destroyed, as determined by the department, upon approval of the director. The owner of the vessel shall submit proof that the department may reasonably require to establish the existence of the conditions of this paragraph. Only the permittee at the time of the loss, theft, damage, breakdown, or destruction of the vessel may apply for the transfer of the vessel permit. Proof of loss or destruction shall be documented by submission of a copy of the report filed with the United States Coast Guard or any other law enforcement or fire agency that investigated the loss. In the case of mechanical breakdown, the request shall include an estimate of the costs to repair
- the vessel from a marine surveyor or boat repair yard. The department shall not issue a permit for a replacement vessel pursuant to this subdivision if the permitted vessel was
- reported lost, stolen, mechanically broken down, destroyed, or damaged for fraudulent purposes. Upon approval by the director, the owner of a vessel granted a six-month temporary transfer under this section may be granted an additional six-month extension of the temporary transfer.
+(h) (1) Upon the written approval of the department, the owner of a vessel to whom the Dungeness crab vessel permit has been issued, which has California Dungeness crab landings made with trap gear documented on department electronic fish tickets and which has had California Dungeness crab landings amounting to not less than 5,000 pounds cumulative for the past two Dungeness crab seasons, may temporarily transfer the permit to a replacement vessel for which use in the
+ Dungeness crab fishery is not permitted pursuant to this article that is of equivalent size and capacity of the originally permitted vessel, no greater than 10 feet longer in length overall than the vessel from which the permit is transferred, for a period of not more than six months during the current permit year if the vessel for which the permit was issued is seriously damaged, suffers major mechanical breakdown, or is lost or destroyed, as determined by the department, upon approval of the director. The owner of the vessel shall submit proof that the department may reasonably require to establish the existence of the conditions of this paragraph. Only the permittee at the time of the loss, theft, damage, breakdown, or destruction of the vessel may apply for the transfer of the vessel permit. Proof of loss or destruction shall be documented by submission of a copy of the report filed with the
+ United States Coast Guard or any other law enforcement or fire agency that investigated the loss. In the case of mechanical breakdown, the request shall include an estimate of the costs to repair the vessel from a marine surveyor or boat repair yard. The department shall not issue a permit for a replacement vessel pursuant to this subdivision if the permitted vessel was reported lost, stolen, mechanically broken down, destroyed, or damaged for fraudulent purposes. Upon approval by the director, the owner of a vessel granted a six-month temporary transfer under this section may be granted an additional six-month extension of the temporary transfer.
 
-(2) Notwithstanding subdivision (e) of Section 8280.2, in the event of loss or destruction of a vessel for which a Dungeness crab vessel permit was issued, or serious damage that renders the vessel inoperable, and upon written approval of the department, the owner of the vessel to whom the permit was issued may retain the permit and may transfer the permit to another vessel of equivalent size and capacity of the vessel that was lost or damaged during the period of two years after the loss or damage of the vessel for which the permit was
- originally issued. The owner of the lost or damaged vessel shall submit proof that the department may reasonably require to establish the loss or damage of the vessel. Only the permittee at the time of the loss, theft, damage, or destruction of the vessel may apply for the transfer of the vessel permit. Proof of loss or destruction shall be documented by submission of a copy of the report filed with the United States Coast Guard or any other law enforcement or fire agency that investigated the loss. In the case of mechanical breakdown, the request shall include an estimate of the costs to repair the vessel from a marine surveyor or boat repair yard. The department shall not issue a permit for a replacement vessel pursuant to this paragraph if the lost or damaged vessel was reported lost, stolen, destroyed, mechanically broken down, or damaged for fraudulent purposes. The department shall only transfer
- a permit pursuant to this paragraph if the lost or damaged vessel has a current permit and the owner of the lost or damaged vessel makes assurances in the application that any renewal of the permit that becomes due during the application processing period will be made. If the permit is not permanently transferred to another vessel within two years of the loss or damage, the permit shall become void by operation of law.
+(2) Notwithstanding subdivision (e) of Section 8280.2, in the event of loss or destruction of a vessel for which a Dungeness crab vessel permit was issued, or serious damage that renders the vessel inoperable,
+ and upon written approval of the department, the owner of the vessel to whom the permit was issued may retain the permit and may transfer the permit to another vessel of equivalent size and capacity of the vessel that was lost or damaged during the period of two years after the loss or damage of the vessel for which the permit was originally issued. The owner of the lost or damaged vessel shall submit proof that the department may reasonably require to establish the loss or damage of the vessel. Only the permittee at the time of the loss, theft, damage, or destruction of the vessel may apply for the transfer of the vessel permit. Proof of loss or destruction shall be documented by submission of a copy of the report filed with the United States Coast Guard or any other law enforcement or fire agency that investigated the loss. In the case of mechanical breakdown, the request shall include an estimate of
+ the costs to repair the vessel from a marine surveyor or boat repair yard. The department shall not issue a permit for a replacement vessel pursuant to this paragraph if the lost or damaged vessel was reported lost, stolen, destroyed, mechanically broken down, or damaged for fraudulent purposes. The department shall only transfer a permit pursuant to this paragraph if the lost or damaged vessel has a current permit and the owner of the lost or damaged vessel makes assurances in the application that any renewal of the permit that becomes due during the application processing period will be made. If the permit is not permanently transferred to another vessel within two years of the loss or damage, the permit shall become void by operation of law.
 
-(i) Upon written approval of the department, the owner of a vessel to whom the Dungeness crab vessel permit has been issued may retain that permit upon the sale of that permitted vessel for the purpose of transferring the permit to another vessel if the requirements of this section are satisfied, including the payment of transfer fees. If the permit is not transferred to a new vessel within one year of the sale of the permitted
- vessel, the permit shall become void by operation of law.
+(i) Upon written approval of the department, the owner of a vessel to whom the Dungeness crab vessel
+ permit has been issued may retain that permit upon the sale of that permitted vessel for the purpose of transferring the permit to another vessel if the requirements of this section are satisfied, including the payment of transfer fees. If the permit is not transferred to a new vessel within one year of the sale of the permitted vessel, the permit shall become void by operation of law.
 
-(j) Except as provided in subdivision (c) of Section 8280.1, in the event of the death or incapacity of a permitholder, the permit shall be transferred, upon application, to the heirs or assigns, or to the working partner, of the permitholder, together with the transfer of the vessel for which the permit was issued, and the new owner may continue to operate the vessel under the permit, renew the permit, or transfer the permit upon sale of the vessel pursuant to subdivision (b). The estate of the holder of a transferable Dungeness crab vessel permit may renew that permit as provided for in statute if needed to keep it valid. The estate of the decedent may transfer that permit pursuant to these regulations no later than two years from the date of death of the permitholder as listed on the
- death certificate.
+(j) Except as provided in subdivision (c) of Section 8280.1, in the event of the death or incapacity of a permitholder, the permit shall be transferred, upon application, to the heirs or assigns, or to the working partner, of the permitholder, together with the transfer of the vessel for which the permit was issued, and the new owner may continue to operate the vessel under the permit, renew the permit, or transfer the permit upon sale of the vessel pursuant to
+ subdivision (b). The estate of the holder of a transferable Dungeness crab vessel permit may renew that permit as provided for in statute if needed to keep it valid. The estate of the decedent may transfer that permit pursuant to these regulations no later than two years from the date of death of the permitholder as listed on the death certificate.
 
 (k) (1) For purposes of this section, the baseline length on a Dungeness crab vessel permit shall be equal to the length overall of the vessel for which the permit was originally issued, as originally documented on the permit, unless updated pursuant to paragraph (2).
 
-(2) (A) If, on or before March 31, 2020, the owner of a vessel to whom a Dungeness crab vessel permit has been issued submits to the department a survey reflecting a current length overall of the vessel that is greater than the length overall described in paragraph (1), the baseline length on the permit shall be equal to that current length overall.
+(2) (A) If, on or before March 31, 2020, the owner of a vessel to whom a Dungeness crab vessel permit has been
+ issued submits
+ to the department a survey reflecting a current length overall of the vessel that is greater than the length overall described in paragraph (1), the baseline length on the permit shall be equal to that current length overall.
 
-(B) A survey submitted pursuant to subparagraph
- (A) shall be conducted by a licensed marine surveyor.
+(B) A survey submitted pursuant to subparagraph (A) shall be conducted by a licensed marine surveyor.
 
-(l) This section shall become inoperative on April 1, 2029, and, as of January 1, 2030, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2030, deletes or extends the dates on which it becomes inoperative and is repealed.
+(l) This section shall become inoperative on January 1, 2037, and, as of January 1, 2038, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2038, deletes or extends the dates on which it becomes inoperative and is repealed.
 
-(History: Amended by Stats. 2023, Ch. 876, Sec. 13.   (SB 500)   Effective January 1, 2024.   Inoperative April 1, 2029.    Repealed as of January 1, 2030, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 707, Sec. 13.   (SB 1393)   Effective January 1, 2027.   Inoperative January 1, 2037, by its own provisions.    Repealed as of January 1, 2038, by its own provisions.)
 -------------------------------------------
 
 8280.4.
 
 (a) The commission may revoke the commercial fishing license issued pursuant to Section 7852 of any person owning a fishing vessel engaging in the taking or landing of Dungeness crab by traps for which that person has not obtained a Dungeness crab vessel permit, and the commission may revoke the registration, issued pursuant to Section 7881, for that vessel.
 
-(b) This section shall become inoperative on April 1, 2029, and, as of January 1, 2030, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2030, deletes or extends the dates on which it becomes inoperative and is repealed.
+(b) This section shall become inoperative on January 1, 2037, and, as of January 1, 2038, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2038, deletes or extends the dates on which it becomes inoperative and is repealed.
 
-(History: Amended by Stats. 2018, Ch. 663, Sec. 12.   (SB 1310)   Effective September 21, 2018.   Inoperative April 1, 2029.    Repealed as of January 1, 2030, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 707, Sec. 14.   (SB 1393)   Effective January 1, 2027.   Inoperative January 1, 2037, by its own provisions.    Repealed as of January 1, 2038, by its own provisions.)
 -------------------------------------------
 
 8280.6.
@@ -23375,12 +23789,12 @@ It is unlawful to sell any Dungeness crab taken in any of the following waters:
 
 (b) The department shall charge a nonrefundable fee of two hundred dollars ($200) for each transfer of a permit authorized pursuant to Section 8280.3, for the reasonable regulatory costs of the department.
 
-(c) A vessel owner shall sign an application for transfer and certify that the information included in the application is true to the best of his or her
+(c) A vessel owner shall sign an application for transfer and certify that the information included in the application is true to the best of the owner’s
  information and belief.
 
-(d) This section shall become inoperative on April 1, 2029, and, as of January 1, 2030, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2030, deletes or extends the dates on which it becomes inoperative and is repealed.
+(d) This section shall become inoperative on January 1, 2037, and, as of January 1, 2038, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2038, deletes or extends the dates on which it becomes inoperative and is repealed.
 
-(History: Amended by Stats. 2018, Ch. 663, Sec. 14.   (SB 1310)   Effective September 21, 2018.   Inoperative April 1, 2029.    Repealed as of January 1, 2030, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 707, Sec. 15.   (SB 1393)   Effective January 1, 2027.   Inoperative January 1, 2037, by its own provisions.    Repealed as of January 1, 2038, by its own provisions.)
 -------------------------------------------
 
 8280.7.
@@ -23458,6 +23872,39 @@ Crab traps may be set and baited 64 hours before the opening date of the Dungene
 (c) Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code does not apply to actions taken pursuant to this section.
 
 (History: Amended by Stats. 2023, Ch. 876, Sec. 14.   (SB 500)   Effective January 1, 2024.)
+-------------------------------------------
+
+8286.
+
+(a) Unless otherwise prohibited in regulation or by a director’s action pursuant to Section 8276.1, a vessel may transit waters that are closed pursuant to Section 8276.1 with Dungeness crab traps and Dungeness crab onboard the vessel if all the following conditions are met: 
+
+(1) The vessel owner or operator shall submit a notice of intent to the department at least 72 hours before entering a closed area. The notice of intent shall be in a manner prescribed by the department and include all of the following information:
+
+(A) The vessel’s name and permit number.
+
+(B) The name and telephone number of both the vessel owner and vessel operator.
+
+(C) The port of landing and the fish business that the Dungeness crab will be delivered to.
+
+(D) The requested start time and date and end time and date of the closed area transit.
+
+(E) Any other information prescribed by the department.
+
+(2) The vessel maintains continuous transit through the closed waters.
+
+(3) The vessel possesses an electronic monitoring system that meets the requirements of Section 132.8 of Title 14 of the California Code of Regulations. The system shall remain fully operational during
+ transit through closed areas.
+
+(4) All gear is secured so that all traps are rendered unusable, including not having bait inside or attached to the traps on board the vessel.
+
+(b) The department shall provide a notification procedure for a vessel experiencing mechanical issues during transit.
+
+(c) For purposes of this section, “continuous transit” means transiting through an area closed to take of Dungeness crab on a heading as close as practicable to a direct route, without stopping or delaying, and maintaining speeds greater than three knots at all times during transit.
+
+(d) This section shall become inoperative on January 1, 2037, and, as of
+ January 1, 2038, is repealed.
+
+(History: Added by Stats. 2026, Ch. 707, Sec. 16.   (SB 1393)   Effective January 1, 2027.   Inoperative January 1, 2037, by its own provisions.    Repealed as of January 1, 2038, by its own provisions.)
 -------------------------------------------
 
 
@@ -26417,19 +26864,20 @@ Sablefish may be taken under a general trap permit in ocean waters between a lin
 (2) Notwithstanding Chapter 4 (commencing with Section 2080) of Title 6 of Part 4 of Division 3 of the Civil Code or any other law, any Dungeness crab trap retrieved under the authority of a retrieval permit shall become the property of the retrieval permitholder.
 
 (3) The department shall require a retrieval permitholder to notify the former trap owner of the retrieval of a Dungeness crab trap and to offer to sell the trap to the former owner for a reasonable recovery fee, as determined by the retrieval permitholder, based on the cost of trap retrieval and storage of the trap. The department shall impose per-trap fees on any former trap owner who refuses to pay the recovery fee to the retrieval permitholder.
- The department shall set the rate of these per-trap fees at a level sufficient to recover any costs to the department from handling noncompliance with the gear retrieval program and to reimburse the retrieval permitholder for the reasonable cost of trap retrieval, storage, and disposal of crab traps belonging to a former owner who refuses to pay the recovery fees for those traps and, upon appropriation by the Legislature, shall use the proceeds of the per-trap fees for these purposes. The department shall annually adjust the per-trap fees pursuant to Section 713.
+ The
+ department shall set the rate of these per-trap fees at a level sufficient to recover any costs to the department from handling noncompliance with the gear retrieval program and to reimburse the retrieval permitholder for the reasonable cost of trap retrieval, storage, and disposal of crab traps belonging to a former owner who refuses to pay the recovery fees for those traps and, upon appropriation by the Legislature, shall use the proceeds of the per-trap fees for these purposes. The department shall annually adjust the per-trap fees pursuant to Section 713.
 
-(4) Notwithstanding Section 8022, the department may release contact information to a retrieval permitholder for purposes of the retrieval program under terms and conditions as the department deems necessary to preserve the confidentiality of the information released. Any
- release of information pursuant to this section does not constitute a waiver of any applicable exemptions from disclosure under the California Public Records Act (Division 10 (commencing with Section 7920.000) of Title 1 of the Government Code).
+(4) Notwithstanding Section 8022, the department may release contact information to a retrieval permitholder for purposes of the retrieval program under terms and conditions as the department deems necessary to preserve the confidentiality of the information released.
+ Any release of information pursuant to this section does not constitute a waiver of any applicable exemptions from disclosure under the California Public Records Act (Division 10 (commencing with Section 7920.000) of Title 1 of the Government Code).
 
 (5) The department may deny an application for renewal or transfer of a Dungeness crab vessel permit until the applicant pays any fees imposed pursuant to paragraph (3).
 
-(6) The department shall submit the proposed retrieval program developed pursuant to this section to the Dungeness crab task force for review, and shall not implement the retrieval program until the task force has had 60 days or more to review the proposed retrieval program and recommend any proposed changes. The director may implement the retrieval program earlier than
- 60 days after it is submitted to the Dungeness crab task force for review, if recommended by the task force.
+(6) The department shall submit the proposed retrieval program developed pursuant to this section to the Dungeness crab task force for review, and shall not implement the retrieval program until the task force has had 60 days or more to review the proposed retrieval program and recommend any proposed changes. The director may implement the retrieval program earlier
+ than 60 days after it is submitted to the Dungeness crab task force for review, if recommended by the task force.
 
-(c) This section shall become inoperative on April 1, 2029, and, as of January 1, 2030, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2030, deletes or extends the dates on which it becomes inoperative and is repealed.
+(c) This section shall become inoperative on January 1, 2037, and, as of January 1, 2038, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2038, deletes or extends the dates on which it becomes inoperative and is repealed.
 
-(History: Amended by Stats. 2021, Ch. 615, Sec. 118.   (AB 474)   Effective January 1, 2022.   Operative January 1, 2023, pursuant to Sec. 463 of Stats. 2021, Ch. 615.   Inoperative April 1, 2029.    Repealed as of January 1, 2030, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 707, Sec. 17.   (SB 1393)   Effective January 1, 2027.   Inoperative January 1, 2037, by its own provisions.    Repealed as of January 1, 2038, by its own provisions.)
 -------------------------------------------
 
 9003.
