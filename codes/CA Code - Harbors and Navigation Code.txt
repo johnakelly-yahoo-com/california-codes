@@ -5,7 +5,7 @@
 
 Source: Official California Legislative Information
         https://downloads.leginfo.legislature.ca.gov/
-Last Updated by State of California: September 26, 2026
+Last Updated by State of California: December 04, 2026
 
 
 ======================================================================
@@ -196,6 +196,43 @@ The singular number includes the plural, and the plural the singular.
 If any provision of this code, or the application thereof to any person or circumstance, is held invalid, the remainder of the code, or the application of such provision to other persons or circumstances, shall not be affected thereby.
 
 (History: Enacted by Stats. 1937, Ch. 368.)
+-------------------------------------------
+
+26.
+
+(a) (1) Any provision that prohibits discrimination on the basis of sex, discrimination on the basis of gender, or similar discrimination shall also be interpreted as prohibiting sex discrimination, as defined in this section.
+
+(2) In case of a conflict between the provisions of this section and other provisions of this code that set forth the scope of sex discrimination, gender discrimination, or similar discrimination, the provisions
+ that would result in greater protections of individuals based on sex, gender, or similar discrimination shall prevail.
+
+(3) This section shall not be construed to impair or diminish any other civil rights protection that is broader in scope.
+
+(b) For purposes of this section, the following definitions shall apply:
+
+(1) “Discrimination” includes, but is not limited to, harassment.
+
+(2) “Pregnancy or related medical conditions” includes, but is not limited to, childbirth, abortion, lactation, miscarriage, fertility, and contraception.
+
+(3) “Sex discrimination” includes, but is not limited to,
+ discrimination based on any of the following actual or perceived characteristics or actions:
+
+(A) Assigned sex or gender category, including female, male, or nonbinary.
+
+(B) Degree of conformity to sex or gender stereotypes.
+
+(C) Gender, including gender identity, gender expression, and access to, and use of, gender affirming care and other related health care.
+
+(D) Pregnancy or related medical conditions.
+
+(E) Decisionmaking, access to care, or potential or actual use of a drug, device, product, or service relating to pregnancy or related medical conditions.
+
+(F) Sexual orientation.
+
+(G) Variations in sex characteristics, including intersex traits or differences in sex development.
+
+(c) This section reflects the existing protections of Sections 1, 1.1, 7, and 8 of Article I of the California Constitution recognizing the individual rights to pursue and obtain safety, happiness, and privacy, ensuring equal protection of the laws, protecting the ability to enter or pursue a business, profession, vocation, or employment, and protecting an individual’s reproductive freedom. This section shall be liberally construed to effectuate the purposes of these constitutional protections.
+
+(History: Added by Stats. 2026, Ch. 952, Sec. 18.   (AB 2563)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -4599,25 +4636,19 @@ Neither the owner of a boat livery nor his agent or employees shall permit any v
 
 675.
 
-(a) (1) In addition to the fees imposed pursuant to paragraphs (1) and (2) of subdivision (b) of Section 9853 or Section 9860 of the Vehicle Code, there shall be a separate invasive mussel infestation prevention fee in an amount to be determined by the department as follows:
+(a) In addition to the fees imposed pursuant to paragraphs (1) and (2) of subdivision (b) of Section 9853 or Section 9860 of the Vehicle Code, there shall be a separate invasive mussel infestation prevention fee in an amount to be determined by the department as follows:
 
-(A) If the invasive mussel infestation prevention fee is due between January 1 and December 31 of any even-numbered year, the fee shall not be more than ten dollars ($10).
+(1) If the invasive mussel infestation prevention fee is due between January 1 and December 31 of any even-numbered year, the fee shall not be less than fifteen dollars ($15) and not more than twenty-one dollars ($21).
 
-(B) If the invasive mussel infestation prevention fee is due between January 1 and December 31 of any odd-numbered year, the fee shall not be more than twenty
- dollars ($20).
+(2) If the invasive mussel infestation prevention fee is due between January 1 and December 31 of any odd-numbered year, the fee shall not be
+ less than thirty dollars ($30) and not more than forty-two dollars ($42).
 
-(2) (A) Notwithstanding paragraph (1), for invasive mussel prevention fees that are due for the 2026 calendar year, and every subsequent year thereafter, the following shall apply:
-
-(i) If the invasive mussel infestation prevention fee is due between January 1 and December 31 of any even-numbered year, the fee shall not be less than fifteen dollars ($15) and not more than twenty-one dollars ($21).
-
-(ii) If the invasive mussel infestation prevention fee is due between January 1 and December 31 of any odd-numbered year, the fee shall not be less than thirty dollars ($30) and not more than forty-two dollars ($42).
-
-(B) The amounts in clauses (i) and (ii) shall be adjusted for inflation every odd-numbered year using the California Consumer Price Index to the nearest whole dollar value.
+(3) The amounts in paragraphs (1) and (2) shall be adjusted for inflation every odd-numbered year using the California Consumer Price Index to the nearest whole dollar value.
 
 (b) In determining the amount of the fee imposed pursuant to subdivision (a), the department shall establish, and consult with, a technical advisory group consisting of interested persons, including, but not limited to, recreational boating and reservoir operation representatives. The members of the advisory group shall be appointed by the director.
 
-(c) The department shall adopt emergency regulations to prescribe procedures for the collection and use of the
- invasive mussel infestation prevention fee for the purposes of this article. The emergency regulations shall include rules for administering the grants awarded pursuant to Section 676.
+(c) The department shall adopt emergency regulations to prescribe procedures for the collection and use of the invasive mussel
+ infestation prevention fee for the purposes of this article. The emergency regulations shall include rules for administering the grants awarded pursuant to Section 676.
 
 (d) All revenues collected from the fee established pursuant to this section shall be deposited into the Harbors and Watercraft Revolving Fund, and, upon appropriation by the Legislature, shall be expended solely for the purposes set forth in Section 676.
 
@@ -4631,7 +4662,7 @@ Neither the owner of a boat livery nor his agent or employees shall permit any v
 
 (B) Notwithstanding subparagraph (A), a vessel that is exempt pursuant to Section 5211 of Title 14 of the California Code of Regulations shall not be cited pursuant to subparagraph (A).
 
-(History: Amended by Stats. 2025, Ch. 106, Sec. 7.   (AB 149)   Effective September 17, 2025.)
+(History: Amended by Stats. 2026, Ch. 222, Sec. 1.   (AB 2787)   Effective January 1, 2027.)
 -------------------------------------------
 
 676.
@@ -4640,31 +4671,29 @@ Neither the owner of a boat livery nor his agent or employees shall permit any v
 
 (1) For reasonable costs incurred by the department associated with determining the prevention fee and adoption of regulations pursuant to Section 675, and with administering the grants pursuant to subdivision (b).
 
-(2) (A) For reasonable costs, not to exceed 15 percent of the remaining revenues deposited into the fund, of the Department of Fish and Wildlife for implementation of subparagraph (A) or (C) of paragraph (2)
- of, or paragraph (1) of, subdivision (a) of Section 2301 or Section 2302 of the Fish and Game Code in those areas of the state where an invasive mussel infestation prevention plan has not been implemented.
+(2) (A) For reasonable costs, not to exceed 15 percent of the remaining revenues deposited into the fund, of the Department of Fish and Wildlife for implementation of subparagraph (A) or (C) of paragraph (2) of, or paragraph (1) of, subdivision (a) of Section 2301 or Section 2302 of the Fish
+ and Game Code in those areas of the state where an invasive mussel infestation prevention plan has not been implemented.
 
 (B) The amount specified in subparagraph (A) is in addition to moneys available pursuant to subdivision (d) of Section 85.2.
 
 (3) An amount not less than 85 percent of the remaining revenues deposited into the fund shall be made available for grants to entities subject to subdivision (a) of Section 2302 of the Fish and Game Code for the reasonable regulatory costs incident to the implementation of an invasive mussel infestation prevention plan implemented either before or after January 1, 2013, that is consistent with the requirements of Section 2302 of the Fish and Game Code.
 
-(b) For the purposes of awarding grants pursuant to paragraph (3) of subdivision (a), the department shall do all of the following:
+(b) For the purposes of awarding grants pursuant to paragraph (3) of subdivision (a), the department shall do all of the
+ following:
 
-(1) Give priority to invasive mussel infestation prevention plans that are consistent with Section 2302 of the Fish and Game Code and that also include visual and manual inspection standards and other infestation prevention procedures consistent with either the Department of Fish and Wildlife’s Invasive Mussel Guidebook for Recreational Water Managers and Users, dated September 2010, or the Natural Resource Agency’s Aquatic Invasive Species Management Plan, dated January 2008, or subsequently adopted guidebooks and management plans.
+(1) Give priority to invasive mussel infestation prevention plans that are consistent with Section 2302 of the Fish and Game Code and that also include visual and manual inspection standards and other infestation prevention procedures consistent with either the Department of Fish and Wildlife’s Invasive Mussel Guidebook for Recreational Water Managers and Users, dated September 2010, or the Natural Resources Agency’s Aquatic Invasive Species Management Plan, dated January 2008, or subsequently adopted guidebooks and management plans.
 
-(2) Take into consideration the benefits of regional-scale
- invasive mussel infestation prevention plans.
+(2) Take into consideration the benefits of regional-scale invasive mussel infestation prevention plans.
 
-(3) Take into consideration the unique economic, ecological, and recreational impacts to rural and urban reservoirs from
- invasive mussel infestation.
+(3) Take into consideration the unique economic, ecological, and recreational impacts to rural and urban reservoirs from invasive mussel infestation.
 
 (c) For purposes of this article, reasonable regulatory costs include costs associated with the investigation and inspection of a conveyance for the presence of invasive mussels before contact with a reservoir, as defined in Section 6004.5 of the Water Code. None of the revenues collected pursuant to subdivision (a) of Section 675 shall be used for any purpose other than those explicitly authorized by this section.
 
 (d) For the purposes of this section, conveyances include boats and other watercraft, and associated vehicles, containers, and trailers that may carry or contain adult or larval invasive mussels.
 
-(e) As a condition of receiving grant funding pursuant to this section,
- an entity shall report to the department data, as deemed appropriate by the department, regarding invasive mussel prevention and inspection programs implemented with the funding.
+(e) As a condition of receiving grant funding pursuant to this section, an entity shall report to the department data, as deemed appropriate by the department, regarding invasive mussel prevention and inspection programs implemented with the funding.
 
-(History: Amended by Stats. 2025, Ch. 106, Sec. 8.   (AB 149)   Effective September 17, 2025.)
+(History: Amended by Stats. 2026, Ch. 57, Sec. 71.   (SB 1433)   Effective January 1, 2027.)
 -------------------------------------------
 
 676.1.
@@ -6479,11 +6508,11 @@ If any provision of this division or the application thereof to any person or ci
 
 1110.
 
-(a) “Bays of San Francisco, San Pablo, and Suisun” means all the waters of those bays and of the tributaries, ports, and harbors of those bays, and includes the water areas from the south end of San Francisco Bay and from the Ports of Sacramento and Stockton to the Golden Gate Bridge. “Bay of San Francisco, San Pablo, or Suisun” means any of those waters, respectively.
+(a) “Bays of San Francisco, San Pablo, and Suisun” means all the waters of the Bay of San Francisco, the Bay of San Pablo, and the Bay of Suisun, and of the tributaries, ports, and harbors of those bays, including the water areas from the south end of San Francisco Bay and from, and including, the Ports of Sacramento and Stockton to the Golden Gate Bridge.
 
 (b) “Monterey Bay” means all the waters of that bay and of the tributaries, ports, and harbors of that bay.
 
-(History: Amended by Stats. 2001, Ch. 177, Sec. 5.   Effective January 1, 2002.)
+(History: Amended by Stats. 2026, Ch. 223, Sec. 2.   (AB 2788)   Effective January 1, 2027.)
 -------------------------------------------
 
 1111.
@@ -7797,23 +7826,30 @@ Pilot continuing education expenses shall include all costs incurred by the boar
 
 (a) Except as provided in subdivision (c), the rates and charges for pilotage services shall not include the cost of primary marine insurance insuring a pilot, an organization of pilots, or their officers or employees, from liability arising from negligence or errors in judgment in connection with the provision of pilotage service by pilots, organizations of pilots, or their officers or employees.
 
-(b) A pilot who holds a state license for the Bays of San Francisco, San Pablo, and Suisun shall arrange to have available, upon advance written notice, trip insurance, with coverage limits of thirty-six million dollars ($36,000,000), naming as insureds the pilot, any organization of pilots to which the pilot belongs, and their officers and employees, and insuring the named insureds against any civil claim, demand, suit, or action by whomsoever asserted, arising out of, or relating to, directly or indirectly, acts or omissions of the insureds in connection with the provision of pilotage service, except willful misconduct.
+(b) A pilot who holds a state license for the Bays of San Francisco, San Pablo, and Suisun shall arrange to have available, upon advance written notice, trip insurance, with coverage limits of thirty-six million dollars ($36,000,000), naming as insureds the pilot, any organization of pilots
+ to which the pilot belongs, and their officers and employees, and insuring the named insureds against any civil claim, demand, suit, or action by whomsoever asserted, arising out of, or relating to, directly or indirectly, acts or omissions of the insureds in connection with the provision of pilotage service, except willful misconduct.
 
-(c) Every vessel, owner, operator, or demise or bareboat charterer hiring a pilot with a state license for the Bays of San Francisco, San Pablo, and Suisun shall either defend, indemnify, and hold harmless pilots pursuant to paragraph (1), or alternatively, notify pilots of an intent to pay for trip insurance pursuant to paragraph (2). If a vessel or its owner, operator, or demise or bareboat charterer does not provide written notice pursuant to paragraph (2) of an intent to exercise the trip insurance option, then the vessel and its owner, operator, and demise or bareboat charterer will be deemed to have elected the obligation to defend, indemnify, and hold harmless pilots pursuant to paragraph (1).
+(c) Every vessel, owner, operator, or demise or bareboat charterer hiring a pilot with a state license for the Bays of San Francisco, San Pablo, and Suisun shall either defend, indemnify, and hold harmless pilots pursuant to paragraph (1), or alternatively, notify pilots of an intent to pay for trip insurance pursuant to paragraph (2). If a vessel or its owner, operator, or demise or bareboat charterer does not provide written notice pursuant to paragraph (2) of an intent to exercise the trip insurance option, then
+ the vessel and its owner, operator, and demise or bareboat charterer will be deemed to have elected the obligation to defend, indemnify, and hold harmless pilots pursuant to paragraph (1).
 
-(1) (A) Except for a vessel electing trip insurance pursuant to paragraph (2), a vessel subject to this subdivision, and its owner, operator, demise or bareboat charterer, and agent shall not assert any claim, demand, suit, or action against the pilot, any organization of pilots to which the pilot belongs, and their officers and employees, for damages, including any rights over, arising out of, or connected with, directly or indirectly, any damage, loss, or expense sustained by the vessel, its owners, agents, demise or bareboat charterers, operators, or crew, or by any third parties, even if the damage results, in whole, or in part, from any act, omission, or negligence of the pilot, any organization of pilots to which the pilot belongs, and their officers and employees.
+(1) (A) Except for a vessel electing trip insurance pursuant to paragraph (2), a vessel subject to this subdivision, and its owner, operator, demise or bareboat charterer, and agent shall not assert any claim, demand, suit, or action against the pilot, any organization of pilots to which the pilot belongs, and their officers and employees, for damages, including any rights over, arising out of, or connected with, directly or indirectly, any damage, loss, or expense sustained by the vessel, its owners, agents, demise or bareboat charterers, operators, or crew, or by any third parties, even if the damage results, in whole, or in part, from any
+ act, omission, or negligence of the pilot, any organization of pilots to which the pilot belongs, and their officers and employees.
 
-(B) A vessel subject to this paragraph and its owner, operator, and demise or bareboat charterer shall defend, indemnify, and hold harmless the pilot, any organization of pilots to which the pilot belongs, and their officers and employees, with respect to liability arising from any claim, suit, or action, by whomsoever asserted, resulting in whole, or in part, from any act, omission, or negligence of the pilot, any organization of pilots to which the pilot belongs, and their officers and employees. The obligation to indemnify under this paragraph shall not apply to the extent that it causes the amount recoverable from a vessel, its owner, operator, or demise or bareboat charterer to exceed the limits of liability to which it is entitled under any bill of lading, charter party, contract of affreightment, or provision of law.
+(B) A vessel subject to this paragraph and its owner, operator, and demise or bareboat charterer shall defend, indemnify, and hold harmless the pilot, any organization of pilots to which the pilot belongs, and their officers and employees, with respect to liability arising from any claim, suit, or action, by whomsoever asserted, resulting in whole, or in part, from any act, omission, or negligence of the pilot, any organization of pilots to which the pilot belongs, and their officers and employees. The obligation to indemnify under this paragraph shall not apply to the extent that it causes the amount recoverable from a vessel, its owner, operator, or demise or bareboat charterer to exceed the limits of liability
+ that it is entitled to under any bill of lading, charter party, contract of affreightment, or law.
 
 (C) The prohibition on claims by vessels, owners, operators, demise or bareboat charterers, and agents imposed by subparagraph (A) and the obligation to defend, indemnify, and hold harmless the pilot imposed by subparagraph (B) shall not apply in cases of willful misconduct by a pilot, any organization of pilots to which the pilot belongs, and their officers and employees.
 
 (D) A pilot who is the prevailing party shall be awarded attorney’s fees and costs incurred in any action to enforce a right to indemnification provided pursuant to this subdivision.
 
-(2) In lieu of paragraph (1), a vessel subject to this subdivision and its owner, operator, demise or bareboat charterer, and agent may elect to notify the pilot, or the organization of pilots to which the pilot belongs, of intent to pay for trip insurance, as described in subdivision (b). If notice of this election is received, in writing, by the pilot, or the organization of pilots to which the pilot belongs, at least 24 hours prior to the time pilotage services are requested, the vessel, and its owner, operator, demise or bareboat charterer, and agent are not subject to the requirements of paragraph (1). The pilot shall take all steps necessary to have trip insurance coverage in place during the vessel movement for which it is requested. The pilot shall assess to the vessel the premium for the trip insurance at the pilot’s cost, in addition to any other applicable rates and charges for the pilotage services provided.
+(2) In lieu of paragraph (1), a vessel subject to this subdivision and
+ its owner, operator, demise or bareboat charterer, and agent may elect to notify the pilot, or the organization of pilots to which the pilot belongs, of intent to pay for trip insurance, as described in subdivision (b). If notice of this election is received, in writing, by the pilot, or the organization of pilots to which the pilot belongs, at least 24 hours before the time pilotage services are requested, the vessel, and its owner, operator, demise or bareboat charterer, and agent are not subject to the requirements of paragraph (1). The pilot shall take all steps necessary to have trip insurance coverage in place during the vessel movement for which it is requested. The pilot shall assess to the vessel the premium for the trip insurance at the pilot’s cost, in addition to any other applicable rates and charges for the pilotage services provided.
 
-(d) Nothing in this section is intended to limit, alter, or diminish the liability of a vessel, owner, operator, or demise or bareboat charterer to any person who sustains loss or damage.
+(d) This section is not intended to limit, alter, or diminish the liability of a vessel, owner, operator, or demise or bareboat charterer to any person who sustains loss or damage.
 
-(History: Added by Stats. 2000, Ch. 786, Sec. 1.   Effective January 1, 2001.)
+(e) This section applies to a vessel transit to, from, or within the pilotage grounds where the vessel, its owner, operator, or demise or bareboat charter hires a pilot with a license for the Bays of San Francisco, San Pablo and Suisun, including any portion of a transit that occurs within the waters of the Ports of Sacramento and Stockton.
+
+(History: Amended by Stats. 2026, Ch. 223, Sec. 3.   (AB 2788)   Effective January 1, 2027.)
 -------------------------------------------
 
 1199.
@@ -8540,9 +8576,10 @@ An authority established pursuant to Section 1700 shall deposit into an infrastr
 
 1702.
 
-An authority may establish one or more subaccounts within the infrastructure fund, and may treat each subaccount as separate and distinct. Money in the infrastructure fund may be invested in any instrument permitted by Section 53601 of the Government Code. However, any money in any subaccount which is separately pledged to secure or pay bonds may be invested in, or may be limited to investments in, any instrument permitted by the resolution or indenture providing for the issuance of the bonds. Any investment income earned on the investment of money in an infrastructure fund shall be credited to the infrastructure fund unless, and to the extent that, federal or state law or agreement, pursuant to which moneys were deposited into the fund, requires otherwise. Any income earned on the investment of money in any subaccount shall be credited to the subaccount unless, and to the extent that, the authority establishing the fund determines otherwise.
+An authority may establish one or more subaccounts within the infrastructure fund, and may treat each subaccount as separate and distinct. Moneys in the infrastructure fund may be invested in any instrument permitted by Section 53603 of the Government Code, except that any moneys in any subaccount which are separately pledged to secure or pay bonds may be invested in, or may be limited to investments in, any instrument permitted by the resolution or indenture providing for the issuance of the bonds. Any investment income earned on the investment of moneys in an infrastructure fund
+ shall be credited to the infrastructure fund unless, and to the extent that, federal or state law or agreement, pursuant to which moneys were deposited into the fund, requires otherwise. Any income earned on the investment of moneys in any subaccount shall be credited to the subaccount unless, and to the extent that, the authority establishing the fund determines otherwise.
 
-(History: Added by Stats. 1992, Ch. 1235, Sec. 3.   Effective January 1, 1993.)
+(History: Amended by Stats. 2026, Ch. 715, Sec. 47.   (SB 1438)   Effective January 1, 2027.)
 -------------------------------------------
 
 1703.
@@ -11191,9 +11228,9 @@ Notwithstanding any other provision of this part, the Oxnard Harbor District may
 
 6077.6.
 
-A harbor district may by resolution order that all or any of the funds under its control and not necessary for current operating expenses be invested in accordance with Section 53601 of the Government Code.
+A harbor district may by resolution order that all or any of the funds under its control and not necessary for current operating expenses be invested in accordance with subdivisions (c) to (g), inclusive, of Section 53602 and Section 53603 of the Government Code.
 
-(History: Amended by Stats. 2003, Ch. 389, Sec. 2.   Effective January 1, 2004.)
+(History: Amended by Stats. 2026, Ch. 715, Sec. 48.   (SB 1438)   Effective January 1, 2027.)
 -------------------------------------------
 
 6078.
