@@ -5,7 +5,7 @@
 
 Source: Official California Legislative Information
         https://downloads.leginfo.legislature.ca.gov/
-Last Updated by State of California: September 26, 2026
+Last Updated by State of California: December 08, 2026
 
 
 ======================================================================
@@ -281,6 +281,43 @@ If any provision of this code, or the application thereof to any person or circu
 For the purposes of this code, “recycled water” or “reclaimed water” has the same meaning as recycled water as defined in subdivision (n) of Section 13050 of the Water Code.
 
 (History: Added by Stats. 1995, Ch. 28, Sec. 10.5.   Effective January 1, 1996.)
+-------------------------------------------
+
+37.
+
+(a) (1) Any provision that prohibits discrimination on the basis of sex, discrimination on the basis of gender, or similar discrimination shall also be interpreted as prohibiting sex discrimination, as defined in this section.
+
+(2) In case of a conflict between the provisions of this section and other provisions of this code that set forth the scope of sex discrimination, gender discrimination, or similar discrimination, the provisions
+ that would result in greater protections of individuals based on sex, gender, or similar discrimination shall prevail.
+
+(3) This section shall not be construed to impair or diminish any other civil rights protection that is broader in scope.
+
+(b) For purposes of this section, the following definitions shall apply:
+
+(1) “Discrimination” includes, but is not limited to, harassment.
+
+(2) “Pregnancy or related medical conditions” includes, but is not limited to, childbirth, abortion, lactation, miscarriage, fertility, and contraception.
+
+(3) “Sex discrimination” includes, but is not limited to,
+ discrimination based on any of the following actual or perceived characteristics or actions:
+
+(A) Assigned sex or gender category, including female, male, or nonbinary.
+
+(B) Degree of conformity to sex or gender stereotypes.
+
+(C) Gender, including gender identity, gender expression, and access to, and use of, gender affirming care and other related health care.
+
+(D) Pregnancy or related medical conditions.
+
+(E) Decisionmaking, access to care, or potential or actual use of a drug, device, product, or service relating to pregnancy or related medical conditions.
+
+(F) Sexual orientation.
+
+(G) Variations in sex characteristics, including intersex traits or differences in sex development.
+
+(c) This section reflects the existing protections of Sections 1, 1.1, 7, and 8 of Article I of the California Constitution recognizing the individual rights to pursue and obtain safety, happiness, and privacy, ensuring equal protection of the laws, protecting the ability to enter or pursue a business, profession, vocation, or employment, and protecting an individual’s reproductive freedom. This section shall be liberally construed to effectuate the purposes of these constitutional protections.
+
+(History: Added by Stats. 2026, Ch. 952, Sec. 29.   (AB 2563)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -632,7 +669,7 @@ The commission may delegate to the department any ministerial or administrative 
 
 
 
-  ARTICLE 3. The Department of Transportation [90. - 155.7.]
+  ARTICLE 3. The Department of Transportation [90. - 155.8.]
 
 90.
 
@@ -1485,30 +1522,32 @@ The department shall design, place and maintain or cause to be placed and mainta
 
 (b) The department shall provide equal access to all business applicants.
 
-(c) (1) (A) Except as provided in paragraph (2), the department shall not approve the placement
- of a sign within an urban area designated by the United States Bureau of the Census as having a population of 5,000 or more.
+(c) (1) (A) Except as provided in paragraphs (2) and (3), the department shall not approve the placement of a sign within an
+ urban area designated by the United States Bureau of the Census as having a population of 5,000 or more.
 
 (B) The department may not remove an information sign that was placed before January 1, 2003, due solely to population growth in an urban area that results in a population of 5,000 or more but less than 10,000.
 
 (2) (A) Notwithstanding paragraph (1), the department, until January 1, 2021, shall allow the placement of information signs along State Highway Route 65 within, or at exits leading to, the City of Lincoln and along Interstate 80 within, or at exits leading to, the City of Truckee.
 
-(B) The authorization in this paragraph with respect to information signs along Interstate 80 within, or at exits leading to, the City of Truckee, shall apply only to incorporated areas
- with a population density of less than one person per acre surrounded entirely by land of the Tahoe National Forest.
+(B) The authorization in this paragraph with respect to information signs along Interstate 80
+ within, or at exits leading to, the City of Truckee, shall apply only to incorporated areas with a population density of less than one person per acre surrounded entirely by land of the Tahoe National Forest.
 
 (C) On or before January 1, 2020, the department shall report to the transportation committees of the Senate and Assembly on the implementation of this paragraph. The report shall describe the implementation and any benefits of, or concerns regarding, that implementation, and shall include recommendations as to whether or not the period of this program should be extended and whether or not the authorization for information signs under this section should be expanded to urban areas having a population of 5,000 or more.
 
-(d) The information signs authorized in this section may be placed near the freeway exits in addition to, or in lieu of, other highway signs of the department, but not in lieu of on-premises or off-premises highway oriented business signs and
- directional signs.
+(3) Notwithstanding paragraph (1), until January
+ 1, 2037, the department shall allow the placement of information signs along southbound State Route 395 just before the State Route 178 eastbound exit and along northbound State Route 395 just before the South China Lake Boulevard northbound exit, provided that qualified motorist service businesses are located within 10 miles of the interchange where the information sign is to be displayed.
+
+(d) The information signs authorized in this section may be placed near the freeway exits in addition to, or in lieu of, other highway signs of the department, but not in lieu of on-premises or off-premises highway oriented business signs and directional signs.
 
 (e) The department shall establish and charge a fee to place and maintain information signs in an amount not less than 25 percent above its estimated cost in placing and maintaining the information signs. The department shall annually review the amount of that fee and revise it as necessary. Funds derived from the imposition of the fee, after deduction of the cost to the department for the placement and maintenance of the information signs, shall be available, upon appropriation by the Legislature, for safety roadside rest purposes.
 
-(f) The department shall incorporate the use of an “RV-friendly” symbol on an information sign placed pursuant to this section for a specific roadside business that meets criteria of the department regarding sufficiency for recreational vehicles with respect to the parking spaces and surfaces, vertical clearance, turning radius, and
- entrances and exits of the facility. A specific roadside business otherwise qualified for a sign pursuant to this section may qualify for and request an “RV-friendly” symbol for that sign. The department shall adopt rules and regulations for an “RV-friendly” symbol consistent with this section as well as the Federal Highway Administration’s Interim Approval for Addition of RV-friendly Symbol to Specific Service Signs. The rules and regulations adopted by the department shall include a provision for the roadside business to acknowledge that overnight occupancy is not permitted unless the roadside business is licensed as a special occupancy park as defined in Section 18862.43 of the Health and Safety Code. The department shall establish and charge an additional fee pursuant to subdivision (e) to place and maintain the symbol.
+(f) The department shall incorporate the use of an “RV-friendly” symbol on an information sign placed pursuant to this section for a specific roadside business that meets criteria of the department regarding sufficiency for recreational vehicles with
+ respect to the parking spaces and surfaces, vertical clearance, turning radius, and entrances and exits of the facility. A specific roadside business otherwise qualified for a sign pursuant to this section may qualify for and request an “RV-friendly” symbol for that sign. The department shall adopt rules and regulations for an “RV-friendly” symbol consistent with this section as well as the Federal Highway Administration’s Interim Approval for Addition of RV-friendly Symbol to Specific Service Signs. The rules and regulations adopted by the department shall include a provision for the roadside business to acknowledge that overnight occupancy is not permitted unless the roadside business is licensed as a special occupancy park as defined in Section 18862.43 of the Health and Safety Code. The department shall establish and charge an additional fee pursuant to subdivision (e) to place and maintain the
+ symbol.
 
-(g) The department shall develop rules and regulations governing signs for approved attractions, which shall include
- amusement parks, botanical and zoological facilities, business districts and main street communities, education centers, golf courses, historical sites, museums, religious sites, resorts, ski areas, marinas, “u-pick” farms and orchards, farmers’ markets, and wineries, viticulture areas, and vineyards.
+(g) The department shall develop rules and regulations governing signs for approved attractions, which shall include amusement parks, botanical and zoological facilities, business districts and main street communities, education centers, golf courses, historical sites, museums, religious sites, resorts, ski areas, marinas, “u-pick” farms and orchards, farmers’ markets, and wineries, viticulture areas, and vineyards.
 
-(History: Amended by Stats. 2017, Ch. 158, Sec. 1.   (AB 1633)   Effective January 1, 2018.)
+(History: Amended by Stats. 2026, Ch. 226, Sec. 1.   (SB 990)   Effective January 1, 2027.)
 -------------------------------------------
 
 101.8.
@@ -1645,6 +1684,29 @@ Placement of the signs shall be consistent with criteria for signing to federal 
 Roundabouts shall be included in the list of highway facility types that may be used for memorial or dedication signing as designated in the California Manual on Uniform Traffic Control Devices, adopted pursuant to Section 21400 of the Vehicle Code.
 
 (History: Added by Stats. 2019, Ch. 95, Sec. 1.   (AB 634)   Effective January 1, 2020.)
+-------------------------------------------
+
+101.16.
+
+(a) The Western Riverside Council of Governments, in coordination with the department, may establish and administer a traffic signal synchronization pilot program for its member local agencies to evaluate a regional model for coordinating traffic signal timing between state highways and local street and road systems.
+
+(b) The pilot program shall be implemented in coordination with member local agencies. The department shall participate in the pilot program, including the review of work plans, data standards, and evaluation methodologies.
+
+(c) The participating member local agencies, at their own cost, and in coordination with the Western Riverside Council of Governments, may conduct
+ studies, implement coordinated signal timing plans, and deploy technology or communication upgrades necessary to improve traffic signal synchronization and operational coordination between state highways and local arterials.
+
+(d) Eligible activities under the pilot program may include, but are not limited to, traffic signal synchronization studies, corridor-level operational analyses, implementation of coordinated and adaptive signal timing plans, upgrades to traffic signal hardware or software, deployment of detection and communications infrastructure, and data collection and performance monitoring related to travel time reliability, congestion reduction, safety, and emissions outcomes.
+
+(e) The Western Riverside Council of Governments, in coordination with the department, shall evaluate the effectiveness of the pilot program, including assessing its impacts on congestion, travel
+ time reliability, operational efficiency, and vehicle emissions.
+
+(f) On or before January 1, 2028, the Western Riverside Council of Governments shall submit a report to the Legislature, consistent with Section 9795 of the Government Code, describing the pilot program, summarizing outcomes and performance data, identifying best practices and implementation challenges, and making recommendations regarding the applicability of the pilot program statewide.
+
+(g) For purposes of this section, “member local agencies” means the local agencies constituting the Western Riverside Council of Governments.
+
+(h) This section shall remain in effect only until January 1, 2032, and as of that date is repealed.
+
+(History: Added by Stats. 2026, Ch. 140, Sec. 2.   (AB 2307)   Effective January 1, 2027.   Repealed as of January 1, 2032, by its own provisions.)
 -------------------------------------------
 
 101.18.
@@ -2561,58 +2623,6 @@ Funding provided as part of a transfer agreement shall be limited to a single oc
 (History: Added by Stats. 2003, Ch. 503, Sec. 1.   Effective January 1, 2004.)
 -------------------------------------------
 
-118.8.
-
-(a) For purposes of this section, the following definitions apply:
-
-(1) “State Route 710 Terminus” means the Route 710 Terminus in the City of Alhambra, north of Route 10, built and currently
- operating as State Route 710.
-
-(2) “The State Route 710 Terminus adjacent areas” means any department-owned areas or any areas impacted by past department planning for State Route 710, within the geographic area in any jurisdiction of the County of Los Angeles bounded by North Eastern Street to the west; Huntington Drive, west of the intersection of Huntington Drive and West Main Street, and West Main Street, east of that intersection, on the north; South Fremont Avenue on the east; and Route 10 on the south, excluding the State Route 710 Terminus.
-
-(b) (1) The department shall establish and administer a Terminus Regional Planning
- Task Force, composed of the following members:
-
-(A) Two representatives from the City of Alhambra.
-
-(B) Two representatives from the City of Los Angeles, one of whom resides in the 90032 Zip Code.
-
-(C) One representative from the County of Los Angeles.
-
-(D) One representative from the California State University, Los Angeles.
-
-(E) One representative from the Los Angeles County Metropolitan Transportation Authority.
-
-(F) One representative from a business or workforce entity.
-
-(G) One representative from a community-based organization.
-
-(H) No more than
- two additional members to be appointed by the department.
-
-(2) The department shall issue a solicitation of interest throughout the community and, from respondent entities, select the business or workforce entity and the community-based organization to be represented on the task force pursuant to subparagraphs (F) and (G) of paragraph (1), respectively.
-
-(3) Each of the entities identified in subparagraphs (A) to (E), inclusive, of paragraph (1) and each of the entities selected pursuant to paragraph (2) shall nominate its representative to the department. The Mayor of the City of Los Angeles and the Los Angeles City Council shall jointly nominate the representatives of the City of Los Angeles. The Alhambra City Council shall nominate the representatives of the City of Alhambra.
-
-(4) The department, in considering the
- nominations, shall ensure jurisdictional balance on the task force.
-
-(c) (1) The task force shall meet quarterly, incorporating robust community engagement, to discuss the issues of traffic and potential land uses, including affordable housing, student housing, workforce development space, public university expansion, parks, open space, and alternative transportation.
-
-(2) By December 1, 2025, the task force shall complete and submit a report to the Legislature, in compliance with Section 9795 of the Government Code, on projects and land use in the State Route 710 Terminus adjacent areas addressing the issues identified in paragraph (1), including a summary and status of the Alhambra 710 Arterial Project.
-
-(3) Notwithstanding any other law, the report required to be submitted pursuant to paragraph (2) shall not be considered a land use study.
-
-(d) Upon completing its duties required under subdivision (c), the task force shall dissolve.
-
-(e) Nothing in this section shall be construed to authorize the
- task force to impede a local jurisdiction’s ability to implement projects at the State Route 710 Terminus or in State Route 710 Terminus adjacent areas.
-
-(f) This section shall remain in effect only until January 1, 2027, and as of that date is repealed.
-
-(History: Added by Stats. 2023, Ch. 501, Sec. 2.   (SB 710)   Effective January 1, 2024.   Repealed as of January 1, 2027, by its own provisions.)
--------------------------------------------
-
 118.9.
 
 (a) For purposes of this section, the following definitions apply:
@@ -2678,6 +2688,57 @@ Funding provided as part of a transfer agreement shall be limited to a single oc
 (2) Due to the remoteness of the Blues Beach property and the exceptional vulnerability of the resources, it is necessary to restrict public coastal access to the hours between sunrise and sunset.
 
 (History: Amended by Stats. 2022, Ch. 28, Sec. 152.   (SB 1380)   Effective January 1, 2023.)
+-------------------------------------------
+
+118.10.
+
+(a) For purposes of this section, the following definitions apply:
+
+(1) “Fernwood Avenue property” means the parcel owned by the City of Lynwood, located in the City of Lynwood between Fernwood Avenue and Imperial Highway, legally described and identified as Parcels 1 and 2 in the City of Lynwood Certificate of Compliance having Instrument Number 20250434105, and to be developed as affordable and market-rate housing.
+
+(2) “Imperial Highway property” means the parcel located in, and owned by, the City of Lynwood, legally described in the California Department of Transportation Director’s Deed having Instrument Number 20170260321, and formerly identified as the California
+ Department of Transportation Parcel Number DD 058166-01-01.
+
+(b) The Legislature finds and declares all of the following:
+
+(1) In 2016, the department transferred the Imperial Highway property located at the corner of Imperial Highway and Fernwood Avenue in the City of Lynwood to the city.
+
+(2) The deed that conveyed the Imperial Highway property to the City of Lynwood contains a department deed restriction that requires the Imperial Highway property to be used exclusively for public purposes for a period of 15 years from the recorded date of the deed.
+
+(3) The City of Lynwood acquired the Imperial Highway property with the public purpose of developing much needed housing in the City of Lynwood. However, due to environmental conditions of the soil and the
+ Imperial Highway property’s proximity to the Interstate 105 Freeway, it is ineligible for critical public funding, thus making the development of affordable and market-rate housing difficult.
+
+(4) Allowing the transfer of the deed restriction from the Imperial Highway property to the Fernwood Avenue property furthers the department’s public purpose goal of putting public property for public uses and furthers the important goal of the City of Lynwood and the state of developing affordable and market-rate housing to meet housing demand for residents of the City of Lynwood and the state.
+
+(c) The department shall, upon request from the City of Lynwood, develop and enter into an agreement with the city to release and remove the deed restriction imposed on the Imperial Highway property if all the following requirements are met:
+
+(1) The City of Lynwood agrees to transfer the deed restriction to the Fernwood Avenue property.
+
+(2) The Fernwood Avenue property is equal to or greater in size than the Imperial Highway property.
+
+(3) (A) The Fernwood Avenue property is appraised at a value equal to, or greater than, the appraised value of the Imperial Highway property on a per-acre basis.
+
+(B) For purposes of this paragraph, the appraised value of the Imperial Highway property shall be based on the appraised value of the parcel at the time of its acquisition from the department, and the appraised value of the Fernwood Avenue property shall be based on the appraised value of the parcel at the time of the transfer of the deed restriction.
+
+(4) The deed
+ restriction to be applied to the Fernwood Avenue property is 45 years, beginning on the date that the deed restriction is recorded.
+
+(d) (1) If the City of Lynwood enters into an agreement with the department pursuant to subdivision (c), the City of Lynwood shall submit a report to the Legislature, including the Assembly and Senate Committees on Transportation, in compliance with Section 9795 of the Government Code, on the use of this section to develop the Imperial Highway property and the Fernwood Avenue property. 
+
+(2) A report to be submitted pursuant to this subdivision shall be submitted within one year of the City of Lynwood and the department entering into the agreement and annually thereafter until the planned development projects are completed.
+
+(3) Each report shall include, but not be
+ limited to, all of the following:
+
+(A) Plans for the development of the properties, including types of development.
+
+(B) The status of any pending projects on the properties.
+
+(C) The number of affordable housing units, affordability level, and size of units.
+
+(D) Any public financing or grants that were used to build the developments.
+
+(History: Added by Stats. 2026, Ch. 516, Sec. 1.   (AB 1338)   Effective January 1, 2027.)
 -------------------------------------------
 
 119.
@@ -4243,6 +4304,37 @@ Any money received by the state for authorizing the placement of these viewing m
 (History: Amended by Stats. 2018, Ch. 92, Sec. 204.   (SB 1289)   Effective January 1, 2019.)
 -------------------------------------------
 
+155.8.
+
+(a) The department, in consultation with the Transportation Agency and relevant regional and local authorities, shall conduct a pilot study in a region or area of the state, as determined by the department, on the impact of third-party navigation applications on the state highway system and local street and road networks. The
+ pilot study shall specifically analyze all of the following:
+
+(1) Congestion displacement, analyzed by determining the extent to which third-party navigation applications shift congestion from state highways to local streets and the resulting changes in vehicle miles traveled.
+
+(2) Local infrastructure impact, analyzed by determining the physical toll of increased traffic volumes associated with third-party navigation applications on local road pavement conditions, and related effects on maintenance costs.
+
+(3) Safety metrics, analyzed by evaluating traffic safety on local roads affected by traffic diversion associated with third-party navigation applications, including changes in collision
+ rates, near-miss incidents, and impacts on existing “slow streets” or pedestrian heavy zones.
+
+(4) Emergency response, analyzed by determining the effect of traffic diversion associated with third-party navigation applications on the response times of police, fire, and emergency medical services.
+
+(b) On or before January 1, 2029, the department shall submit to the relevant fiscal and policy committees of the Legislature the study required pursuant to subdivision (a) and a report, based on the findings of the study, that includes policy recommendations for regulatory or legislative action to improve the
+ alignment between third-party navigation applications and state and local traffic management goals. Recommendations in the report may include any of the following:
+
+(1) Data-sharing requirements between third-party navigation applications and local jurisdictions.
+
+(2) Frameworks for third-party navigation applications to respect local traffic ordinances, such as weight limits or local access only designations.
+
+(3) Technological standards to prioritize safety and emissions reductions over marginal time savings.
+
+(c) (1) The study and report to be submitted pursuant to subdivision (b) shall be submitted in compliance with
+ Section 9795 of the Government Code.
+
+(2) Pursuant to Section 10231.5 of the Government Code, this section is repealed on January 1, 2033.
+
+(History: Added by Stats. 2026, Ch. 207, Sec. 1.   (AB 2015)   Effective January 1, 2027.   Repealed as of January 1, 2033, by its own provisions.)
+-------------------------------------------
+
 
 
   ARTICLE 3.5. Barriers to Fish Passage [156. - 156.5.]
@@ -4414,14 +4506,17 @@ For purposes of this article, the following definitions apply:
 
 158.1.
 
-(a) It is the intent of the Legislature that the department review the full extent of the state highway system, as currently maintained, in consultation with the Department of Fish and Wildlife and with opportunities for the public to provide data input for consideration, to develop a comprehensive approach to address wildlife connectivity needs throughout the state with the goal of implementing measures that protect, conserve, and improve the state’s unique wildlife, landscapes, and natural resources.
+(a) The department shall review the full extent of the state highway system, as currently maintained, in consultation with the Department of Fish and Wildlife and with opportunities for the public to provide data and input for consideration, to develop a comprehensive approach to address wildlife connectivity needs throughout the state with the goal of implementing measures that protect, conserve, and improve the state’s unique wildlife, landscapes, and natural resources.
 
-(b) In consultation with the Department of Fish and Wildlife and other appropriate agencies, the department shall establish an inventory of connectivity needs on the state highway system where the implementation of wildlife passage features could
- reduce wildlife-vehicle collisions or enhance wildlife connectivity. In establishing the inventory of connectivity needs, the department, in consultation with the Department of Fish and Wildlife and other appropriate agencies, shall consider all of the following factors:
+(b) In consultation with
+ the Department of Fish and Wildlife and other appropriate agencies, the department shall assess potential barriers to wildlife to establish an inventory of connectivity needs on the state highway system where the implementation of wildlife passage features could reduce wildlife-vehicle collisions or enhance wildlife connectivity. In establishing the inventory, the
+ department, in consultation with the Department of Fish and
+ Wildlife and other appropriate agencies, shall consider all of the following factors:
 
 (1) The ability of wildlife passage features to enhance connectivity and permeability within a connectivity area or natural landscape area.
 
-(2) The logistics surrounding implementation of wildlife passage features, including, but not limited to, all of the following:
+(2) The logistics surrounding implementation of wildlife passage
+ features, including, but not limited to, all of the following:
 
 (A) The cost effectiveness of implementing wildlife passage features through associated transportation projects.
 
@@ -4429,7 +4524,8 @@ For purposes of this article, the following definitions apply:
 
 (C) Public support for associated transportation projects.
 
-(D) The ability of wildlife passage features to facilitate continued functional wildlife movement or improved public safety outcomes into the future.
+(D) The ability of wildlife
+ passage features to facilitate continued functional wildlife movement or improved public safety outcomes into the future.
 
 (3) Whether the implementation of wildlife passage features would do any of the following:
 
@@ -4437,7 +4533,8 @@ For purposes of this article, the following definitions apply:
 
 (B) Substantially decrease the likelihood of collisions between wildlife and vehicles.
 
-(C) Contribute to the survival or recovery of any species or population of a species, including, but not limited to:
+(C) Contribute to the survival or recovery of any species or population
+ of a species, including, but not limited to:
 
 (i) Species listed as a threatened species or endangered species pursuant to the federal Endangered Species Act of 1973 (16 U.S.C. Sec. 1531 et seq.).
 
@@ -4447,10 +4544,21 @@ For purposes of this article, the following definitions apply:
 
 (4) Any other relevant considerations, as determined by the department.
 
-(c) No later than July 1, 2024, the department shall develop and publish, on its internet website, the inventory and a list of funded transportation projects with wildlife passage features that address wildlife connectivity needs. The
- department shall update the inventory and the project list biennially, at a minimum, and may update the inventory or the list more often, as needed.
+(c) (1) No later than July
+ 1, 2024, the department shall develop and publish, on the department’s internet website, the inventory established pursuant to subdivision (b). The department shall update the inventory biennially, based on an analysis of transportation assets within priority route segments identified by the Department of Fish and Wildlife, and may update the inventory more often, as needed.
 
-(History: Added by Stats. 2022, Ch. 964, Sec. 2.   (AB 2344)   Effective January 1, 2023.)
+(2) (A) Upon commencing preparation of the inventory or an update to the inventory, but no later than six months before its anticipated publication, the department shall notify,
+ and initiate consultation
+ with, the Department of Fish and Wildlife.
+
+(B) During preparation of the inventory or an update to the inventory, the departments shall meet at least once during initial development and once before release of the draft, unless they mutually agree otherwise.
+
+(C) At least 90 days before anticipated publication, the department shall provide the Department of Fish and Wildlife with the draft inventory or update to the inventory and solicit its comments. The Department of Fish and Wildlife shall have at least 30 days after receiving the draft to provide initial comments and may provide relevant supplemental information before publication. The departments shall consult before publication. Before finalizing the inventory or update to the inventory,
+ the department shall provide the Department of Fish and Wildlife with a written summary of how significant comments were addressed.
+
+(d) No later than July 1, 2024, the department shall develop and publish, on its internet website, a list of funded transportation projects with wildlife passage features that address wildlife connectivity needs. The department shall update the project list biennially, at a minimum, and may update the list more often, as needed.
+
+(History: Amended by Stats. 2026, Ch. 821, Sec. 2.   (SB 1250)   Effective January 1, 2027.)
 -------------------------------------------
 
 158.2.
@@ -4518,17 +4626,20 @@ On or before July 1, 2025, the department shall update appropriate design guidan
 
 (a) The department shall submit a report to the relevant policy committees and the budget committees of the Legislature, in compliance with Section 9795 of the Government Code, on or before July 1, 2028, on the implementation of this article. The report shall include recommendations for this article and describe the status of the department’s progress in doing all of the following:
 
-(1) Developing an inventory of wildlife connectivity needs on the state highway system pursuant to Section 158.1.
+(1) Developing and publishing an inventory of wildlife connectivity needs
+ on the state highway system pursuant to Section 158.1.
 
 (2) Assessing transportation projects in connectivity areas for wildlife connectivity impacts pursuant to Section 158.2.
 
 (3) Implementing wildlife connectivity improvements on transportation projects pursuant to Section 158.2.
 
-(4) Updating appropriate design guidance, including the Highway Design Manual, to incorporate design concepts for wildlife passage features and related standard plans and specifications pursuant to Section 158.3.
+(4) Updating appropriate design guidance, including the Highway Design Manual, to incorporate design concepts for wildlife passage features
+ and related standard plans and specifications pursuant to Section 158.3.
 
 (5) Implementing the Transportation Wildlife Connectivity Remediation Program pursuant to Section 158.4.
 
-(6) Funding wildlife connectivity improvements, including total funding amount by fund source for these improvements and a list of improvements that have been funded since the enactment of this article.
+(6) Funding wildlife connectivity improvements, including total
+ funding amount by fund source for these improvements and a list of improvements that have been funded since January 1, 2023.
 
 (b) The report shall also include information regarding both of the following:
 
@@ -4538,7 +4649,7 @@ On or before July 1, 2025, the department shall update appropriate design guidan
 
 (c) Pursuant to Section 10231.5 of the Government Code, this section shall become inoperative on July 1, 2032, and, as of January 1, 2033, is repealed.
 
-(History: Added by Stats. 2022, Ch. 964, Sec. 2.   (AB 2344)   Effective January 1, 2023.   Inoperative July 1, 2032, by its own provisions.   Repealed as of January 1, 2033, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 821, Sec. 3.   (SB 1250)   Effective January 1, 2027.   Inoperative July 1, 2032, by its own provisions.    Repealed as of January 1, 2033, by its own provisions.)
 -------------------------------------------
 
 
@@ -4661,23 +4772,27 @@ The interregional road system shall include, and shall be limited to, those rout
 
 (a) (1) The department shall prepare a State Highway System Management Plan. The plan shall include a 10-year state highway system rehabilitation plan for the rehabilitation or reconstruction, or the combination thereof, by the State Highway Operation and Protection Program, of all state highways and bridges owned by the state. The plan shall identify all rehabilitation needs for the 10-year period beginning on July 1, 1998, and ending on June 30, 2008, and shall include a schedule of improvements to complete all needed rehabilitation during the life of the plan not later than June 30, 2008. The plan shall be updated every two years beginning in 2000.
 
-(2) The State Highway System Management Plan shall also include a five-year maintenance plan that addresses the maintenance needs of the state highway system. The maintenance plan shall be updated every two years, concurrent with the rehabilitation plan described in paragraph (1). The maintenance plan shall include only maintenance activities that, if the activities are not performed, could result in increased State Highway Operation and Protection Program costs in the future. The maintenance plan shall identify any existing backlog in those maintenance activities and shall recommend a strategy, specific activities, and an associated funding level to reduce or prevent any backlog during the plan five-year period.
+(2) The
+ State Highway System Management Plan shall also include a five-year maintenance plan that addresses the maintenance needs of the state highway system. The maintenance plan shall be updated every two years, concurrent with the rehabilitation plan described in paragraph (1). The maintenance plan shall include only maintenance activities that, if the activities are not performed, could result in increased State Highway Operation and Protection Program costs in the future. The maintenance plan shall identify any existing backlog in those maintenance activities and shall recommend a strategy, specific activities, and an associated funding level to reduce or prevent any backlog during the plan’s
+ five-year period.
 
-(b) (1) The State Highway System Management Plan shall include specific quantifiable accomplishments,
- goals, objectives, costs, and performance measures, including for complete streets facilities, including pedestrian and bicycle facilities, consistent with the asset management plan required by Section 14526.4 of the Government Code. The plan shall contain strategies to control costs and improve efficiency of the State Highway Operation and Protection Program.
+(b) (1) The State Highway System Management Plan shall include specific quantifiable accomplishments, goals, objectives, costs, and performance measures, including for complete streets facilities, including pedestrian and bicycle facilities, consistent with the asset management plan required by Section 14526.4 of the Government Code. The plan shall contain strategies to control costs and improve efficiency of the State Highway Operation and Protection Program.
 
-(2) In 2027, as feasible, and continuing thereafter, the State Highway System Management Plan shall
- include specific quantifiable accomplishments, goals, objectives, costs, and performance measures for transit priority facilities, consistent with the asset management plan required by Section 14526.4 of the Government Code and the department’s transit policy and associated guidance.
+(2) In 2027, as feasible, and continuing thereafter, the State Highway System Management Plan shall include specific quantifiable accomplishments, goals, objectives, costs, and performance measures for transit priority facilities, consistent with the asset management plan required by
+ Section 14526.4 of the Government Code and the department’s transit policy and associated guidance.
 
-(c) The State Highway System Management Plan for rehabilitation and maintenance shall attempt to balance resources between State Highway Operation and Protection Program activities and maintenance activities in order to achieve identified goals at the lowest possible long-term total cost. If the maintenance plan recommends increases in maintenance spending, it shall identify projected future State Highway Operation and Protection Program costs that would be avoided by increasing maintenance spending. The department’s maintenance division
- shall identify highway maintenance projects and associated costs that allow it to achieve the requirements of this subdivision.
+(3) The department shall include wildlife connectivity as an objective in the State Highway System Management Plan. In developing and implementing that objective, the department shall consider the information included in the wildlife connectivity
+ supplemental list to the asset management plan prepared pursuant to Section 14526.4.1 of the Government Code, including the need for new assets, the condition and functionality of existing assets, and the extent to which those assets advance the objectives of Article 3.8 (commencing with Section 158). The department shall also provide descriptions of any relevant restoration permitting and project delivery efficiencies achieved to advance conservation and restoration strategies as part of the wildlife connectivity objective.
 
-(d) The draft State Highway System Management Plan shall be submitted to the commission for review and comments not later than February 15 of each odd-numbered year, and the final plan shall be transmitted by the department to the Governor and the Legislature not later than June 1 of each odd-numbered year. The department shall make the draft of its proposed plan available to regional transportation agencies for review and comment, and shall include and respond to the comments in the final plan.
+(c) The State Highway System Management Plan for rehabilitation and maintenance shall attempt to balance resources between State Highway Operation and Protection Program activities and maintenance activities in order to achieve identified goals at the lowest possible long-term total cost. If the
+ maintenance plan recommends increases in maintenance spending, it shall identify projected future State Highway Operation and Protection Program costs that would be avoided by increasing maintenance spending. The department’s maintenance division shall identify highway maintenance projects and associated costs that allow it to achieve the requirements of this subdivision.
 
-(e) The State Highway System Management Plan shall be the basis for the department’s budget request and for the adoption of fund estimates pursuant to Section
- 163.
+(d) The draft State Highway System Management Plan shall be submitted to the commission for review and comments not later than February 15 of each odd-numbered year, and the final plan shall be transmitted by the department to the Governor and the Legislature not later than June 1 of each odd-numbered year. The department shall make the draft of its proposed plan available to regional transportation agencies for review and comment, and shall include and respond to the
+ comments in the final plan.
 
-(History: Amended by Stats. 2024, Ch. 630, Sec. 6.   (SB 960)   Effective January 1, 2025.)
+(e) The State Highway System Management Plan shall be the basis for the department’s budget request and for the adoption of fund estimates pursuant to Section 163.
+
+(History: Amended by Stats. 2026, Ch. 821, Sec. 4.   (SB 1250)   Effective January 1, 2027.)
 -------------------------------------------
 
 164.10.
@@ -13143,7 +13258,7 @@ If a county purchases, hires, or rents any apparatus specified herein pursuant t
 
 
 
-CHAPTER 2. Powers and Duties of Boards of Supervisors [940. - 991.]
+CHAPTER 2. Powers and Duties of Boards of Supervisors [940. - 994.]
 
 940.
 
@@ -13607,6 +13722,59 @@ Money received by county from the Highway Users Tax Fund available for the widen
 Before any bridge on a county highway is constructed over any navigable river, the board of supervisors, after a study and public hearing on the question, shall determine and shall prepare a report on the feasibility of providing public access to the river for recreational purposes and a determination as to whether such public access shall be provided.
 
 (History: Added by Stats. 1972, Ch. 972.)
+-------------------------------------------
+
+992.
+
+(a) A county shall not hold a community input meeting to reconsider, delay, or prevent implementation of a proposed pedestrian or bicycle safety project for a county highway after the proposed pedestrian or bicycle safety project has passed 90 percent design, as determined by the county based on applicable engineering standards.
+
+(b) (1) Subdivision (a) does not prohibit a county from holding a community input meeting on the design features, aesthetics, and implementation details that do not materially alter the purpose of the proposed pedestrian or bicycle safety project.
+
+(2) Subdivision
+ (a) shall not be construed to limit public
+ participation otherwise required by law, including, but not limited to, a federal regulation or federal funding requirement.
+
+(c) For purposes of this section, the following definitions apply:
+
+(1) “Community input meeting” means any publicly noticed meeting, workshop, or forum for the sole purpose of receiving input from the general public on a pedestrian or bicycle safety project. “Community input meeting” does not include a meeting of the board of supervisors or other legislative body of the county subject to the Ralph M. Brown Act (Chapter 9 (commencing with Section 54950) of Part 1 of Division 2 of Title
+ 5 of the Government Code).
+
+(2) “Pedestrian or bicycle safety project” means a project intended to improve safety, access, or mobility for pedestrians or bicyclists, including, but not limited to, traffic-calming measures, bicycle facilities, pedestrian facilities, street reconfigurations, signal modifications, and quick-build or pilot projects.
+
+(3) “Traffic-calming measure” has the same meaning as that term is used in paragraph (3) of subdivision (i) of Section 21455.9 of the Vehicle Code.
+
+(History: Added by Stats. 2026, Ch. 565, Sec. 3.   (AB 1976)   Effective January 1, 2027.)
+-------------------------------------------
+
+993.
+
+(a) After or upon the board of supervisors awarding a contract for, or when it directs county staff to begin, the construction of a pedestrian or bicycle safety project for a county highway, the board of supervisors shall not terminate the
+ project unless the board of supervisors makes at least one of the following findings at a public meeting:
+
+(1) Substantial evidence in the record shows that the specific, identifiable public benefits, including, but not limited to, fiscal constraints, public health impacts, or conflicts with other adopted plans, of not delivering the project outweigh the safety benefit to the community.
+
+(2) Substantial evidence in the record shows that the cost of the project cannot be funded given the budget of the county or the budget for the project.
+
+(b) For purposes of this section, the following definitions apply:
+
+(1) “Pedestrian or bicycle safety project” means
+ a project intended to improve safety, access, or mobility for pedestrians or bicyclists, including, but not limited to, traffic-calming measures, bicycle facilities, pedestrian facilities, street reconfigurations, signal modifications, and quick-build or pilot projects.
+
+(2) “Terminate” means canceling or materially delaying a project before construction or ordering the removal of an already constructed project. “Terminate” does not include the temporary removal of a pedestrian or bicycle safety project for construction, removal of quick-builds or pilot programs, removal of a bikeway to upgrade the facility, reconstruction or restriping of a bikeway that maintains its current class, or removal of a pedestrian or bicycle safety project under emergency conditions.
+
+(3) “Traffic-calming measure” has the same meaning as that term is used in paragraph (3) of subdivision (i) of Section 21455.9 of the Vehicle Code.
+
+(History: Added by Stats. 2026, Ch. 565, Sec. 4.   (AB 1976)   Effective January 1, 2027.)
+-------------------------------------------
+
+994.
+
+(a) If a board of supervisors establishes a process for residents of the county to submit a petition to request the installation of a traffic-calming measure on a county highway, the board of supervisors shall not require the petition to contain the signatures of more than a majority of the total number of persons whose residences are located, in whole or in part, within 1,000 feet of the proposed traffic-calming measure, as measured along the centerline of a highway or combination of highways.
+
+(b) For purposes of this section, “traffic-calming measure” has the same meaning as that term is used in paragraph (3) of subdivision (i) of Section 21455.9 of the Vehicle
+ Code.
+
+(History: Added by Stats. 2026, Ch. 565, Sec. 5.   (AB 1976)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -15302,7 +15470,7 @@ DIVISION 2.5. CITY STREETS [1800. - 1967.11.]
 
 
 
-CHAPTER 1. Construction and Maintenance [1800. - 1813.]
+CHAPTER 1. Construction and Maintenance [1800. - 1816.]
 
 1800.
 
@@ -15442,6 +15610,57 @@ Notwithstanding any other provision of law, the City of South Lake Tahoe may com
 (c) This section is an alternative to any other provision of law that provides for the construction or maintenance of city streets.
 
 (History: Added by Stats. 1986, Ch. 780, Sec. 3.)
+-------------------------------------------
+
+1814.
+
+(a) A city shall not hold a community input meeting to reconsider, delay, or prevent implementation of a proposed pedestrian or bicycle safety project for a street or highway after the proposed pedestrian or bicycle safety project has passed 90 percent design, as determined by the city based on applicable engineering standards.
+
+(b) (1) Subdivision (a) does not prohibit a city from holding a community input meeting on the design features, aesthetics, and implementation details that do not materially alter the purpose of the proposed pedestrian or bicycle safety project.
+
+(2) Subdivision (a) shall not be construed to limit public participation otherwise required by law, including, but not limited to, a federal regulation or federal funding requirement.
+
+(c) For purposes of this section, the following definitions apply:
+
+(1) “Community input meeting” means any publicly noticed meeting, workshop, or forum for the sole purpose of receiving input from the general public on a pedestrian or bicycle safety project. “Community input meeting” does not include a meeting of the city council or other legislative body of the city subject to the Ralph M. Brown Act (Chapter 9 (commencing with
+ Section 54950) of Part 1 of Division 2 of Title 5 of the Government Code).
+
+(2) “Pedestrian or bicycle safety project” means a project intended to improve safety, access, or mobility for pedestrians or bicyclists, including, but not limited to, traffic-calming measures, bicycle facilities, pedestrian facilities, street reconfigurations, signal modifications, and quick-build or pilot projects.
+
+(3) “Traffic-calming measure” has the same meaning as that term is used in paragraph (3) of subdivision (i) of Section 21455.9 of the Vehicle Code.
+
+(History: Added by Stats. 2026, Ch. 565, Sec. 6.   (AB 1976)   Effective January 1, 2027.)
+-------------------------------------------
+
+1815.
+
+(a) After or upon the legislative body of a city awarding a contract for, or when the legislative body directs city staff to begin, the construction of a pedestrian or bicycle safety project for a street or highway, the legislative body
+ shall not terminate the project unless the legislative body makes at least one of the following findings at a public meeting:
+
+(1) Substantial evidence in the record shows that the specific, identifiable public benefits, including, but not limited to, fiscal constraints, public health impacts, or conflicts with other adopted plans, of not delivering the project outweigh the safety benefit to the community.
+
+(2) Substantial evidence in the record shows that the cost of the project cannot be funded given the budget of the city or the budget for the project.
+
+(b) For purposes of this section, the following definitions apply:
+
+(1) “Pedestrian or bicycle
+ safety project” means a project intended to improve safety, access, or mobility for pedestrians or bicyclists, including, but not limited to, traffic-calming measures, bicycle facilities, pedestrian facilities, street reconfigurations, signal modifications, and quick-build or pilot projects.
+
+(2) “Terminate” means canceling or materially delaying a project before construction or ordering the removal of an already constructed project. “Terminate” does not include the temporary removal of a pedestrian or bicycle safety project for construction, removal of quick-builds or pilot programs, removal of a bikeway to upgrade the facility, reconstruction or restriping of a bikeway that maintains its current class, or removal of a pedestrian or bicycle safety project under emergency conditions.
+
+(3) “Traffic-calming measure” has the same meaning as that term is used in paragraph (3) of subdivision (i) of Section 21455.9 of the Vehicle Code.
+
+(History: Added by Stats. 2026, Ch. 565, Sec. 7.   (AB 1976)   Effective January 1, 2027.)
+-------------------------------------------
+
+1816.
+
+(a) If the legislative body of a city establishes a process for residents of the city to submit a petition to request the installation of a traffic-calming measure on a street or highway, the legislative body shall not require the petition to contain the signatures of more than a majority of the total number of persons whose residences are located, in whole or in part, within 1,000 feet of the proposed traffic-calming measure, as measured along the centerline of a street or highway or combination of streets and highways.
+
+(b) For purposes of this section, “traffic-calming measure” has the same meaning as that term is used in paragraph (3) of subdivision (i) of Section
+ 21455.9 of the Vehicle Code.
+
+(History: Added by Stats. 2026, Ch. 565, Sec. 8.   (AB 1976)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -16530,10 +16749,10 @@ For each fiscal year, the annual Budget Act shall contain an appropriation from 
 
 2033.5.
 
-The department, from funds made available pursuant to subdivision (f) of Section 2032, shall allocate local planning grants to encourage local and regional planning that furthers state goals, including, but not limited to, the goals and best practices cited in the regional transportation plan guidelines adopted by the commission pursuant to Sections 14522 to 14522.3, inclusive, of the Government Code. The department shall develop a grant guide and shall consult with the State Air Resources Board, the Governor’s Office of Planning and Research, and the Department of Housing and Community Development in the development of the grant guide, and shall provide status reports as it administers these funds. The grant guide shall be exempt from the
- Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code).
+The department, from funds made available pursuant to subdivision (f) of Section 2032, shall allocate local planning grants to encourage local and regional planning that furthers state goals, including, but not limited to, the goals and best practices cited in the regional transportation plan guidelines adopted by the commission pursuant to Sections 14522 to 14522.3, inclusive, of the Government Code. The department shall develop a grant guide and shall consult with the State Air Resources Board, the Office of Land Use and Climate Innovation, and the Department of Housing and Community Development in the development of the grant guide, and shall provide status reports as it administers these funds. For areas within a metropolitan planning
+ organization, the grant guide shall encourage planning that furthers the goals of a sustainable communities strategy or alternative planning strategy adopted pursuant to paragraph (2) of subdivision (b) of Section 65080 of the Government Code. The grant guide shall be exempt from the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code).
 
-(History: Amended by Stats. 2017, Ch. 20, Sec. 17.   (AB 115)   Effective June 27, 2017.)
+(History: Amended by Stats. 2026, Ch. 1005, Sec. 5.   (SB 1087)   Effective January 1, 2027.)
 -------------------------------------------
 
 2034.
@@ -17548,52 +17767,88 @@ CHAPTER 4.8. Trade Corridors Improvement Fund [2192. - 2192.4.]
 
 (a) The following revenues shall be allocated for infrastructure projects pursuant to this section:
 
-(1) The revenues deposited in the Trade Corridors Enhancement Account pursuant to Section 2192.4, except for those revenues in the account that were appropriated by Senate Bill 132 of the 2017–18 Regular Session (Chapter 7 of the Statutes of 2017).
+(1) The revenues deposited in the Trade Corridor Enhancement Account pursuant to Section 2192.4, except for those revenues in the account that were appropriated by Senate Bill 132 of the 2017–18 Regular Session (Chapter 7 of the Statutes of 2017).
 
-(2) An amount of federal funds equal to the amount of revenue apportioned to the state under Section 167 of Title 23 of the United States Code from the national highway freight programs, pursuant to the federal Fixing America’s Surface Transportation Act (“FAST Act,” Public Law 114-94).
+(2) An amount of federal funds equal to the amount of revenue apportioned to the state under Section 167 of Title 23 of the United States Code from the national highway freight programs, pursuant to the federal Fixing America’s Surface Transportation Act (“FAST Act,” Public Law
+ 114-94).
 
-(b) The
- funding described in subdivision (a) shall be available upon appropriation for allocation by the California Transportation Commission for infrastructure improvements in this state on federally designated Trade Corridors of National and Regional Significance, on the Primary Freight Network, and along other corridors that have a high volume of freight movement, as determined by the commission and as identified in the state freight plan developed pursuant to Section 13978.8 of the Government Code. Projects eligible for funding shall be included in an adopted regional transportation plan. Projects within the boundaries of a metropolitan planning organization shall be included in an adopted regional transportation plan that includes a sustainable communities strategy determined by the State Air Resources Board to achieve the region’s greenhouse gas emissions reduction targets. In developing guidelines for implementing this section, the commission shall (1) apply the guiding principles, to the maximum extent
- practicable, in the California Sustainable Freight Action Plan released in July 2016 pursuant to Executive Order No. B-32-15, and (2) consult the state freight plan and the applicable port master plan.
+(b) (1) The funding described in subdivision (a) shall be available upon appropriation for allocation by the commission for infrastructure improvements in this state on federally designated Trade Corridors of National and Regional Significance, on the Primary Freight Network, and along other corridors that have a high volume of freight movement, as determined by the commission and as identified in the state freight plan developed pursuant to Section 13978.8 of the Government Code.
+
+(2) (A) Projects eligible for funding shall be included in an adopted regional transportation plan. Projects within the boundaries of a metropolitan planning
+ organization shall be included in an adopted regional transportation plan that includes a sustainable communities strategy determined by the State Air Resources Board to achieve the region’s greenhouse gas emission reduction targets.
+
+(B) If the metropolitan planning organization has adopted an alternative planning strategy pursuant to Section 65080 of the Government Code, a project shall be eligible only if all of the following apply:
+
+(i) The alternative planning strategy has been accepted by the State Air Resources Board.
+
+(ii) The predominant purpose of the project is to implement a specific greenhouse gas emission reduction strategy or addresses an impediment to achieving the applicable greenhouse gas emission reduction target identified in the alternative planning strategy.
+
+(iii) The project applicant uses the same modeling assumptions, if available, as the alternative planning strategy for all aspects of the project application, and clearly documents the assumptions, if any, that were
+ not available from the alternative planning strategy. The project applicant shall also specifically delineate the localized or other assumptions used instead.
+
+(iv) The metropolitan planning organization has timely submitted any required implementation progress report pursuant to subparagraph (O) of paragraph (2) of subdivision (b) of Section 65080 of the Government Code.
+
+(C) A project within the boundaries of a metropolitan planning organization whose sustainable communities strategy has not been accepted by the State Air Resources Board shall remain eligible for funding under this section for up to 12 months following that determination if the metropolitan planning organization is actively revising the sustainable communities strategy or preparing an alternative planning
+ strategy in accordance with Section 65080 of the Government Code. The commission shall not allocate funds to a project pursuant to this subparagraph until the sustainable communities strategy or alternative planning strategy has been accepted by the State Air Resources Board. A project funded pursuant to this subparagraph shall have the predominant purpose of implementing a specific greenhouse gas emission reduction strategy or addressing an impediment to achieving the applicable greenhouse gas emission reduction target and shall comply with the requirements of clauses (iii) and (iv) of subparagraph (B).
+
+(3) In developing guidelines for implementing this section, the commission shall (A) apply the guiding principles, to the maximum extent practicable, in the California Sustainable Freight Action Plan released in July 2016 pursuant to Executive Order No. B-32-15, and (B) consult
+ the state freight plan and the applicable port master plan.
 
 (c) Eligible projects for these funds include, but are not limited to, all of the following:
 
 (1) Highway improvements to more efficiently accommodate the movement of freight, particularly for ingress and egress to and from the state’s land ports of entry, rail terminals, and seaports, including navigable inland waterways used to transport freight between seaports, land ports of entry, and airports, and to relieve traffic congestion along major trade or goods movement corridors.
 
-(2) Freight rail system improvements to enhance the ability to move goods from seaports, land ports of entry, and airports to warehousing and
- distribution centers throughout California, including projects that separate rail lines from highway or local road traffic, improve freight rail mobility, and other projects that improve the safety, efficiency, and capacity of the rail freight system.
+(2) Freight rail system improvements to enhance the ability to move goods from seaports, land ports of entry, and airports to warehousing and distribution centers throughout California, including
+ projects that separate rail lines from highway or local road traffic, improve freight rail mobility, and other projects that improve the safety, efficiency, and capacity of the rail freight system.
 
-(3) Projects to enhance the capacity and efficiency of ports, except that funds available under this section shall not be allocated to a project that includes the purchase of fully automated cargo handling equipment. For the purposes of this paragraph, “fully automated” means equipment that is remotely operated or remotely monitored, with or without the exercise of human intervention or control. Nothing in this paragraph shall prohibit the use of funds available pursuant to this section for a project that includes the purchase of human-operated zero-emission equipment, human-operated near-zero-emission equipment, and infrastructure supporting that human-operated equipment. Furthermore, nothing in
- this section shall prohibit the purchase of devices that support that human-operated equipment, including equipment to evaluate the utilization and environmental benefits of that human-operated equipment.
+(3) Projects to enhance the capacity and efficiency of ports, except that funds available under this section shall not be allocated to a project that includes the purchase of fully automated cargo handling equipment. For purposes of this paragraph, “fully automated” means equipment that is remotely operated or remotely
+ monitored, with or without the exercise of human intervention or control. This paragraph does not prohibit the use of funds available pursuant to this section for a project that includes the purchase of human-operated zero-emission equipment, human-operated near-zero-emission equipment, and infrastructure supporting that human-operated equipment. This section does not prohibit the purchase of devices that support that human-operated equipment, including equipment to evaluate the usage and environmental benefits of that human-operated equipment.
 
 (4) Truck corridor improvements, including dedicated truck facilities or truck toll facilities, including the mitigation of the emissions from trucks or these facilities.
 
-(5) Border access improvements that enhance goods movement between California and Mexico and that maximize the state’s ability to access funds made available to the state by federal law.
+(5) Border access improvements that enhance goods
+ movement between California and Mexico and that maximize the state’s ability to access funds made available to the state by federal law.
 
-(6) Surface transportation, local road, and connector road improvements to effectively facilitate the movement of goods, particularly for ingress and egress to and from the state’s land ports of entry, airports, and seaports, to relieve traffic congestion along
- major trade or goods movement corridors.
+(6) Surface transportation, local road, and connector road improvements to effectively facilitate the movement of goods, particularly for ingress and egress to and from the state’s land ports of entry, airports, and seaports, to relieve traffic congestion along major trade or goods movement corridors.
 
-(7) Projects that employ advanced and innovative technology to improve the flow of freight, such as intelligent transportation systems, public infrastructure, excluding vehicles, that enables zero-emission or near-zero emission goods movement, real time information systems, weigh-in-motion devices, electronic screening and credentialing systems, traffic signal optimization, work zone management and information systems, ramp metering, and electronic cargo and border security technologies.
+(7) Projects that employ advanced and innovative technology to improve the flow of freight, such as intelligent transportation systems, public infrastructure, excluding vehicles, that enables zero-emission or near-zero emission goods movement, real time information systems, weigh-in-motion devices, electronic screening and credentialing systems, traffic
+ signal optimization, work zone
+ management and information systems, ramp metering, and electronic cargo and border security technologies.
 
 (8) Environmental and community mitigation or efforts to reduce environmental impacts of freight movement, such as projects that reduce noise, overnight truck idling, or truck queues, and advanced traveler information systems such as freight advanced traveler information systems that optimize operations to reduce empty-load trips.
 
 (d) Projects funded with revenues identified in paragraph (1) of subdivision (a) shall be consistent with Article XIX of the California Constitution.
 
-(e) (1) In adopting the program of projects to be funded with funds described in subdivision (a), the commission shall evaluate the total potential economic and noneconomic benefits of the program of projects to California’s economy, environment, and public health. The evaluation shall specifically assess localized impacts in disadvantaged communities. The commission shall consult with the agencies identified in Executive Order No. B-32-15 and metropolitan planning organizations in order to use the appropriate models, techniques, and methods to develop the parameters for evaluating the program of projects. The commission shall allocate the funding from subdivision (a) for trade infrastructure improvements as
- follows:
+(e) (1) In adopting the program of projects to be funded with funds described in subdivision (a), the
+ commission shall evaluate the total potential economic and noneconomic benefits of the program of projects to California’s economy, environment, and public health. The evaluation shall specifically assess localized impacts in disadvantaged communities. The commission shall consult with the agencies identified in Executive Order No. B-32-15 and metropolitan planning organizations in order to use the appropriate models, techniques, and methods to develop the parameters for evaluating the program of projects. The commission shall allocate the funding from subdivision (a) for trade infrastructure improvements as follows:
 
-(A) Sixty percent of the funds shall be available for projects nominated by regional transportation agencies and other public agencies, including counties, cities, and port authorities, in consultation with the department. The commission shall provide reasonable geographic targets for funding allocations without constraining what an agency may propose or what the commission may approve.
+(A) Sixty percent of the funds shall be available for projects nominated by regional transportation agencies and other public agencies, including counties, cities, and port authorities, in consultation with the
+ department. The commission shall provide reasonable geographic targets for funding allocations without constraining what an agency may propose or what the commission may approve.
 
 (B) Forty percent of the funds shall be available for projects nominated by the department, in consultation with regional transportation agencies.
 
-(2) In adopting a program of projects pursuant to paragraph (1), the commission shall prioritize projects jointly nominated and jointly funded by the state and local agencies. In considering geographic balance for the overall program, the commission may adjust the corridor-based
- targets in subparagraph (A) of paragraph (1) to account for projects programmed pursuant to subparagraph (B) of paragraph (1).
+(2) In adopting a program of projects pursuant to paragraph (1), the commission shall prioritize projects jointly nominated and jointly funded by the state and local agencies. In considering geographic balance for the overall program, the commission may adjust the corridor-based targets in subparagraph (A) of paragraph (1) to account for projects programmed pursuant to subparagraph (B) of paragraph (1).
 
-(f) (1) The commission shall adopt guidelines, including a transparent process to evaluate projects and to allocate the funding described in subdivision (a) for trade infrastructure improvements in a manner that (A) addresses the state’s most urgent needs, (B) balances the demands of various land ports of entry, seaports, and airports, (C) places emphasis on projects that improve trade corridor mobility and safety while reducing emissions of diesel particulates, greenhouse gases, and other pollutants and reducing other negative community impacts, especially in disadvantaged communities, (D) makes a significant contribution to the state’s economy, (E) recognizes the key role of the state in project identification, (F) supports integrating statewide goods movement priorities in a corridor approach,
- and (G) includes disadvantaged communities measures, as established by the California Environmental Protection Agency pursuant to Section 39711 of the Health and Safety Code, and other tools the commission determines, for evaluating benefits or costs for disadvantaged communities and low-income communities. Project nominations shall include either a quantitative or qualitative assessment of the benefits the project is expected to achieve relative to the evaluation criteria.
+(f) (1) (A) The commission shall adopt guidelines, including a transparent process to evaluate projects and to allocate the funding described in subdivision (a) for trade infrastructure improvements in a manner that does all of the following:
 
-(2) The guidelines adopted pursuant to paragraph (1) may include streamlining of project delivery by authorizing regional transportation agencies and other public agencies to seek commission approval of a letter of no prejudice that allows the agency to expend its own funds for a project programmed in a future year of the adopted program of projects, in advance of allocation of funds to the project by the commission, and to be reimbursed at a later time for eligible
- expenditures. A letter of no prejudice shall only be available to local or regional transportation agencies for moneys that have been identified for future allocation to the applicant agency. Moneys designated for the program shall only be reimbursed when there is funding available in an amount sufficient to make the reimbursement.
+(i) Addresses the state’s most urgent needs.
+
+(ii) Balances the demands of various land ports of entry, seaports, and airports.
+
+(iii) Places emphasis on projects that improve trade corridor mobility and safety while reducing emissions of diesel particulates, greenhouse gases, and other pollutants and reducing other negative community impacts, especially in disadvantaged communities.
+
+(iv) Makes a significant contribution to the state’s economy.
+
+(v) Recognizes the key role of the state in project identification.
+
+(vi) Supports integrating statewide goods movement priorities in a corridor approach.
+
+(vii) Includes disadvantaged communities measures, as established by the California Environmental Protection Agency pursuant to Section 39711 of the Health and Safety Code, and other tools the commission determines, for evaluating benefits or costs for disadvantaged communities and low-income communities.
+
+(B) Project nominations shall include either a quantitative or qualitative assessment of the benefits the project is expected to achieve
+ relative to the evaluation criteria.
+
+(2) The guidelines adopted pursuant to paragraph (1) may include streamlining of project delivery by authorizing regional transportation agencies and other public agencies to seek commission approval of a letter of no prejudice that allows the agency to expend its own funds for a project programmed in a future year of the adopted program of projects, in advance of allocation of funds to the project by the commission, and to be reimbursed at a later time for eligible expenditures. A letter of no prejudice shall only be available to local or regional transportation agencies for moneys that have been identified for future allocation to the applicant agency. Moneys designated for the program shall only be reimbursed when there is funding available in an amount sufficient to make the reimbursement.
 
 (g) In addition, the commission shall also consider the following factors when allocating these funds:
 
@@ -17601,21 +17856,18 @@ CHAPTER 4.8. Trade Corridors Improvement Fund [2192. - 2192.4.]
 
 (2) “Throughput,” which means the volume of cargo that would move from the land port of entry or seaport through the distribution system.
 
-(3) “Reliability,” which means a reasonably
- consistent and predictable amount of time for cargo to travel from one point to another on any given day or at any given time in California.
+(3) “Reliability,” which means a reasonably consistent and predictable amount of time for cargo to travel from one point to another on any given day or at any given time in California.
 
-(4) “Congestion reduction,” which means the reduction in recurrent daily hours of delay to be achieved.
+(4) “Congestion reduction,” which
+ means the reduction in recurrent daily hours of delay to be achieved.
 
-(h) For purposes of this section, the following terms have the following meanings:
+(h) For purposes of this section, the following definitions apply:
 
-(1) “Disadvantaged communities” are those communities identified by the California Environmental Protection Agency pursuant to Section 39711 of the Health and Safety Code.
+(1) “Disadvantaged communities” means those communities identified by the California Environmental Protection Agency pursuant to Section 39711 of the Health and Safety Code.
 
-(2) “Low-income communities” are census tracts with median household incomes at or below 80 percent of the statewide median income or with median household incomes at or below the threshold designated as low income by the Department of Housing and Community
- Development’s list of state income limits adopted pursuant to Section 50093 of the Health and Safety Code.
+(2) “Low-income communities” means census tracts with median household incomes at or below 80 percent of the statewide median income or with median household incomes at or below the threshold designated as low income by the Department of Housing and Community Development’s list of state income limits adopted pursuant to Section 50093 of the Health and Safety Code.
 
-(i) It is the intent of the Legislature for the commission to adopt an initial program of projects using the state and federal funds described in subdivision (a) for eligible projects as soon as practicable and no later than May 17, 2018.
-
-(History: Amended by Stats. 2021, Ch. 769, Sec. 5.   (SB 671)   Effective January 1, 2022.)
+(History: Amended by Stats. 2026, Ch. 1005, Sec. 6.   (SB 1087)   Effective January 1, 2027.)
 -------------------------------------------
 
 2192.1.
@@ -18191,12 +18443,12 @@ CHAPTER 8. Active Transportation Program [2380. - 2385.]
 
 There is hereby established the Active Transportation Program in the department for the purpose of encouraging increased use of active modes of transportation, such as biking and walking. It is the intent of the Legislature that the program achieve all of the following goals:
 
-(a) Increase the proportion of trips accomplished by biking and walking.
+(a) Increase the proportion of trips accomplished by biking and walking, including, but not limited to, access to public transit stops, stations, and other transit facilities.
 
 (b) Increase safety and mobility for nonmotorized users.
 
-(c) Advance the active transportation efforts of regional agencies to achieve greenhouse gas reduction goals as established pursuant to Senate Bill 375 (Chapter 728, Statutes of 2008) and Senate
- Bill 391 (Chapter 585, Statutes of 2009).
+(c) Advance the active transportation efforts of regional agencies to achieve greenhouse
+ gas reduction goals as established pursuant to Senate Bill 375 (Chapter 728, Statutes of 2008) and Senate Bill 391 (Chapter 585, Statutes of 2009).
 
 (d) Enhance public health, including reduction of childhood obesity through the use of programs including, but not limited to, projects eligible for Safe Routes to School Program funding.
 
@@ -18204,7 +18456,7 @@ There is hereby established the Active Transportation Program in the department 
 
 (f) Provide a broad spectrum of projects to benefit many types of active transportation users.
 
-(History: Added by Stats. 2013, Ch. 359, Sec. 15.   (SB 99)   Effective September 26, 2013.)
+(History: Amended by Stats. 2026, Ch. 210, Sec. 1.   (AB 2168)   Effective January 1, 2027.)
 -------------------------------------------
 
 2381.
@@ -18238,8 +18490,8 @@ There is hereby established the Active Transportation Program in the department 
 
 (b) The guidelines shall be the complete and full statement of the policies and criteria that the commission intends to use in selecting projects to be included in the program. The guidelines shall address subjects that include, but are not limited to, project eligibility, application timelines, application rating and ranking criteria, project monitoring, reporting, and transparency, and project performance measurement.
 
-(c) The guidelines shall include a process to ensure that no less than 25 percent of overall program funds benefit disadvantaged communities during each program cycle. The guidelines shall establish a program definition for disadvantaged communities that may include, but need not be limited to, the definition in Section 39711 of the Health and Safety Code and the definition of low-income schools in paragraph (7) of
- subdivision (b) of former Section 2333.5, as that section read on January 1, 2013. A project eligible under this subdivision shall clearly demonstrate a benefit to a disadvantaged community or be directly located in a disadvantaged community.
+(c) The guidelines shall include a process to ensure that no less than 25 percent of overall program funds benefit disadvantaged communities during each program cycle. The guidelines shall establish a program definition for disadvantaged communities that may include, but need not be limited to, the definition in Section 39711 of the Health and Safety Code and the definition of low-income schools in paragraph (7)
+ of subdivision (b) of former Section 2333.5, as that section read on January 1, 2013. A project eligible under this subdivision shall clearly demonstrate a benefit to a disadvantaged community or be directly located in a disadvantaged community.
 
 (d) The guidelines shall allow streamlining of project delivery by authorizing an implementing agency to seek commission approval of a letter of no prejudice that will allow the agency to expend its own funds for a project programmed in a future year of the adopted program of projects, in advance of allocation of funds to the project by the commission, and to be reimbursed at a later time for eligible expenditures.
 
@@ -18248,8 +18500,8 @@ There is hereby established the Active Transportation Program in the department 
 
 (f) In developing the guidelines with regard to project eligibility, the commission shall include, but need not be limited to, the following project types:
 
-(1) Development of new bikeways and walkways, or improvements to existing bikeways and walkways, that improve mobility, access, or safety for nonmotorized users. On and after January 1, 2026, the guidelines with regard to project eligibility shall not include the development
- of Class III bikeways, as described in Section 890.4, or the marking in Figure 9C-9 of the 2014 California Manual on Uniform Traffic Control Devices, Revision 8, unless any of the following apply:
+(1) Development of new bikeways and walkways, or improvements to existing bikeways and walkways, that improve mobility, access, or safety for nonmotorized users. On and after January 1, 2026, the guidelines with regard to project eligibility shall not include the development of
+ Class III bikeways, as described in Section 890.4, or the marking in Figure 9C-9 of the 2014 California Manual on Uniform Traffic Control Devices, Revision 8, unless any of the following apply:
 
 (A) The Class III bikeway or marking is on a highway with a design speed limit of 25 miles per hour or less.
 
@@ -18278,8 +18530,8 @@ There is hereby established the Active Transportation Program in the department 
 
 (g) In developing the guidelines with regard to project selection, the commission shall include, but need not be limited to, the following criteria:
 
-(1) Demonstrated
- needs of the applicant.
+(1) Demonstrated needs of
+ the applicant.
 
 (2) Potential for reducing pedestrian and bicyclist injuries and fatalities.
 
@@ -18300,20 +18552,115 @@ There is hereby established the Active Transportation Program in the department 
 (10) Use of the California Conservation Corps or a qualified community conservation corps, as defined in Section 14507.5 of the Public Resources Code, as partners to undertake or construct applicable
  projects in accordance with Section 1524 of Public Law 112-141.
 
-(11) Other factors, such as potential for reducing congestion, improving air quality, reducing greenhouse gas emissions, and increasing and improving connectivity and mobility of nonmotorized users. On and after January 1, 2026, increasing or improving connectivity of nonmotorized users shall not include the addition of a bikeway connecting to a Class III bikeway, as described in Section 890.4, or the marking in Figure 9C-9 of the 2014 California Manual on Uniform Traffic Control Devices, Revision 8, unless the bikeway or marking is on a highway with a design speed limit of 25 miles per hour or less or the project will
- implement improvements to reduce the design speed limit to 25 miles per hour or less.
+(11) Other factors, such as potential for reducing congestion, improving air quality, reducing greenhouse gas emissions, and increasing and improving connectivity and mobility of nonmotorized users. On and after January 1, 2026, increasing or improving connectivity of nonmotorized users shall not include the addition of a bikeway connecting to a Class III bikeway, as described in Section 890.4, or the marking in Figure 9C-9 of the 2014 California Manual on Uniform Traffic Control Devices, Revision 8, unless the bikeway or marking is on a highway with a design speed limit of 25 miles per hour or less or the project will implement improvements to reduce the design speed limit to 25 miles per hour or less.
 
-(h) For the use of federal Transportation Alternative Program funds, or other federal funds, commission guidelines shall meet all applicable federal requirements.
+(h) For the
+ use of federal Transportation Alternative Program funds, or other federal funds, commission guidelines shall meet all applicable federal requirements.
 
 (i) For the use of federal Highway Safety Improvement Program funds for active transportation projects specific to reducing fatalities and serious injuries, the criteria for the selection of projects shall be based on a data-driven process that is aligned with the state’s Strategic Highway Safety Plan.
 
 (j) The guidelines may include incentives intended to maximize the potential for attracting funds other than program funds for eligible projects.
 
-(k) In reviewing and selecting projects funded by federal funds in the Recreational Trails Program, the commission shall collaborate with the Department of Parks and Recreation to evaluate proposed projects, and to ensure federal requirements are met.
+(k) In reviewing and selecting projects funded by federal funds in the Recreational Trails Program, the commission shall
+ collaborate with the Department of Parks and Recreation to evaluate proposed projects, and to ensure federal requirements are met.
 
 (l) To ensure that regional agencies charged with allocating funds to projects pursuant to paragraph (1) of subdivision (a) of Section 2381 have sufficient discretion to develop regional guidelines, the commission may adopt separate guidelines for the state and for the regional agencies relative to subdivision (g).
 
-(History: Amended by Stats. 2024, Ch. 788, Sec. 2.   (SB 1216)   Effective January 1, 2025.)
+(m) This section shall remain in effect only until January 1, 2028, and as of that date is repealed.
+
+(History: Amended by Stats. 2026, Ch. 210, Sec. 2.   (AB 2168)   Effective January 1, 2027.   Repealed as of January 1, 2028, by its own provisions.   See later operative version added by Sec. 3 of Stats. 2026, Ch. 210.)
+-------------------------------------------
+
+2382.
+
+(a) The California Transportation Commission shall develop guidelines and project selection criteria for the Active Transportation Program in consultation with the Active Transportation Program Workgroup, which shall be formed for purposes of providing guidance on matters, including, but not limited to, development of and subsequent revisions to program guidelines, schedules and procedures, project selection criteria, performance measures, and program evaluation. The workgroup shall include, but not be limited to, representatives of governmental agencies and active transportation stakeholder organizations with expertise in pedestrian and bicycle issues, including Safe Routes to School programs.
+
+(b) The guidelines shall be the complete and full statement of the policies and criteria that the commission intends to use in selecting projects to be included in the program. The guidelines shall address subjects that include, but are not limited to, project eligibility, application timelines, application rating and ranking criteria, project monitoring, reporting, and transparency, and project performance measurement.
+
+(c) The guidelines shall include a process to ensure that no less than 25 percent of overall program funds benefit disadvantaged communities during each program cycle. The guidelines shall establish a program definition for disadvantaged communities that may include, but need not be limited to, the definition in Section 39711 of the Health and Safety Code and the
+ definition of low-income schools in paragraph (7) of subdivision (b) of former Section 2333.5, as that section read on January 1, 2013. A project eligible under this subdivision shall clearly demonstrate a benefit to a disadvantaged community or be directly located in a disadvantaged community.
+
+(d) The guidelines shall allow streamlining of project delivery by authorizing an implementing agency to seek commission approval of a letter of no prejudice that will allow the agency to expend its own funds for a project programmed in a future year of the adopted program of projects, in advance of allocation of funds to the project by the commission, and to be reimbursed at a later time for eligible expenditures.
+
+(e) The California Transportation Commission shall adopt the guidelines
+ and selection criteria for, and define the types of projects eligible to be funded through, the program following at least two public hearings. Projects funded in this program shall be limited to active transportation projects. The guidelines shall ensure that eligible projects meet one or more of the goals set forth in Section 2380 and may give increased weight to projects meeting multiple goals.
+
+(f) In developing the guidelines with regard to project eligibility, the commission shall include, but need not be limited to, the following project types:
+
+(1) Development of new bikeways and walkways, or improvements to existing bikeways and walkways, that improve mobility, access, or safety for nonmotorized users. On and after January 1, 2026, the guidelines with regard to project
+ eligibility shall not include the development of Class III bikeways, as described in Section 890.4, or the marking in Figure 9C-9 of the 2014 California Manual on Uniform Traffic Control Devices, Revision 8, unless any of the following apply:
+
+(A) The Class III bikeway or marking is on a highway with a design speed limit of 25 miles per hour or less.
+
+(B) The project will implement improvements to reduce the design speed limit to 25 miles per hour or less.
+
+(C) The project applicant demonstrates that the use of the Class III bikeway or marking is appropriate for the local community context and advances a lower stress environment or a low-stress network.
+
+(2) Secure bicycle parking at employment centers, park and ride lots, rail and transit stations, and ferry docks and landings.
+
+(3) Bicycle-carrying facilities on public transit, including rail and ferries.
+
+(4) Installation of traffic control devices to improve the safety of pedestrians and bicyclists.
+
+(5) Elimination of hazardous conditions on existing bikeways and walkways.
+
+(6) Maintenance of bikeways and walkways.
+
+(7) Recreational trails and trailheads, park projects that facilitate trail linkages or connectivity to nonmotorized corridors, and conversion of abandoned railroad corridors to
+ trails.
+
+(8) Safe Routes to School projects that improve the safety of children walking and bicycling to school, in accordance with Section 1404 of Public Law 109-59.
+
+(9) Safe routes to transit projects that encourage access to transit facilities and schoolbus stops by biking and walking, including, but not limited to, transit station areas, planned transit or schoolbus stops, transit corridors, transit-oriented development planning areas, and projects that will expand access to transit in underserved or rural areas.
+
+(10) Educational programs to increase biking and walking, and other noninfrastructure investments that demonstrate effectiveness in increasing active transportation.
+
+(g) In developing the guidelines with regard to project selection, the commission shall include, but need not be limited to, the following criteria:
+
+(1) Demonstrated needs of the applicant.
+
+(2) Potential for reducing pedestrian and bicyclist injuries and fatalities.
+
+(3) Potential for encouraging increased walking and bicycling, especially among students.
+
+(4) Identification of safety hazards for pedestrians and bicyclists.
+
+(5) Identification of walking and bicycling routes to and from community centers, schools, transit stops, stations, and other transit facilities, including the potential
+ for encouraging increased access to public transit.
+
+(6) Identification of the local public participation process that culminated in the project proposal, which may include noticed public meetings and consultation with local stakeholders.
+
+(7) Benefit to disadvantaged communities. In developing guidelines relative to this paragraph, the commission shall consider, but need not be limited to, the definition of disadvantaged communities as applied pursuant to subdivision (c).
+
+(8) Cost-effectiveness, defined as maximizing the impact of the funds provided.
+
+(9) The adoption by a city or county applicant of a bicycle transportation plan, pursuant to Section 891.2, a
+ pedestrian plan, a safe routes to school plan, or an overall active transportation plan.
+
+(10) Use of the California Conservation Corps or a qualified community conservation corps, as defined in Section 14507.5 of the Public Resources Code, as partners to undertake or construct applicable projects in accordance with Section 1524 of Public Law 112-141.
+
+(11) Other factors, such as potential for reducing congestion, improving air quality, reducing greenhouse gas emissions, and increasing and improving connectivity and mobility of nonmotorized users. On and after January 1, 2026, increasing or improving connectivity of nonmotorized users shall not include the addition of a bikeway connecting to a Class III bikeway, as described in Section 890.4, or the marking in Figure 9C-9
+ of the 2014 California Manual on Uniform Traffic Control Devices, Revision 8, unless the bikeway or marking is on a highway with a design speed limit of 25 miles per hour or less or the project will implement improvements to reduce the design speed limit to 25 miles per hour or less.
+
+(h) For the use of federal Transportation Alternatives Program funds, or other federal funds, commission guidelines shall meet all
+ applicable federal requirements.
+
+(i) For the use of federal Highway Safety Improvement Program funds for active transportation projects specific to reducing fatalities and serious injuries, the criteria for the selection of projects shall be based on a data-driven process that is aligned with the state’s Strategic Highway Safety Plan.
+
+(j) The guidelines shall include incentives intended to maximize the potential for attracting funds other than program funds for eligible projects in order to scale funding for larger or network-level active transportation improvements.
+
+(k) The guidelines shall include a progressive range of penalties that range from a deduction of points to disqualification for an applicant that failed to use previously received program funds in a timely manner. In doing so, the commission shall consider factors that are not under the control of an applicant, which, at the discretion of the commission, may result in the imposition of no penalty or a delayed penalty.
+
+(l) The guidelines shall include a requirement that an applicant consult with the executive officer of a transit agency operating in a project corridor if the project will be adjacent to an existing
+ bus, shuttle, or paratransit route. The consultation should provide project information, expected impact on the transit route, and a statement that the applicant will continue consulting with the transit agency should the grant be awarded.
+
+(m) In reviewing and selecting projects funded by federal funds in the Recreational Trails Program, the commission shall collaborate with the Department of Parks and Recreation to evaluate proposed projects, and to ensure federal requirements are met.
+
+(n) To ensure that regional agencies charged with allocating funds to projects pursuant to paragraph (1) of subdivision (a) of Section 2381 have sufficient discretion to develop regional guidelines, the commission may adopt separate guidelines for the state and for the regional agencies relative to subdivision (g).
+
+(o) This section shall become operative on January 1, 2028.
+
+(History: Repealed (in Sec. 2) and added by Stats. 2026, Ch. 210, Sec. 3.   (AB 2168)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 2383.
@@ -18359,48 +18706,99 @@ The Solutions for Congested Corridors Program is hereby created.
 
 2391.
 
-Pursuant to subdivision (b) of Section 11053 of the Revenue and Taxation Code, two hundred fifty million dollars ($250,000,000) in the State Highway Account shall be available for appropriation to the Department of Transportation in each annual Budget Act for the Solutions for Congested Corridors Program. Funds made available for the program shall be allocated by the California Transportation Commission to projects designed to achieve a balanced set of transportation, environmental, and community access improvements within highly congested travel corridors throughout the state. Funding shall be available for projects that make specific performance improvements and are part of a comprehensive corridor plan designed to reduce congestion in highly traveled corridors by providing more transportation choices for residents, commuters,
- and visitors to the area of the corridor while preserving the character of the local community and creating opportunities for neighborhood enhancement projects. In order to mitigate increases in vehicle miles traveled, greenhouse gases, and air pollution, highway lane capacity-increasing projects funded by this program shall be limited to high-occupancy vehicle lanes, managed lanes as defined in Section 14106 of the Government Code, and other non-general purpose lane improvements primarily designed to improve safety for all modes of travel, such as auxiliary lanes, truck climbing lanes, or dedicated bicycle lanes. Project elements within the corridor plans may include improvements to state highways, local streets and roads, public transit facilities, bicycle and pedestrian facilities, and restoration or preservation work that protects critical local habitat or open space.
+(a) Pursuant to subdivision (b) of Section 11053 of the Revenue and Taxation Code, two hundred fifty million dollars ($250,000,000) in the State Highway Account shall be available for appropriation to the Department of Transportation in each annual Budget Act for the Solutions for Congested Corridors Program. Funds made available for the program shall be allocated by the California Transportation Commission to projects designed to achieve a balanced set of transportation, environmental, and community access improvements within highly congested travel corridors throughout the state.
 
-(History: Added by Stats. 2017, Ch. 5, Sec. 44.   (SB 1)   Effective April 28, 2017.)
+(b) (1) Funding shall be available for projects that do all of the
+ following:
+
+(A) Make specific performance improvements.
+
+(B) Support the implementation of a regional transportation plan.
+
+(C) Reduce congestion in highly traveled corridors.
+
+(D) Provide more transportation choices for residents, commuters, and visitors to the area of the corridor while preserving the character of the local community and creating opportunities for neighborhood enhancement projects.
+
+(2) In order to mitigate increases in vehicle miles traveled, greenhouse gases, and air pollution, highway lane capacity-increasing projects funded by this program shall be limited to
+ high-occupancy vehicle lanes, managed lanes as defined in Section 14106 of the Government Code, and other nongeneral purpose lane improvements primarily designed to improve safety for all modes of travel, such as auxiliary lanes, truck climbing lanes, or dedicated bicycle lanes.
+
+(3) Project elements may include improvements to state highways, local streets and roads, public transit facilities, bicycle and pedestrian facilities, and restoration or preservation work that protects critical local habitat or open space.
+
+(4) (A) A project shall be part of a comprehensive corridor plan designed to support the objectives identified in paragraph (1), or otherwise demonstrate sufficient corridor-level planning and
+ collaboration between state, regional, and local agencies, as determined by the California Transportation Commission.
+
+(B) This paragraph does not apply to an active transportation project that also meets the project eligibility guidelines for the Active Transportation Program established in subdivision (f) of Section 2382.
+
+(History: Amended by Stats. 2026, Ch. 1005, Sec. 7.   (SB 1087)   Effective January 1, 2027.)
 -------------------------------------------
 
 2392.
 
-A regional transportation planning agency or county transportation commission or authority responsible for preparing a regional transportation improvement plan under Section 14527 of the Government Code or the department may nominate projects for funding through the program that are consistent with the policy objectives of the program as set forth in this chapter. The commission shall allocate no more than one-half of the funds available each year to projects nominated exclusively by the department. Preference shall be given to corridor plans that demonstrate that the plans and the specific project improvements to be undertaken are the result of collaboration between the department and local or regional partners that reflect a comprehensive approach to addressing congestion and quality-of-life issues within the affected corridor
- through investment in transportation and related environmental solutions. Collaboration between the partners may be demonstrated by a project being jointly nominated by both the regional agency and the department.
+(a) A regional transportation planning agency or county transportation commission or authority responsible for preparing a regional transportation improvement plan under Section 14527 of the Government Code or the department may nominate projects for funding through the program that are consistent with the policy objectives of the program as set forth in this chapter.
 
-(History: Added by Stats. 2017, Ch. 5, Sec. 44.   (SB 1)   Effective April 28, 2017.)
+(b) The commission shall allocate no more than one-half of the funds available each year to projects nominated exclusively by the department.
+
+(c) A project nomination shall do all of the following:
+
+(1) Include documentation regarding the quantitative and qualitative measures validating the project’s consistency with the policy objectives of the program as set forth in this chapter.
+
+(2) Demonstrate that the improvements to be undertaken are the result of collaboration between the department and local or regional partners that reflect a comprehensive approach to addressing congestion and quality-of-life issues within the affected corridor through investment in transportation and related environmental solutions. Collaboration between the partners may be demonstrated by a project being jointly nominated by both the regional agency and the department.
+
+(3) Demonstrate that the project is included in the adopted regional transportation
+ plan.
+
+(History: Amended by Stats. 2026, Ch. 1005, Sec. 8.   (SB 1087)   Effective January 1, 2027.)
 -------------------------------------------
 
 2393.
 
-A project nomination shall include documentation regarding the quantitative and qualitative measures validating the project’s consistency with the policy objectives of the program as set forth in this chapter. In addition to being included in a corridor plan, a nominated project shall also be included in the region’s regional transportation plan. Projects within the boundaries of a metropolitan planning organization must be included in an adopted regional transportation plan that includes a sustainable communities strategy determined by the State Air Resources Board to achieve the region’s greenhouse gas emissions reduction targets.
+(a) Projects shall be included in an adopted regional transportation plan. Projects within the boundaries of a metropolitan planning organization shall be included in an adopted regional transportation plan that includes a sustainable communities strategy determined by the State Air Resources Board to achieve the region’s greenhouse gas
+ emission reduction
+ targets.
 
-(History: Added by Stats. 2017, Ch. 5, Sec. 44.   (SB 1)   Effective April 28, 2017.)
+(b) If the metropolitan planning organization has adopted an alternative planning strategy pursuant to Section 65080 of the Government Code, a project shall be eligible only if all of the following apply:
+
+(1) The alternative planning strategy has been accepted by the State Air Resources Board.
+
+(2) The predominant purpose of the project is to implement a specific greenhouse gas emission reduction strategy or addresses an impediment to achieving the applicable greenhouse gas emission reduction target identified in the alternative planning strategy.
+
+(3) The project applicant uses the same modeling assumptions, if available, as the alternative planning strategy for all aspects of the project application, including demonstrating greenhouse gas emission reductions, and clearly documents the assumptions, if any, that were not available from the alternative planning strategy. The project applicant shall also specifically delineate the localized or other assumptions used instead.
+
+(4) The metropolitan planning
+ organization has timely submitted any required implementation progress report pursuant to subparagraph (O) of paragraph (2) of subdivision (b) of Section 65080 of the Government Code.
+
+(c) A project within the boundaries of a metropolitan planning organization whose sustainable communities strategy has not been accepted by the State Air Resources Board shall remain eligible under this section for up to 12 months following that determination if the metropolitan planning organization is actively revising the sustainable communities strategy or preparing an alternative planning strategy in accordance with Section 65080 of the Government Code. The commission shall not allocate funds to a project pursuant to this subdivision until the sustainable communities strategy or alternative planning strategy has been accepted by the State Air Resources Board. A project funded pursuant to this subdivision shall have the predominant purpose of implementing a
+ specific greenhouse gas emission reduction strategy or addressing an impediment to achieving the applicable greenhouse gas emission reduction target and shall comply with paragraphs (3) and (4) of subdivision (b).
+
+(History: Amended by Stats. 2026, Ch. 1005, Sec. 9.   (SB 1087)   Effective January 1, 2027.)
 -------------------------------------------
 
 2394.
 
-The commission shall allocate program funds to projects after reviewing the corridor plans submitted by the regional agencies or the department and making a determination that a proposed project is consistent with the objectives of the corridor plan. In addition to making a consistency determination with respect to project nominations, the commission shall score the proposed projects on the following criteria:
+(a) The commission shall allocate program funds to projects that meet the requirements of Section 2393. The commission shall score the proposed projects on the following
+ criteria:
 
-(a) Safety.
+(1) Safety.
 
-(b) Congestion.
+(2) Congestion.
 
-(c) Accessibility.
+(3) Accessibility.
 
-(d) Economic development and job creation and retention.
+(4) Economic development and job creation and retention.
 
-(e) Furtherance of state and federal ambient air standards and greenhouse gas emissions reduction standards pursuant to the California Global Warming Solutions Act of 2006 (Division 25.5 (commencing with Section 38550) of the Health and Safety Code) and Senate Bill 375 (Chapter 728 of the Statutes of 2008).
+(5) Furtherance of state and federal ambient air standards and greenhouse gas emission reduction standards pursuant to the California Global Warming Solutions Act of 2006 (Division 25.5 (commencing with Section 38550) of the Health and Safety Code) and Senate Bill 375 (Chapter 728 of the
+ Statutes of 2008).
 
-(f) Efficient land use.
+(6) Efficient land use.
 
-(g) Matching funds.
+(7) Matching funds.
 
-(h) Project deliverability.
+(8) Project deliverability.
 
-(History: Added by Stats. 2017, Ch. 5, Sec. 44.   (SB 1)   Effective April 28, 2017.)
+(b) Beginning with the 2032 program of projects, within the boundaries of a metropolitan planning organization, the commission shall give priority to allocating funding to near-term projects in the adopted regional transportation plan
+ that includes a sustainable communities strategy determined by the State Air Resources Board to achieve the region’s greenhouse gas emission reduction targets or an alternative planning strategy that has been accepted by the State Air Resources Board.
+
+(History: Amended by Stats. 2026, Ch. 1005, Sec. 10.   (SB 1087)   Effective January 1, 2027.)
 -------------------------------------------
 
 2395.
@@ -18422,18 +18820,17 @@ The commission shall adopt an initial program of projects to be funded through t
 
 2397.
 
-On or before March 1, 2019, and annually thereafter, the commission shall provide project update reports on the development and implementation of the program described in this chapter in its annual report to the Legislature prepared pursuant to Section 14535 of the Government Code. A copy of the report shall be provided to the Joint Legislative Budget Committee and the transportation policy committees of both houses of the Legislature. The report, at a minimum, shall include information on each project that received funding under the program, including, but not limited to, all of the following:
+On or before March 1, 2019, and annually thereafter, the commission shall provide project update reports on the development and implementation of the program described in this chapter in its annual report to the Legislature prepared pursuant to Section 14535 of the Government Code. A copy of the report shall be provided to the Joint Legislative Budget Committee and the transportation policy committees of both houses of the Legislature. The report, at minimum, shall include information on each project that received funding under the program, including, but not limited to, all of the following:
 
 (a) A summary describing the overall progress of the project since the initial award.
 
-(b) Expenditures to date
- for all project phase costs.
+(b) Expenditures to date for all project phase costs.
 
 (c) A summary of milestones achieved during the prior year and milestones expected to be reached in the coming year.
 
-(d) An assessment of how the project is meeting the quantitative and qualitative measurements identified in the project nomination, as outlined in Section 2393.
+(d) An assessment of how the project is meeting the quantitative and qualitative measurements identified in the project nomination, as outlined in Section 2392.
 
-(History: Added by Stats. 2017, Ch. 5, Sec. 44.   (SB 1)   Effective April 28, 2017.)
+(History: Amended by Stats. 2026, Ch. 1005, Sec. 11.   (SB 1087)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -40565,9 +40962,13 @@ It is the intention of the Legislature that the district pursue all avenues to o
 
 27556.
 
-Except for the necessity to finance its interim system of buses and ferries, as described in Section 27551, or the necessity to finance capital improvements or modifications relating to seismic safety of the bridge, the district shall not issue general obligation bonds, revenue bonds, or any other form of long-term indebtedness.
+(a) Except as provided in subdivision (b) and except for the necessity to finance its interim system of buses and ferries, as described in Section 27551, or the necessity to finance capital improvements or modifications relating to seismic safety of the bridge, the district shall not issue general obligation bonds, revenue bonds, or any other form of long-term indebtedness.
 
-(History: Amended by Stats. 1992, Ch. 166, Sec. 1.   Effective July 13, 1992.)
+(b) Notwithstanding subdivision (a) or any provision of Part 3 (commencing with Section 27000) of Division 16, the district may accept contributions or loans from the United States or this state or any of its political subdivisions, or any department, instrumentality, agency, or authority of either thereof, for the purpose
+ of financing capital improvements or modifications relating to seismic safety of the bridge. The district may authorize the acceptance of those contributions or loans by resolution, which shall specify the purposes for which the contribution or loan is being accepted, the maximum principal amount of the loan, the maximum duration of the loan, and the maximum rate of interest to be payable on the loan, as applicable. The district may do any and all things necessary in order to avail itself of that aid, assistance, and cooperation under any federal or state legislation now or hereafter enacted, including pledging toll revenues for the repayment of those loans and entering into contracts ancillary to those loans. Any evidence of indebtedness issued under this section shall constitute a negotiable instrument.
+ This subdivision is a complete, additional, and alternative method for the district to authorize and accept a contribution or loan from an entity for the purposes specified herein and shall be regarded as supplemental and additional to all other powers conferred to the district by law.
+
+(History: Amended by Stats. 2026, Ch. 972, Sec. 1.   (SB 607)   Effective January 1, 2027.)
 -------------------------------------------
 
 27557.
