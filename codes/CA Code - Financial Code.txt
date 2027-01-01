@@ -5,7 +5,7 @@
 
 Source: Official California Legislative Information
         https://downloads.leginfo.legislature.ca.gov/
-Last Updated by State of California: September 26, 2026
+Last Updated by State of California: December 08, 2026
 
 
 ======================================================================
@@ -177,6 +177,43 @@ All persons who, at the time this code goes into effect, hold office under any o
 Notwithstanding any other provision of this code, Chapter 10 (commencing with Section 10000) of Division 2 shall be known and may be cited as the Vuich-Calderon Financial Institutions Act of 1986.
 
 (History: Amended by Stats. 2000, Ch. 375, Sec. 8.   Effective January 1, 2001.)
+-------------------------------------------
+
+23.
+
+(a) (1) Any provision that prohibits discrimination on the basis of sex, discrimination on the basis of gender, or similar discrimination shall also be interpreted as prohibiting sex discrimination, as defined in this section.
+
+(2) In case of a conflict between the provisions of this section and other provisions of this code that set forth the scope of sex discrimination, gender discrimination, or similar discrimination, the provisions
+ that would result in greater protections of individuals based on sex, gender, or similar discrimination shall prevail.
+
+(3) This section shall not be construed to impair or diminish any other civil rights protection that is broader in scope.
+
+(b) For purposes of this section, the following definitions shall apply:
+
+(1) “Discrimination” includes, but is not limited to, harassment.
+
+(2) “Pregnancy or related medical conditions” includes, but is not limited to, childbirth, abortion, lactation, miscarriage, fertility, and contraception.
+
+(3) “Sex discrimination” includes, but is not limited to,
+ discrimination based on any of the following actual or perceived characteristics or actions:
+
+(A) Assigned sex or gender category, including female, male, or nonbinary.
+
+(B) Degree of conformity to sex or gender stereotypes.
+
+(C) Gender, including gender identity, gender expression, and access to, and use of, gender affirming care and other related health care.
+
+(D) Pregnancy or related medical conditions.
+
+(E) Decisionmaking, access to care, or potential or actual use of a drug, device, product, or service relating to pregnancy or related medical conditions.
+
+(F) Sexual orientation.
+
+(G) Variations in sex characteristics, including intersex traits or differences in sex development.
+
+(c) This section reflects the existing protections of Sections 1, 1.1, 7, and 8 of Article I of the California Constitution recognizing the individual rights to pursue and obtain safety, happiness, and privacy, ensuring equal protection of the laws, protecting the ability to enter or pursue a business, profession, vocation, or employment, and protecting an individual’s reproductive freedom. This section shall be liberally construed to effectuate the purposes of these constitutional protections.
+
+(History: Added by Stats. 2026, Ch. 952, Sec. 13.   (AB 2563)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -809,7 +846,7 @@ CHAPTER 3. Department of Financial Protection and Innovation [300. - 414.]
 
 
 
-  ARTICLE 1. General Provisions [300. - 301.]
+  ARTICLE 1. General Provisions [300. - 302.]
 
 300.
 
@@ -839,6 +876,13 @@ CHAPTER 3. Department of Financial Protection and Innovation [300. - 414.]
  Corporations.
 
 (History: Amended by Stats. 2013, Ch. 353, Sec. 47.   (SB 820)   Effective September 26, 2013.   Operative July 1, 2013, by Sec. 129 of Ch. 353.)
+-------------------------------------------
+
+302.
+
+Unless otherwise provided by rule, the commissioner shall require the use of the Nationwide Multistate Licensing System and Registry forms and instructions whenever a statute or regulation requires licensure or registration through that system.
+
+(History: Added by Stats. 2026, Ch. 410, Sec. 3.   (AB 2795)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -1097,17 +1141,22 @@ The commissioner may adopt and implement any method of accepting electronic fili
 
 331.5.
 
-(a) (1) A licensee subject to the commissioner’s jurisdiction shall establish and maintain an electronic service address designated for receiving communications and documents that are sent by the commissioner to licensees. This electronic service address shall be provided to the commissioner upon licensure. The electronic service address provided to the commissioner shall not be the electronic service address of any individual employee. A licensee shall have the capacity to receive an attachment that accompanies a message sent to its electronic service address, provided the size of the attachment is reasonable in relation to the technology available at the time the attachment is sent.
+(a) (1) Any person licensed by or registered with the commissioner under any law shall establish and maintain an electronic service address designated for receiving communications and documents that are sent by the commissioner to licensees or registrants. This electronic service address shall be provided to the commissioner upon licensure or registration. The electronic service address provided to the commissioner shall not be the electronic service address of any individual employee. A licensee or registrant shall have the capacity to receive an attachment that accompanies a message sent to its electronic service address, provided the size of the attachment is reasonable in relation to the technology available at the time
+ the attachment is sent.
 
-(2) Prior to changing the electronic
- service address most recently provided to the commissioner, the licensee shall notify the commissioner of the change and provide to the commissioner his or her new electronic service address. The commissioner may impose a fine of up to fifty dollars ($50) per day, not to exceed one thousand dollars ($1,000) in the aggregate, on a licensee who fails to notify the commissioner before changing his or her electronic service address or fails to provide the commissioner a new electronic service address.
+(2) Prior to changing the electronic service address most recently provided to the commissioner, the licensee or registrant shall notify the commissioner of the change and provide to the commissioner their new electronic service address. The commissioner may impose a fine of up to fifty dollars ($50) per day, not to exceed one thousand dollars ($1,000) in the aggregate, on a licensee or registrant who fails to notify the commissioner before changing their electronic service address or fails to provide the commissioner a new electronic service address.
 
-(3) The commissioner shall provide each licensee that establishes and maintains an electronic service address in accordance with this section with an electronic service address designated for receiving correspondence from licensees subject to the commissioner’s jurisdiction. This service address shall have the capacity to receive an attachment that accompanies a message sent by the licensee, provided the size of the attachment is reasonable in
- relation to the technology available at the time the attachment is sent.
+(3) The commissioner shall provide each licensee or registrant that establishes and maintains an electronic service address in accordance with this section with an electronic service address designated for
+ receiving correspondence from licensees or registrants subject to the commissioner’s jurisdiction. This service address shall have the capacity to receive an attachment that accompanies a message sent by the licensee or registrant, provided the size of the attachment is reasonable in relation to the technology available at the time the attachment is sent.
 
-(b) A communication sent to an electronic service address established pursuant to this section does not satisfy any notice requirement, or displace any law or regulation, that requires notice to be served in a different manner, if a hearing right attaches to the notice.
+(b) (1) The commissioner may fulfill any notice requirement under any law or regulation related to the levy of a fee or assessment against any licensee or registrant by sending the notice of fee or assessment to an electronic service address established and maintained pursuant to this section.
 
-(History: Added by Stats. 2018, Ch. 699, Sec. 3.   (SB 1361)   Effective January 1, 2019.)
+(2) For any person licensed or registered through the Nationwide Multistate Licensing System and Registry, the
+ commissioner may fulfill the notice requirements described in paragraph (1) by electronic communication through that system.
+
+(c) A communication sent to an electronic service address established pursuant to this section does not satisfy any notice requirement, or displace any law or regulation, that requires notice to be served in a different manner, if a hearing right attaches to the notice.
+
+(History: Amended by Stats. 2026, Ch. 410, Sec. 4.   (AB 2795)   Effective January 1, 2027.)
 -------------------------------------------
 
 332.
@@ -3347,7 +3396,7 @@ CHAPTER 11. Financial Abuse of Victims of Domestic Violence [900. - 900.]
 
 ======================================================================
 
-DIVISION 1.1. BANKING [1000. - 1910.]
+DIVISION 1.1. BANKING [1000. - 1915.]
 
 
 
@@ -8684,9 +8733,47 @@ Any bank may, with the consent of the commissioner, upon such conditions and und
 
 
 
+CHAPTER 22. Nondiscrimination [1915. - 1915.]
+
+1915.
+
+(a) (1) At least once every four years, the commissioner shall examine, pursuant to paragraph (2), the books and records of any bank subject to the commissioner’s examination authority that meets at least one of the criteria listed in Section 1003.2(g)(1)(v) of Title 12 of the Code of Federal Regulations for compliance with any nondiscrimination law applicable to mortgage lending, including the federal Equal Credit Opportunity Act (15 U.S.C. Sec. 1691 et seq.), the federal Fair Housing Act (42 U.S.C. Sec. 3601 et seq.), the California Fair Employment and Housing Act (Part 2.8 (commencing with Section 12900) of Division 3 of Title 2 of the Government Code), the Holden Act (Part 6 (commencing with Section 35800) of Division 24 of the Health and Safety Code), and the Unruh Civil Rights Act
+ (Section 51 of the Civil Code).
+
+ (2) (A) The commissioner may examine the books, records, and documents of the bank and may examine the bank’s officers, directors, employees, or agents under oath regarding the bank’s operations.
+
+ (B) The commissioner may cooperate with any agency of the state or federal government, other states, agencies, the Federal National Mortgage Association, or the Federal Home Loan Mortgage Corporation, and the commissioner may accept an examination conducted by any of those entities in place of an examination by the commissioner under this chapter, unless the commissioner determines that the examination does not provide information necessary to enable the commissioner to fulfill the commissioner’s responsibilities under this chapter.
+
+(C) (i) The
+ commissioner shall align the schedule of examinations required by this subdivision with scheduled examinations under other law administered by the commissioner.
+
+(ii) This subparagraph does not limit the authority of the commissioner to conduct a targeted or off-schedule examination for due cause, including receiving complaints or other evidence related to potential discrimination by a bank.
+
+(D) The commissioner may exempt from examination, or examine less frequently than otherwise required by paragraph (1), a bank that demonstrates full compliance with applicable nondiscrimination law in the most recent examination, pursuant to this chapter, of the bank.
+
+(E) In implementing and administering the scope of examination described in this subdivision, the commissioner shall seek to enhance the efficiency and effectiveness
+ of required examinations to reduce the total exam costs billed to banks.
+
+(b) (1) The commissioner shall provide a written statement of the findings of any examination conducted under this chapter, issue a copy of that statement to the subject bank’s principals, officers, or directors, and take appropriate steps to ensure correction of any violation of applicable nondiscrimination law, including a discriminatory effect under the California Fair Employment and Housing Act (Part 2.8 (commencing with Section 12900) of Division 3 of Title 2 of the Government Code), that is not attributable to a legitimate business interest of the bank.
+
+(2) Notwithstanding any other law, a statement required by this subdivision of the findings of an examination shall not be disclosed to anyone other than the bank, law enforcement officials, or other state or federal regulatory
+ agencies for further investigation and enforcement. An examination report prepared by the commissioner’s duly designated representatives pursuant to this chapter shall not be a public record.
+
+(c) An affiliate of a bank is subject to examination by the commissioner on the same terms as the bank, if a report from, or examination of, a bank provides documented evidence of unlawful activity between a bank and an affiliate benefiting, affecting, or arising from the activities regulated by this chapter.
+
+(d) The commissioner shall assess to the bank a fee for the purpose of covering the costs of the examination that does not exceed the reasonable expenses of the examination under this chapter.
+
+(e) A violation of an applicable nondiscrimination law is a violation of this division, and the commissioner may use the authority
+ provided by this division or Division 24 (commencing with Section 90000) to bring an appropriate enforcement action based on the nature of the violation.
+
+(History: Added by Stats. 2026, Ch. 871, Sec. 2.   (AB 801)   Effective January 1, 2027.)
+-------------------------------------------
+
+
+
 ======================================================================
 
-DIVISION 1.2. MONEY TRANSMISSION ACT [2000. - 2176.]
+DIVISION 1.2. MONEY TRANSMISSION ACT [2000. - 2182.]
 
 
 
@@ -9216,19 +9303,20 @@ Fees shall be paid to, and collected by, the commissioner, as follows:
 
 2042.
 
-(a) In addition to the fees provided in Section 2038, the commissioner shall levy an assessment each fiscal year, on a pro rata basis, on those licensees that at any time during the preceding calendar year engaged in the business of money transmission in California in an amount that is, in his or her judgment, sufficient to meet the commissioner’s expenses in administering the provisions of this division and to provide a reasonable reserve for contingencies.
+(a) In addition to the fees provided in Section 2038, the commissioner shall levy an assessment each fiscal year, on a pro rata basis, on those licensees that at any time during the preceding calendar year engaged in the business of money transmission in California in an amount that is, in their judgment, sufficient to meet the commissioner’s expenses in administering the provisions of this division and to provide a reasonable reserve for contingencies.
 
-(b) For licensees that sell or issue payment instruments or stored value, the amount of the annual assessment on any licensee shall not exceed the sum of the products determined by multiplying (1) increments of the aggregate
- face amount of payment instruments and stored value issued or sold in California by the licensee, directly or indirectly through agents, in the calendar year next preceding the date of such assessment, by (2) percentages of the base assessment rate, according to the following table:Aggregate face amount of payment instruments and stored value sold (in millions)Percentage of base assessment rateFirst $1100.0Next $925.0Next $4012.5Next $506.0Next $4003Next $5002Excess over $1,0001
+(b) For licensees that sell or issue payment instruments or stored value, the amount of the annual assessment on any licensee shall not exceed the sum of the products determined by multiplying (1) increments of the aggregate face
+ amount of payment instruments and stored value issued or sold in California by the licensee, directly or indirectly through agents, in the calendar year next preceding the date of such assessment, by (2) percentages of the base assessment rate, according to the following table:Aggregate face amount of payment instruments and stored value sold (in millions)Percentage of base assessment rateFirst $1100.0Next $925.0Next $4012.5Next $506.0Next $4003Next $5002Excess over $1,0001
 
-The base assessment rate shall be fixed from
- time to time by the commissioner but shall not exceed one dollar ($1) per one thousand dollars ($1,000) face amount of payment instruments and stored value sold.
+The base assessment rate shall be fixed from time to time by the commissioner
+ but shall not exceed one dollar ($1) per one thousand dollars ($1,000) face amount of payment instruments and stored value sold.
 
 (c) For licensees receiving money for transmission, the basis of the apportionment of the assessment among the licensees assessed shall be the proportion that the total amount of money received for transmission by the licensee in California bears in relation to the total amount of money received for transmission by all licensees in California, as shown by the reports of licensees to the commissioner for the preceding calendar year. The assessment rate shall be fixed from time to time by the commissioner but shall not exceed one dollar ($1) per one thousand dollars ($1,000) of money received for transmission in California by the licensee.
 
-(d) The commissioner shall notify each licensee by mail of the amount levied against it. The licensee shall pay the amount levied within 20 days. If payment is not made to the commissioner within that time, the commissioner shall assess and collect, in addition to the annual assessment, a penalty of 5 percent of the assessment for each month or part thereof that the payment is delinquent.
+(d) The
+ commissioner shall notify each licensee of the amount levied against it. The licensee shall pay the amount levied within 20 days. If payment is not made to the commissioner within that time, the commissioner shall assess and collect, in addition to the annual assessment, a penalty of 5 percent of the assessment for each month or part thereof that the payment is delinquent.
 
-(History: Amended by Stats. 2012, Ch. 356, Sec. 15.   (SB 979)   Effective January 1, 2013.)
+(History: Amended by Stats. 2026, Ch. 410, Sec. 5.   (AB 2795)   Effective January 1, 2027.)
 -------------------------------------------
 
 2043.
@@ -10012,6 +10100,63 @@ The commissioner may offer informal guidance to any prospective applicant for a 
 At any time, if the commissioner deems it necessary for the general welfare of the public, he or she may exercise any power set forth in this division with respect to a money transmission business, regardless of whether an application for a license has been filed with the commissioner, a license has been issued, or, if issued, the license has been surrendered, suspended, or revoked.
 
 (History: Added by Stats. 2014, Ch. 499, Sec. 17.   (AB 2209)   Effective January 1, 2015.)
+-------------------------------------------
+
+
+
+CHAPTER 10. Authentication [2180. - 2182.]
+
+2180.
+
+For purposes of this chapter:
+
+(a) “Multifactor authentication” means an authentication process that requires two or more forms of verification.
+
+(b) “Two-factor authentication” means a security process that requires two distinct forms of verification.
+
+(c) “User login” means an action by which a user accesses an account or platform for the purpose of initiating, receiving, or managing money transmission services for
+ the first time or after a logout.
+
+(History: Added by Stats. 2026, Ch. 648, Sec. 2.   (SB 505)   Effective January 1, 2027.   Operative January 1, 2028, pursuant to Section 2182.)
+-------------------------------------------
+
+2181.
+
+(a) A licensee shall not allow a user login without implementing all of the following:
+
+(1) Two-factor
+ authentication, multifactor authentication, or other reasonably equivalent or more secure access control.
+
+(2) A process for reverifying the identity of the user, device, or system using two-factor authentication, multifactor authentication, or other reasonably equivalent or more secure access control.
+
+(3) The ability for a user to report an error or suspected fraud using the same platform through which the user accessed the money transmission service or through a reasonably accessible alternative.
+
+(b) A secure access control method described in paragraph (1) of
+ subdivision (a) shall be approved in writing by an individual
+ employed or contracted by the licensee who is
+ responsible for overseeing, implementing, and enforcing the licensee’s information security program.
+
+(c) In implementing paragraph (2) of subdivision (a), both of the following apply:
+
+(1) The licensee shall use a risk-based approach that balances consumer protection with reasonable user access.
+
+(2) The licensee may consider any relevant factor, including, but not limited to, any of the following, provided that the consideration does not compromise security or protections against unauthorized access:
+
+(A) The level of risk presented by the activity.
+
+(B) Indicators of anomalous
+ behavior.
+
+(C) The sensitivity of the transaction.
+
+(History: Added by Stats. 2026, Ch. 648, Sec. 2.   (SB 505)   Effective January 1, 2027.   Operative January 1, 2028, pursuant to Section 2182.)
+-------------------------------------------
+
+2182.
+
+This chapter shall become operative January 1, 2028.
+
+(History: Added by Stats. 2026, Ch. 648, Sec. 2.   (SB 505)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -11257,13 +11402,42 @@ CHAPTER 7. Policies and Procedures [3701. - 3702.]
 
 
 
-CHAPTER 8. Miscellaneous Provisions [3801. - 3801.]
+CHAPTER 8. Miscellaneous Provisions [3801. - 3802.]
 
 3801.
 
 The provisions of this division are severable. If any provision of this division or its application is held invalid, that invalidity shall not affect other provisions or applications that can be given effect without the invalid provision or application.
 
 (History: Added by Stats. 2023, Ch. 792, Sec. 1.   (AB 39)   Effective January 1, 2024.)
+-------------------------------------------
+
+3802.
+
+(a) (1) The department may adopt regulations to allow a payment required under this division to be made with a stablecoin that is issued by a licensee of this division and that may be redeemed directly from the issuer.
+
+(2) If
+ the department adopts regulations pursuant to paragraph (1), the regulations shall only allow payments made by an applicant or licensee to the department and shall not allow payments related to any enforcement measure taken pursuant to Chapter 4 (commencing with Section 3401).
+
+(3) If the department adopts regulations pursuant to paragraph (1), the regulations shall not allow a payment to be made with a stablecoin if the Controller, the Treasurer, or the department determines the payment would interfere or conflict with the requirements in any of the following:
+
+(A) Article 2 (commencing with Section 12320) of Chapter 4 of Part 2 of Division 3 of Title 2 of the Government Code.
+
+(B) Article 2 (commencing with Section 12410) of Chapter 5 of Part 2 of Division 3 of Title 2 of the Government Code.
+
+(C) Part 2 (commencing with Section 16300) of Division 4 of Title 2 of the Government Code.
+
+(4) The department may consult with the Treasurer and the Controller in adopting any regulations pursuant to paragraph (1).
+
+(b) The cost to the department of implementing and administering this section shall be recovered in
+ accordance with subdivision (c) of Section 3211.
+
+(c) For purposes of this section, “stablecoin” has the same meaning as defined in Section 3601.
+
+(d) (1) This section shall become operative on July 1, 2027.
+
+(2) This section shall be operative only until January 1, 2032, and as of that date is repealed.
+
+(History: Added by Stats. 2026, Ch. 512, Sec. 1.   (AB 1180)   Effective January 1, 2027.   Operative July 1, 2027, by its own provisions.   Repealed as of January 1, 2032, by its own provisions.)
 -------------------------------------------
 
 
@@ -18645,14 +18819,14 @@ The proportion of operating costs and expenses to be assessed against each assoc
 
 8032.
 
-(a) On or before the 20th day of June of each year the commissioner shall notify each association by mail of the amount assessed and levied against it. 
+(a) On or before the 20th day of June of each year the commissioner shall notify each association of the amount assessed and levied against it.
 
 (b) Except as provided in this article, an association shall pay one-half or more of the amount assessed so as to be received by the commissioner not later than the 10th day of July and shall pay the remainder so as to be received by the commissioner not later than the following 10th day of January.
 
-(c) If payment is not received by the commissioner on
- time, the commissioner shall assess and collect in addition to the annual assessment, a penalty of 5 percent of the unpaid assessment for each month or part of a month that the payment is delinquent.
+(c) If payment is not received by the commissioner on time, the commissioner shall assess and collect in addition to the annual assessment, a penalty of 5 percent of the unpaid assessment for each
+ month or part of a month that the payment is delinquent.
 
-(History: Added by Stats. 1983, Ch. 1091, Sec. 2.)
+(History: Amended by Stats. 2026, Ch. 410, Sec. 6.   (AB 2795)   Effective January 1, 2027.)
 -------------------------------------------
 
 8033.
@@ -19719,17 +19893,17 @@ When an action is commenced on the bond of a licensee the commissioner may requi
 
 (a) An applicant at the time of filing an application for a license under this division shall pay to the commissioner the sum of fifty dollars ($50) as a fee for investigating the application and two hundred dollars ($200) as an application fee. The investigation fee and application fee are not refundable if an application is denied or withdrawn.
 
-(b) (1) Each licensee shall pay to the commissioner its pro rata share of all costs and expenses, reasonably incurred in the administration of this division as estimated by the commissioner for the ensuing
- year and any deficit actually incurred or anticipated in the administration of the programs in the year in which such assessment is made. The pro rata share shall be the proportion which a licensee’s gross income bears to the aggregate gross income of all licensees as shown by the annual financial reports to the commissioner. The pro rata share shall not include the costs of any examinations provided for in Section 12306, unless they cannot be collected from the licensee examined.
+(b) (1) Each licensee shall pay to the commissioner its pro rata share of all costs and expenses, reasonably incurred in the administration of this division as estimated by the commissioner for the ensuing year and any deficit actually incurred or anticipated in the administration of the programs in the year in which such assessment
+ is made. The pro rata share shall be the proportion which a licensee’s gross income bears to the aggregate gross income of all licensees as shown by the annual financial reports to the commissioner. The pro rata share shall not include the costs of any examinations provided for in Section 12306, unless they cannot be collected from the licensee examined.
 
-(2) On or before the 30th day of May in each year, the commissioner shall notify each licensee by mail of the amount assessed and levied against it and that amount shall be paid within 20 days thereafter. If payment is not made within 20 days, the commissioner shall assess and collect a penalty in addition to the assessment, of 1 percent of the assessment for each month or part of a month that the payment is delayed or withheld.
+(2) On or before the 30th day of May in each year, the commissioner shall notify each licensee of the amount assessed and levied against it and that amount shall be paid within 20 days thereafter. If payment is not made within 20 days, the commissioner shall assess and collect a penalty in addition to the assessment, of 1 percent of the assessment for each month or part of a month that the payment is delayed or withheld.
 
 (3) In the levying and collection of the assessment, a licensee shall not be assessed for nor be permitted to pay less than one hundred fifty dollars ($150) per year.
 
-(4) If a licensee fails to pay the assessment on or before the 30th day of June following the day upon which payment is due, the commissioner may by order summarily suspend or revoke the certificate issued to such licensee. If, after such an order is made, a request for hearing is filed in writing and a hearing is not held within 60 days thereafter, the order is deemed rescinded as of its effective date. During any period when its certificate is revoked or suspended, a licensee shall not conduct business pursuant to this division except as may be permitted by order of the commissioner; provided, however, that the revocation, suspension or surrender of a certificate shall not affect the powers of the commissioner as
- provided in this division.
+(4) If a licensee fails to pay the assessment on or before the 30th day of June following the day upon which payment is due, the commissioner may by order summarily suspend or revoke the certificate issued to such licensee. If, after such an order is made, a request for hearing is filed in writing and a hearing is not held within 60 days thereafter, the order is deemed rescinded as of its effective date. During any period when its certificate is revoked or suspended, a licensee shall not conduct business pursuant to this division except as may be permitted by order of the commissioner; provided, however, that the revocation, suspension or surrender of a certificate shall
+ not affect the powers of the commissioner as provided in this division.
 
-(History: Amended by Stats. 1980, Ch. 497, Sec. 2.)
+(History: Amended by Stats. 2026, Ch. 410, Sec. 7.   (AB 2795)   Effective January 1, 2027.)
 -------------------------------------------
 
 12216.
@@ -20601,7 +20775,7 @@ section shall be construed to prohibit or otherwise limit the ability of an oper
 
 ======================================================================
 
-DIVISION 5. CREDIT UNIONS [14000. - 16906.]
+DIVISION 5. CREDIT UNIONS [14000. - 16910.]
 
 
 
@@ -24697,6 +24871,43 @@ Any foreign (other nation) credit union whose license to maintain an office is s
 
 
 
+CHAPTER 13. Nondiscrimination [16910. - 16910.]
+
+16910.
+
+(a) (1) At least once every four years, the commissioner shall examine, pursuant to paragraph (2), the books and records of any credit union subject to the commissioner’s examination authority that meets at least one of the criteria listed in Section 1003.2(g)(1)(v) of Title 12 of the Code of Federal Regulations for compliance with any nondiscrimination law applicable to mortgage lending, including the federal Equal Credit Opportunity Act (15 U.S.C. Sec. 1691 et seq.), the federal Fair Housing Act (42 U.S.C. Sec. 3601 et seq.), the California Fair Employment and Housing Act (Part 2.8 (commencing with Section 12900) of Division 3 of Title 2 of the Government Code), the Holden Act (Part 6 (commencing with Section 35800) of Division 24 of the Health and Safety Code), and the Unruh Civil
+ Rights Act (Section 51 of the Civil Code).
+
+(2) (A) The commissioner may examine the books, records, and documents of the credit union and may examine the credit union’s officers, directors, employees, or agents under oath regarding the credit union’s operations.
+
+(B) The commissioner may cooperate with any agency of the state or federal government, other states, agencies, the Federal National Mortgage Association, or the Federal Home Loan Mortgage Corporation, and the commissioner may accept an examination conducted by any of those entities in place of an examination by the commissioner under this chapter, unless the commissioner determines that the examination does not provide information necessary to enable the commissioner to fulfill the commissioner’s responsibilities under this chapter.
+
+(C) (i) The commissioner shall align the schedule of examinations required by this subdivision with scheduled examinations under other law administered by the commissioner.
+
+(ii) This subparagraph does not limit the authority of the commissioner to conduct a targeted or off-schedule examination for due cause, including receiving complaints or other evidence related to potential discrimination by a credit union.
+
+(D) The commissioner may exempt from examination, or examine less frequently than otherwise required by paragraph (1), a credit union that demonstrates full compliance with applicable nondiscrimination law in the most recent examination, pursuant to this chapter, of the credit union.
+
+(E) In implementing and administering the scope of examination described in this subdivision,
+ the commissioner shall seek to enhance the efficiency and effectiveness of required examinations to reduce the total exam costs billed to credit unions.
+
+(b) (1) The commissioner shall provide a written statement of the findings of any examination conducted under this chapter, issue a copy of that statement to the subject credit union’s principals, officers, or directors, and take appropriate steps to ensure correction of any violation of applicable nondiscrimination law, including a discriminatory effect under the California Fair Employment and Housing Act (Part 2.8 (commencing with Section 12900) of Division 3 of Title 2 of the Government Code), that is not attributable to a legitimate business interest of the credit union.
+
+(2) Notwithstanding any other law, a statement required by this subdivision of the findings of an examination shall not be disclosed to
+ anyone other than the credit union, law enforcement officials, or other state or federal regulatory agencies for further investigation and enforcement. An examination report prepared by the commissioner’s duly designated representatives pursuant to this chapter shall not be a public record and shall be treated as an examination report subject to the provisions of Section 14257 and other applicable law.
+
+(c) An affiliate of a credit union is subject to examination by the commissioner on the same terms as the credit union, if a report from, or examination of, a credit union provides documented evidence of unlawful activity between a credit union and an affiliate benefiting, affecting, or arising from the activities regulated by this chapter.
+
+(d) The commissioner shall assess to the credit union a fee for the purpose of covering the costs of the examination that does not exceed the
+ reasonable expenses of the examination under this chapter.
+
+(e) A violation of an applicable nondiscrimination law is a violation of this division, and the commissioner may use the authority provided by this division or Division 24 (commencing with Section 90000) to bring an appropriate enforcement action based on the nature of the violation.
+
+(History: Added by Stats. 2026, Ch. 871, Sec. 3.   (AB 801)   Effective January 1, 2027.)
+-------------------------------------------
+
+
+
 ======================================================================
 
 DIVISION 6. ESCROW AGENTS [17000. - 17703.]
@@ -24973,35 +25184,38 @@ The commissioner shall charge and collect the following fees and assessments:
 
 (b) For filing an application for a duplicate of an escrow agent’s license lost, stolen, or destroyed, or for replacement, upon a satisfactory showing of the loss, theft, destruction, or surrender of certificate for replacement, two dollars ($2).
 
-(c) For investigation services in connection with each application, one hundred dollars ($100), and for investigation
+(c) For investigation services in connection
+ with each application, one hundred dollars ($100), and for investigation
  services in connection with each additional office application, one hundred dollars ($100).
 
 (d) For holding a hearing in connection with the application, as set forth under Section 17209.2, the actual costs experienced in each particular instance.
 
 (e) (1) Each escrow agent shall pay to the commissioner for the support of this division for the ensuing year, plus a deficit or less a surplus actually incurred during the prior two fiscal years, an annual license fee not to exceed seven thousand two hundred fifteen dollars ($7,215) for each office or location.
 
-(2) On or before May 30 in each year, the commissioner shall notify each escrow agent by mail of the amount of the annual license fee levied against it, and that the payment of the invoice is payable by the escrow agent within 30 days after receipt of notification by the commissioner.
+(2) On or before May 30 in each year, the commissioner shall notify each escrow agent of the amount of the annual license fee
+ levied against it, and that the payment of the invoice is payable by the escrow agent within 30 days after receipt of notification by the commissioner.
 
 (3) If payment is not made within 30 days, the commissioner may assess and collect a penalty, in addition to the annual license fee, of 10 percent of the fee for each month or part of a month that the payment is delayed or withheld.
 
-(4) If an escrow agent fails to pay the amount due on or before the June 30 following the day upon
- which payment is due, the commissioner may by order summarily suspend or revoke the certificate issued to the company.
+(4) If an escrow agent fails to pay the amount due on or before the June 30 following the day upon which payment is due, the commissioner may by order summarily suspend or revoke the certificate issued to the company.
 
-(5) If, after an order is made pursuant to paragraph (4), a request for a hearing is filed in writing and a hearing is not held within 60 days thereafter, the order is deemed rescinded as of its effective date. During any period when its certificate is revoked or suspended, a company shall not conduct business pursuant to this division, except as may be permitted by order of the commissioner. However, the revocation, suspension, or surrender of a certificate shall not affect the powers of the commissioner as provided in this division.
+(5) If, after an order is made pursuant to paragraph (4), a request for a hearing is filed in writing and a
+ hearing is not held within 60 days thereafter, the order is deemed rescinded as of its effective date. During any period when its certificate is revoked or suspended, a company shall not conduct business pursuant to this division, except as may be permitted by order of the commissioner. However, the revocation, suspension, or surrender of a certificate shall not affect the powers of the commissioner as provided in this division.
 
 (f) Fifty dollars ($50) for investigation services in connection with each application for qualification of any person under Section 17200.8, other than investigation services under subdivision (c) of this section.
 
-(g) A fee not to exceed twenty-five dollars ($25) for the filing of a notice or report required by rules adopted pursuant to subdivision (a) or Section 17203.1.
+(g) A fee not to exceed twenty-five dollars ($25) for the filing of a notice or report required by rules adopted pursuant to subdivision
+ (a) or Section 17203.1.
 
-(h) (1) If costs and expenses associated with the enforcement of this division, including overhead, are or will be incurred by the commissioner during the year for which the annual license fee is levied, and that will or could result in the commissioner’s incurring of costs and expenses, including overhead, in excess of the costs and expenses, including overhead, budgeted for expenditure for the year in which the annual license fee is levied, then the commissioner may levy a special assessment on each escrow agent for each office or location in an amount estimated to pay for the actual costs and expenses associated with the enforcement of this division, including overhead, in an amount not to exceed one
- thousand dollars ($1,000) for each office or location. The commissioner shall notify each escrow agent by mail of the amount of the special assessment levied against it, and that payment of the special assessment is payable by the escrow agent within 60 days of receipt of notification by the commissioner. The funds received from the special assessment shall be deposited into the Financial Protection Fund and shall be used only for the purposes for which the special assessment is made.
+(h) (1) If costs and expenses associated with the enforcement of this division, including overhead, are or will be incurred by the commissioner during the year for which the annual license fee is levied, and that will or could result in the commissioner’s incurring of costs and expenses, including overhead, in excess of the costs and expenses, including overhead, budgeted for expenditure for the year in which the annual license fee is levied, then the commissioner may levy a special assessment on each escrow agent for each office or location in an amount estimated to pay for the actual costs and expenses associated with the enforcement of this division, including overhead, in an amount not to exceed one thousand dollars ($1,000) for each office or location. The commissioner shall notify each
+ escrow agent of the amount of the special assessment levied against it, and that payment of the special assessment is payable by the escrow agent within 60 days of receipt of notification by the commissioner. The funds received from the special assessment shall be deposited into the Financial Protection Fund and shall be used only for the purposes for which the special assessment is made.
 
-(2) If payment is not made within 60 days, the commissioner may assess and collect a penalty, in addition to the special assessment, of 10 percent of the special assessment for each month or part of a month that the payment is delayed or withheld. If an escrow agent fails to pay the special assessment on or before 60 days following the day upon which payment is due, the commissioner may by order summarily suspend or revoke the certificate issued to the company. If an order is made under this subdivision, the provisions of paragraph (5) of subdivision (e) shall apply.
+(2) If payment is not made within 60 days, the commissioner may assess and collect a penalty, in addition to the special assessment, of 10 percent of the special assessment for each month or part of a month that the payment is delayed or withheld. If an escrow agent fails to pay the special assessment on or before 60 days following the day upon which payment is due, the commissioner may by order summarily suspend or revoke the certificate issued to the
+ company. If an order is made under this subdivision, the provisions of paragraph (5) of subdivision (e) shall apply.
 
-(3) If the amount collected
- pursuant to this subdivision exceeds the actual costs and expenses, including overhead, incurred in the administration and enforcement of this division and any deficit incurred, the excess shall be credited to each escrow agent on a pro rata basis.
+(3) If the amount collected pursuant to this subdivision exceeds the actual costs and expenses, including overhead, incurred in the administration and enforcement of this division and any deficit incurred, the excess shall be credited to each escrow agent on a pro rata basis.
 
-(History: Amended by Stats. 2025, Ch. 20, Sec. 15.   (AB 137)   Effective June 30, 2025.)
+(History: Amended by Stats. 2026, Ch. 410, Sec. 8.   (AB 2795)   Effective January 1, 2027.)
 -------------------------------------------
 
 17208.
@@ -28743,9 +28957,9 @@ Each industrial loan company shall pay to the commissioner its pro rata share of
 
 18351.
 
-On or before the 30th day of November in each year, the commissioner shall notify each industrial loan company by mail of the amount assessed and levied against it and that amount shall be paid within 20 days thereafter. If payment is not made within 20 days, the commissioner shall assess and collect a penalty in addition to the assessment, of 1 percent of the assessment for each month or part of a month that the payment is delayed or withheld.
+On or before the 30th day of November in each year, the commissioner shall notify each industrial loan company of the amount assessed and levied against it and that amount shall be paid within 20 days thereafter. If payment is not made within 20 days, the commissioner shall assess and collect a penalty in addition to the assessment, of 1 percent of the assessment for each month or part of a month that the payment is delayed or withheld.
 
-(History: Added by Stats. 1976, Ch. 964.)
+(History: Amended by Stats. 2026, Ch. 410, Sec. 9.   (AB 2795)   Effective January 1, 2027.)
 -------------------------------------------
 
 18352.
@@ -31833,7 +32047,7 @@ CHAPTER 1. General Provisions [22000. - 22172.]
 
 
 
-  ARTICLE 1. Definitions [22000. - 22020.]
+  ARTICLE 1. Definitions [22000. - 22022.]
 
 22000.
 
@@ -31870,17 +32084,60 @@ This division is known and may be cited as the “California Financing Law.”
 (e) This section shall become operative on January 1,
  2019.
 
-(History: Repealed (in Sec. 5) and added by Stats. 2017, Ch. 475, Sec. 6.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 5) and added by Stats. 2017, Ch. 475, Sec. 6.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22001.
+
+(a) This division shall be liberally construed and applied to promote its underlying purposes and policies, which are:
+
+(1) To ensure an adequate supply of credit to borrowers in this state.
+
+(2) To simplify, clarify, and modernize the law governing loans made by finance lenders.
+
+(3) To foster competition among finance lenders.
+
+(4) To protect borrowers against unfair practices by some lenders, having due regard for the interests of legitimate and scrupulous lenders.
+
+(5) To permit and encourage the development of fair and economically sound lending practices.
+
+(6) To encourage and foster a sound economic climate in this state.
+
+(7) To protect property owners from deceptive and misleading practices that threaten the efficacy and viability of property assessed clean energy financing programs.
+
+(8) To protect small businesses against unfair practices by some commercial financing providers, having due regard for the interest of legitimate and scrupulous commercial financing providers.
+
+(b) Consumer loans, as defined in Sections 22203 and 22204, are subject to this
+ chapter, Chapter 2 (commencing with Section 22200), Article 1 (commencing with Section 22700) of Chapter 4, and Article 2 (commencing with Section 22750) of Chapter 4.
+
+(c) Commercial loans, as defined in Section 22502, are subject to this chapter, Chapter 3 (commencing with Section 22500), Article 1 (commencing with Section 22700) of Chapter 4, and Article 3 (commencing with Section 22780) of Chapter 4.
+
+(d) A program administrator, as defined in Section 22018, is subject to this chapter, Chapter 3.5 (commencing with Section 22680), and Article 1 (commencing with Section 22700) of Chapter 4.
+
+(e) Commercial financing, as defined in Section 22655, is subject to this chapter, Chapter 3.1 (commencing with Section 22655),
+ and Article 1 (commencing with Section 22700) and Article 3 (commencing with Section 22780) of Chapter 4.
+
+(f) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 1.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22002.
 
-To accomplish its underlying purposes and policies, this division creates a class of exempt persons pursuant to Section 1 of Article XV of the California Constitution.
+(a) To accomplish its underlying purposes and policies, this division creates a class of exempt persons pursuant to Section 1 of Article XV of the California Constitution. The class of exempt persons includes any person licensed under this division.
 
-It is the intent of the Legislature to preserve existing exemptions under Section 1 of Article XV of the Constitution and statutory law for (a) personal property brokers formerly regulated by the Personal Property Brokers Law; (b) lenders formerly regulated by the Consumer Finance Lenders Law; and (c) lenders formerly regulated by the Commercial Finance
- Lenders Law; and no finding that any provision of this division is invalid with respect to a particular lender or class of lenders shall affect the enforceability of this division with respect to any of the foregoing classifications of lenders, which shall in all events continue to be exempted by this division.
+(b) (1) It is the intent of the Legislature to preserve existing exemptions under Section 1 of Article XV of the California Constitution and statutory law for all of the following:
 
-(History: Repealed and added by Stats. 1994, Ch. 1115, Sec. 2.   Effective January 1, 1995.   Operative July 1, 1995, by Sec. 5 of Ch. 1115.)
+(A) Personal property brokers formerly regulated by the Personal Property Brokers Law.
+
+(B) Lenders formerly regulated by
+ the Consumer Finance Lenders Law.
+
+(C) Lenders formerly regulated by the Commercial Finance Lenders Law.
+
+(2) No finding that any provision of this division is invalid with respect to a particular lender or class of lenders shall affect the enforceability of this division with respect to any of the classifications of lenders described in paragraph (1), which shall in all events continue to be exempted by this division.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 2.   (AB 2116)   Effective January 1, 2027.)
 -------------------------------------------
 
 22003.
@@ -31935,7 +32192,16 @@ As used in this division, the terms “security interest,” “accounts,” “
 
 (b) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 8) and added by Stats. 2017, Ch. 475, Sec. 9.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 8) and added by Stats. 2017, Ch. 475, Sec. 9.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22007.
+
+(a) “Licensee” means any finance lender, broker, commercial financing provider, commercial financing broker, or program administrator who receives a license in accordance with this division.
+
+(b) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 3.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22008.
@@ -31961,7 +32227,16 @@ It is the intent of the Legislature that the definition of finance lender shall 
 
 (b) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 10) and added by Stats. 2017, Ch. 475, Sec. 11.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 10) and added by Stats. 2017, Ch. 475, Sec. 11.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22010.
+
+(a) “Finance lender,” “broker,” “commercial financing provider,” “commercial financing broker,” and “program administrator” do not include employees regularly employed at the location specified in the license of the finance lender, broker, commercial financing provider, commercial financing broker, or program administrator, except that an employee, when acting within the scope of the employee’s employment, shall be exempt from any other law from which the employee’s employer is exempt.
+
+(b) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 4.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22011.
@@ -32158,6 +32433,24 @@ A “regulatory ceiling provision” is a statement in a section or subdivision 
 “Public agency” means a city, including a charter city, county, city and county, municipal utility district, community services district, community facilities district, joint powers authority, sanitary district, sanitation district, or water district, as defined in Section 20200 of the Water Code, that has established or participates in a PACE program, and utilizes a program administrator.
 
 (History: Added by Stats. 2017, Ch. 475, Sec. 18.   (AB 1284)   Effective October 4, 2017.)
+-------------------------------------------
+
+22021.
+
+(a) Except in Sections 22064 and 22687, “recipient” has the same meaning as defined in Section 22655.
+
+(b) This section shall become operative on January 1, 2028.
+
+(History: Added by Stats. 2026, Ch. 823, Sec. 5.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
+-------------------------------------------
+
+22022.
+
+(a) “Commercial financing” and “commercial financing provider” have the same meanings as defined in Section 22655.
+
+(b) This section shall become operative on January 1, 2028.
+
+(History: Added by Stats. 2026, Ch. 823, Sec. 6.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 
@@ -32715,6 +33008,17 @@ This division does not apply to a loan made or arranged by a licensed residentia
 (History: Added by Stats. 2017, Ch. 475, Sec. 20.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
 -------------------------------------------
 
+22100.6.
+
+(a) A person shall not engage in the business of a commercial financing provider or a commercial financing broker without obtaining a license from the commissioner.
+
+(b) Notwithstanding subdivision (a), a person may engage in the business of a commercial financing provider or a commercial financing broker if the person submits a complete application on or before July 1, 2028, and is awaiting approval or denial of the application.
+
+(c) This section shall become operative on July 1, 2028.
+
+(History: Added by Stats. 2026, Ch. 823, Sec. 7.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
+-------------------------------------------
+
 22101.
 
 (a) An application for a license as a finance lender, broker, or program administrator under this division shall be in the form and contain the information that the commissioner may by rule or order require and shall be filed upon payment of the fee specified in Section 22103.
@@ -32760,7 +33064,57 @@ This division does not apply to a loan made or arranged by a licensed residentia
 
 (j) This section shall become operative on January 1, 2019.
 
-(History: Amended by Stats. 2022, Ch. 452, Sec. 133.   (SB 1498)   Effective January 1, 2023.)
+(History: Amended by Stats. 2022, Ch. 452, Sec. 133.   (SB 1498)   Effective January 1, 2023.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22101.
+
+(a) An application for a license as a finance lender, broker, commercial financing provider, commercial financing broker, or program administrator under this division shall be in the form and contain the information that the commissioner may by rule or order require and shall be filed upon payment of the fee specified in Section 22103.
+
+(b) Notwithstanding any other law, an applicant who does not currently hold a license as a finance lender, broker, commercial financing provider, commercial financing broker, or program administrator under this division shall furnish, with their application, a full set of fingerprints and related information for purposes of the commissioner
+ conducting a criminal history record check. The commissioner shall obtain and receive criminal history information from the Department of Justice and the Federal Bureau of Investigation pursuant to Section 22101.5.
+
+(c) This section does not prevent a licensee from engaging in the business of a finance lender or program administrator through a subsidiary corporation if the subsidiary corporation is licensed pursuant to this division.
+
+(d) For purposes of this section, “subsidiary corporation” means a corporation that is wholly owned by a licensee.
+
+(e) A new application shall not be required for a change in the address of an existing location previously licensed under this division. However, the licensee shall comply
+ with the requirements of Section 22153.
+
+(f) Notwithstanding subdivisions (a) to (e), inclusive, the commissioner may by rule require an application to be made through the Nationwide Mortgage Licensing System and Registry, and may require fees, fingerprints, financial statements, supporting documents, changes of address, and any other information, and amendments or modifications thereto, to be submitted in the same manner.
+
+(g) Notwithstanding any other law, the commissioner may by rule or order prescribe circumstances under which to accept electronic records or electronic signatures. This section does not require the commissioner to accept electronic records or electronic signatures.
+
+(h) For purposes of this
+ section, the following terms have the following meanings:
+
+(1) “Electronic record” means an initial license application, or material modification of that license application, and any other record created, generated, sent, communicated, received, or stored by electronic means. “Electronic records” also includes, but is not limited to, all of the following:
+
+(A) An application, amendment, supplement, and exhibit, filed for any license, consent, or other authority.
+
+(B) A financial statement, a report, or advertising.
+
+(C) An order, license, consent, or other authority.
+
+(D) A notice of public hearing,
+ accusation, and statement of issues in connection with any application, license, consent, or other authority.
+
+(E) A proposed decision of a hearing officer and a decision of the commissioner.
+
+(F) The transcripts of a hearing and correspondence between a party and the commissioner directly relating to the record.
+
+(G) A release, newsletter, interpretive opinion, determination, or specific ruling.
+
+(H) Correspondence between a party and the commissioner directly relating to any document listed in subparagraphs (A) to (G), inclusive.
+
+(2) “Electronic signature” means an electronic sound, symbol, or
+ process attached to or logically associated with an electronic record and executed or adopted by a person with the intent to sign the electronic record.
+
+(i) The Legislature finds and declares that the Department of Financial Protection and Innovation has continuously implemented methods to accept records filed electronically, and is encouraged to continue to expand its use of electronic filings to the extent feasible, as budget, resources, and equipment are made available to accomplish that goal.
+
+(j) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 8.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22101.5.
@@ -32781,7 +33135,26 @@ This division does not apply to a loan made or arranged by a licensed residentia
 
 (g) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 23) and added by Stats. 2017, Ch. 475, Sec. 24.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 23) and added by Stats. 2017, Ch. 475, Sec. 24.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22101.5.
+
+(a) The commissioner shall submit to the Department of Justice fingerprint images and related information required by the Department of Justice of all finance lender, broker, commercial financing provider, commercial financing broker, or program administrator license candidates, as defined by subdivision (a) of Section 22101, for purposes of obtaining information as to the existence and content of a record of state or federal convictions, state or federal arrests, and information as to the existence and content of a record of state or federal arrests for which the Department of Justice establishes that the person is free on bail or on the person’s own recognizance pending trial or appeal.
+
+(b) When received, the Department of Justice shall forward to the Federal Bureau of Investigation requests for federal summary criminal history information received pursuant to this section. The Department of Justice shall review the information returned from the Federal Bureau of Investigation and compile and disseminate a response to the commissioner.
+
+(c) The Department of Justice shall provide a response to the commissioner pursuant to paragraph (1) of subdivision (p) of Section 11105 of the Penal Code.
+
+(d) The commissioner shall request from the Department of Justice subsequent arrest notification service, as provided pursuant to Section 11105.2 of the Penal Code, for license candidates described in subdivision (a).
+
+(e) The Department of Justice shall charge a fee sufficient to cover the costs of processing the requests pursuant to this section.
+
+(f) Notwithstanding subdivisions (a) to (e), inclusive, the commissioner may by rule require fingerprints submitted by an applicant to be submitted to the Nationwide Mortgage Licensing System and Registry in addition to the Department of Justice.
+
+(g) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 9.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22102.
@@ -32803,7 +33176,29 @@ This division does not apply to a loan made or arranged by a licensed residentia
 
 (g) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 25) and added by Stats. 2017, Ch. 475, Sec. 26.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 25) and added by Stats. 2017, Ch. 475, Sec. 26.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22102.
+
+(a) A finance lender, broker, commercial financing provider, commercial financing broker, or program administrator licensee seeking to engage in business at a new location shall submit an application for a branch office license to the commissioner at least 10 days before engaging in business at a new location and pay the fee required by Section 22103. The commissioner may require an applicant seeking to engage in business at a new location to submit its application, or parts thereof, through the Nationwide Mortgage Licensing System and Registry.
+
+(b) The licensee may engage in business at the new location 10 days after the date of submission of a branch office application.
+
+(c) (1) The commissioner shall approve or deny the person responsible for the lending or financing activity at the new location in accordance with Section 22109, and shall notify the licensee of this decision within 90 days of the date of receipt of the application.
+
+(2) If the commissioner denies the application, the licensee shall, within 10 days of the date of receipt of notification of the commissioner’s denial, submit a new application to the commissioner designating a different person responsible for the lending or financing activity at the new location. The commissioner shall approve or deny the different person as provided in paragraph (1).
+
+(d) A licensee shall not engage in business at a new
+ location in a name other than a name approved by the commissioner.
+
+(e) The commissioner may adopt regulations to implement the requirements of this section.
+
+(f) A branch office license to engage in business at a new location shall be issued in accordance with this section. A change of street address of a place of business designated in a license shall be made in accordance with Section 22153 and shall not constitute a new location subject to the requirements of this section.
+
+(g) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 10.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22103.
@@ -32812,7 +33207,17 @@ This division does not apply to a loan made or arranged by a licensed residentia
 
 (b) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 27) and added by Stats. 2017, Ch. 475, Sec. 28.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 27) and added by Stats. 2017, Ch. 475, Sec. 28.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22103.
+
+(a) At the time of filing the application for a finance lender, broker, commercial financing provider, commercial financing broker, program administrator, or branch office license, the applicant shall pay to the commissioner the sum of one hundred dollars ($100) as a fee for investigating the application, plus the cost of fingerprint processing and the criminal history record check under Section 22101.5, and two hundred dollars ($200) as an application fee. The investigation fee, including the amount for the criminal history record check, and the application fee are not refundable if an application is denied or withdrawn.
+
+(b) The amendments made to this section by the act adding this
+ subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 11.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22104.
@@ -32827,7 +33232,23 @@ This division does not apply to a loan made or arranged by a licensed residentia
 
 (e) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 29) and added by Stats. 2017, Ch. 475, Sec. 30.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 29) and added by Stats. 2017, Ch. 475, Sec. 30.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22104.
+
+(a) The applicant shall file with the application for a finance lender, broker, commercial financing provider, commercial financing broker, or program administrator license financial statements prepared in accordance with generally accepted accounting principles and acceptable to the commissioner that indicate a net worth of at least twenty-five thousand dollars ($25,000). Except as provided in subdivisions (b) and (c), a licensee shall maintain a net worth of at least twenty-five thousand dollars ($25,000) at all times.
+
+(b) A licensed finance lender or broker, that employs one or more mortgage loan originators and that makes residential mortgage loans, shall continuously maintain
+ a minimum net worth of at least two hundred fifty thousand dollars ($250,000).
+
+(c) A licensed finance broker, that employs one or more mortgage loan originators and that arranges, but does not make, residential mortgage loans, shall continuously maintain a minimum net worth of at least fifty thousand dollars ($50,000).
+
+(d) The commissioner may promulgate rules or regulations with respect to the requirements for minimum net worth, as are necessary to accomplish the purposes of this division and comply with the SAFE Act.
+
+(e) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 12.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22105.
@@ -32840,7 +33261,19 @@ This division does not apply to a loan made or arranged by a licensed residentia
 
 (c) This section shall become operative on January 1, 2019.
 
-(History: Amended (as added by Stats. 2017, Ch. 475, Sec. 32) by Stats. 2018, Ch. 813, Sec. 3.   (AB 2063)   Effective January 1, 2019.)
+(History: Amended (as added by Stats. 2017, Ch. 475, Sec. 32) by Stats. 2018, Ch. 813, Sec. 3.   (AB 2063)   Effective January 1, 2019.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22105.
+
+(a) Upon the filing of an application pursuant to Section 22101 and the payment of the fees, the commissioner shall investigate the applicant and its general partners and persons owning or controlling, directly or indirectly, 10 percent or more of the outstanding interests or any person responsible for the conduct of the applicant’s lending, financing, or program administration activities in this state, if the applicant is a partnership. If the applicant is a corporation, trust, limited liability company, or association, including an unincorporated organization, the commissioner shall investigate the applicant, its principal officers, directors, managing members, and persons owning or controlling, directly or indirectly, 10 percent or more of the
+ outstanding equity securities or any person responsible for the conduct of the applicant’s lending or financing activities or for administering PACE programs for the applicant in this state. Upon the filing of an application pursuant to Section 22102 and the payment of the fees, the commissioner shall investigate the person responsible for the lending or financing activity of the licensee, or for administering one or more PACE programs for the licensee, at the new location described in the application. The investigation may be limited to information that was not included in prior applications filed pursuant to this division. If the commissioner determines that the applicant has satisfied this division and does not find facts constituting reasons for denial under Section 22109, the commissioner shall issue and deliver a license to the applicant.
+
+(b) For the purposes of this section, “principal officers” shall mean president, chief executive officer, treasurer, and chief financial officer, as may be applicable, and any other officer with direct responsibility for the conduct of the applicant’s lending or financing activities or for PACE program administration for the applicant within the state.
+
+(c) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 13.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22105.1.
@@ -32930,7 +33363,26 @@ The commissioner shall regularly report violations of this division, as well as 
 (c) This section shall
  become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 35) and added by Stats. 2017, Ch. 475, Sec. 36.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 35) and added by Stats. 2017, Ch. 475, Sec. 36.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22106.
+
+(a) The finance lender, broker, commercial financing provider, commercial financing broker, or program administrator license shall state the name of the licensee, and if the licensee is a partnership, the names of its general partners, and if a corporation or an association, the date and place of its incorporation or organization, and the address of the licensee’s principal business location. On the approval and licensing of a location pursuant to Section 22101 or 22102, the commissioner shall issue an original license endorsed to show the address of the authorized location and, if applicable, the name of the subsidiary corporation licensed to operate the location. The license shall state whether the licensee is licensed as a finance lender,
+ broker, commercial financing provider, commercial financing broker, or program administrator.
+
+(b) (1) An application for a license for a business location outside this state shall constitute an agreement by the applicant to do all of the following:
+
+(A) Make the licensee’s books, accounts, papers, records, and files available to the commissioner or the commissioner’s representatives in this state.
+
+(B) Pay the reasonable expenses for travel, meals, and lodging of the commissioner or the commissioner’s representatives incurred during any investigation or examination made at the licensee’s location outside this state.
+
+(2) A licensee located
+ outside this state is not required to maintain books and records regarding licensed loans or licensed commercial financing transactions separate from those for other loans or other commercial financing transactions if the licensed loans or licensed commercial financing transactions can be readily identified.
+
+(c) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 14.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22107.
@@ -32950,7 +33402,29 @@ The commissioner shall regularly report violations of this division, as well as 
 
 (g) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 37) and added by Stats. 2017, Ch. 475, Sec. 38.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 37) and added by Stats. 2017, Ch. 475, Sec. 38.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22107.
+
+(a) Each finance lender, broker, commercial financing provider, commercial financing broker, or program administrator licensee shall pay to the commissioner its pro rata share of all costs and expenses, including the costs and expenses associated with the licensing of mortgage loan originators it employs, reasonably incurred in the administration of this division, as estimated by the commissioner, for the ensuing year and any deficit actually incurred or anticipated in the administration of the program in the year in which the assessment is made. The pro rata share shall be the proportion that a licensee’s gross income bears to the aggregate gross income of all licensees as shown by the annual financial reports to the commissioner, for the
+ costs and expenses remaining after the amount assessed pursuant to subdivision (c).
+
+(b) On or before September 30 in each year, the commissioner shall notify each licensee of the amount assessed and levied against it and that amount shall be paid by October 31. If payment is not made by October 31, the commissioner shall assess and collect a penalty, in addition to the assessment, of 1 percent of the assessment for each month or part of a month that the payment is delayed or withheld.
+
+(c) In the levying and collection of the assessment, a licensee shall neither be assessed for nor be permitted to pay less than two hundred fifty dollars ($250) per licensed location per year.
+
+(d) If a licensee fails to pay the assessment on or
+ before October 31, the commissioner may by order summarily suspend or revoke the certificate issued to the licensee. If, after an order is made, a request for a hearing is filed in writing within 30 days, and a hearing is not held within 60 days thereafter, the order is deemed rescinded as of its effective date. During any period when its certificate is revoked or suspended, a finance lender, broker, commercial financing provider, commercial financing broker, or program administrator licensee and any mortgage loan originator licensee employed by the finance lender or broker shall not conduct business pursuant to this division except as may be permitted by order of the commissioner. However, the revocation, suspension, or surrender of a certificate shall not affect the powers of the commissioner as provided in this division.
+
+(e) The
+ commissioner shall, by rule, establish the timelines, fees, and assessments applicable to applicants for original mortgage loan originator licenses, license renewals, and license changes under this division.
+
+(f) Notwithstanding subdivisions (a) to (e), inclusive, the commissioner may by rule require licensees to pay assessments through the Nationwide Mortgage Licensing System and Registry.
+
+(g) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 15.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22108.
@@ -32984,7 +33458,29 @@ The commissioner shall regularly report violations of this division, as well as 
 (d) This section shall become operative on January 1,
  2019.
 
-(History: Repealed (in Sec. 39) and added by Stats. 2017, Ch. 475, Sec. 40.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 39) and added by Stats. 2017, Ch. 475, Sec. 40.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22109.
+
+(a) Upon reasonable notice and opportunity to be heard, the commissioner may deny the application for a finance lender, broker, commercial financing provider, commercial financing broker, or program administrator license for any of the following reasons:
+
+(1) A false statement of a material fact has been made in the application.
+
+(2) The applicant or an officer, director, general partner, person responsible for the applicant’s lending or financing activities or administering PACE programs for the applicant in this state, or person owning or controlling, directly or indirectly, 10 percent or more of the outstanding
+ interests or equity securities of the applicant has, within the last 10 years, been convicted of or pleaded nolo contendere to a crime, or committed an act involving dishonesty, fraud, or deceit, if the crime or act is substantially related to the qualifications, functions, or duties of a person engaged in business in accordance with this division.
+
+(3) The applicant or an officer, director, general partner, person responsible for the applicant’s lending or financing activities or administering PACE programs for the applicant in this state, or person owning or controlling, directly or indirectly, 10 percent or more of the outstanding interests or equity securities of the applicant has violated any provision of this division or the rules thereunder or any similar regulatory scheme of the State of California or a foreign jurisdiction.
+
+(4) The applicant employs a mortgage loan originator who is not licensed, or has not initiated an application to become licensed, pursuant to this division.
+
+(b) The application shall be considered withdrawn within the meaning of this section if the applicant fails to respond to a written notification of a deficiency in the application within 90 days of the date of the notification.
+
+(c) The commissioner shall, within 60 days from the filing of a full and complete application for a license with the fees, either issue a license or file a statement of issues prepared in accordance with Chapter 5 (commencing with Section 11500) of Part 1 of Division 3 of Title 2 of the Government Code.
+
+(d) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 16.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22109.1.
@@ -33173,7 +33669,22 @@ All money paid or collected under this division shall be deposited in the State 
 (c) The commissioner may by rule require a higher bond amount
  for a licensee who employs one or more mortgage loan originators and who makes or arranges residential mortgage loans, based on the dollar amount of residential mortgage loans originated by that licensee and any mortgage loan originators employed by that licensee. Every mortgage loan originator employed by the licensee shall be covered by the surety bond.
 
-(History: Amended by Stats. 2010, Ch. 287, Sec. 10.   (SB 1137)   Effective January 1, 2011.)
+(History: Amended by Stats. 2010, Ch. 287, Sec. 10.   (SB 1137)   Effective January 1, 2011.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22112.
+
+(a) A licensee shall maintain a surety bond in accordance with this subdivision in a minimum amount of twenty-five thousand dollars ($25,000). The bond shall be payable to the commissioner and issued by an insurer authorized to do business in this state. An original surety bond, including any and all riders and endorsements executed subsequent to the effective date of the bond, shall be filed with the commissioner within 10 days of execution. For licensees with multiple licensed locations, only one surety bond is required. The bond shall be used for the recovery of expenses, fines, and fees levied by the commissioner in accordance with this division or for losses or damages incurred by borrowers, recipients, or consumers as the result of a
+ licensee’s noncompliance with the requirements of this division.
+
+(b) When an action is commenced on a licensee’s bond, the commissioner may require the filing of a new bond. Immediately upon recovery of any action on the bond, the licensee shall file a new bond. Failure to file a new bond within 10 days of the recovery on a bond, or within 10 days after notification by the commissioner that a new bond is required, constitutes sufficient grounds for the suspension or revocation of the license.
+
+(c) The commissioner may by rule require a higher bond amount for a licensee who employs one or more mortgage loan originators and who makes or arranges residential mortgage loans, based on the dollar amount of residential mortgage loans originated by that licensee and any mortgage loan
+ originators employed by that licensee. Every mortgage loan originator employed by the licensee shall be covered by the surety bond.
+
+(d) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 17.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 
@@ -33195,7 +33706,20 @@ The commissioner may make general rules and regulations and specific rulings, de
 
 (c) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 41) and added by Stats. 2017, Ch. 475, Sec. 42.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 41) and added by Stats. 2017, Ch. 475, Sec. 42.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22151.
+
+(a) A finance lender license, broker license, commercial financing provider license, commercial financing broker license, program administrator license, and the license of every mortgage loan originator employed by a lender or finance broker, along with any currently effective order of the commissioner approving a different name pursuant to Section 22155, shall be conspicuously posted in the place of business authorized by the license.
+
+(b) A license is not transferable or assignable. A license issued to a partnership or a limited partnership is not transferred or assigned within the meaning of this section by the death, withdrawal, or admission of a partner, general partner, or
+ limited
+ partner, unless the death, withdrawal, or admission dissolves the partnership to which the license was issued.
+
+(c) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 18.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22152.
@@ -33216,7 +33740,18 @@ The commissioner may make general rules and regulations and specific rulings, de
 
 (c) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 45) and added by Stats. 2017, Ch. 475, Sec. 46.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 45) and added by Stats. 2017, Ch. 475, Sec. 46.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22153.
+
+(a) If a finance lender, broker, commercial financing provider, commercial financing broker, or program administrator licensee seeks to change its place of business to a street address other than that designated in its license, the licensee shall provide notice to the commissioner at least 10 days before the change. The commissioner shall notify the licensee within 10 days if the commissioner disapproves the change, and if the commissioner does not notify the licensee of disapproval within 10 days, the change in address shall be deemed approved. The commissioner may require an applicant to submit its application to change its place of business through the Nationwide Mortgage Licensing System and Registry.
+
+(b) If notice is not given at least 10 days before the change of a street address of a place of business, as required by subdivision (a), or notice is not given at least 10 days before engaging in business at a new location, as required by Section 22102, the commissioner may assess a civil or administrative penalty on the licensee not to exceed five hundred dollars ($500).
+
+(c) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 19.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22154.
@@ -33258,7 +33793,17 @@ Subject to Section 22157.1, a finance lender, broker, mortgage loan originator, 
 
 (b) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 51) and added by Stats. 2017, Ch. 475, Sec. 52.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 51) and added by Stats. 2017, Ch. 475, Sec. 52.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22156.
+
+(a) Finance lender, broker, commercial financing provider, commercial financing broker, program administrator, and mortgage loan originator licensees shall keep and use in their business, books, accounts, and records which will enable the commissioner to determine if the licensee is complying with the provisions of this division and with the rules and regulations made by the commissioner. On any loan secured by real property in which loan proceeds were disbursed to an independent escrowholder, the licensee shall retain records and documents as set forth by rules of the commissioner adopted pursuant to Section 22150. Upon request of the commissioner, licensees shall file an authorization for disclosure to the commissioner of financial records
+ of the licensed business pursuant to Section 7473 of the Government Code.
+
+(b) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 20.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22157.
@@ -33269,7 +33814,19 @@ Subject to Section 22157.1, a finance lender, broker, mortgage loan originator, 
 
 (c) This section shall become operative on January 1, 2019.
 
-(History: Amended (as added by Stats. 2017, Ch. 475, Sec. 54) by Stats. 2018, Ch. 813, Sec. 4.   (AB 2063)   Effective January 1, 2019.)
+(History: Amended (as added by Stats. 2017, Ch. 475, Sec. 54) by Stats. 2018, Ch. 813, Sec. 4.   (AB 2063)   Effective January 1, 2019.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22157.
+
+(a) Finance lender, broker, commercial financing provider, commercial financing broker, and mortgage loan originator licensees shall preserve their books, accounts, and records, if any, for at least three years after making the final entry on any loan or commercial financing transaction recorded therein.
+
+(b) Except as otherwise specified by applicable law, including paragraph (3) of subdivision (b) of Section 5913 of the Streets and Highways Code, program administrator licensees shall preserve their books, accounts, and records for at least three years after the extinguishment of a PACE assessment is recorded therein.
+
+(c) The
+ amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 21.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22157.1.
@@ -33310,7 +33867,51 @@ Subject to Section 22157.1, a finance lender, broker, mortgage loan originator, 
 (8) All books, records, and persons that the commissioner is entitled to examine, inspect, or interview shall be made available to the commissioner at a licensed
  location.
 
-(History: Added by Stats. 2022, Ch. 181, Sec. 3.   (AB 2001)   Effective January 1, 2023.)
+(History: Added by Stats. 2022, Ch. 181, Sec. 3.   (AB 2001)   Effective January 1, 2023.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22157.1.
+
+(a) For purposes of this section:
+
+(1) “Encrypted” has the same meaning as provided in paragraph (4) of subdivision (i) of Section 1798.82 of the Civil Code.
+
+(2) “Remote location” means a personal residence or a temporary, nonpublic location not owned or leased by the licensee or an affiliate of the licensee that is not simultaneously accessible by anyone other than a single employee and individuals who maintain a common household with the employee.
+
+(b) A licensee may designate an employee, when acting within the scope of employment, to perform work on the licensee’s
+ behalf at a remote location if the licensee does all of the following:
+
+(1) Prohibits in-person consumer interactions, including the physical receipt of cash or other monetary value or the disbursement of loan or commercial financing transaction proceeds, at a remote location and does not designate a remote location to the public as a business location.
+
+(2) Prohibits records required pursuant to Section 22156 from being physically mailed to, shipped to, or stored at a remote location except for storage on an encrypted device or encrypted media.
+
+(3) Prohibits the physical receipt of mail related to the licensee’s licensed business at a remote location.
+
+(4) Prohibits a consumer’s personal information from being physically stored at a remote location except for storage on an encrypted device or encrypted media.
+
+(5) Provides an employee working at a remote location with appropriate equipment, which may include encrypted devices, virtual private networks, and similar technology, to perform work and safeguard licensee records and consumer personal information.
+
+(6) Adopts and adheres to appropriate, as determined by the department, written policies and procedures to supervise and maintain appropriate control over the work of employees at remote locations and safeguard the licensee’s records and consumer personal information in connection with work at a remote location, including, but not limited to, all of the following
+ elements:
+
+(A) Employee data security training.
+
+(B) Maintenance of security logs of remote logins.
+
+(C) Procedures designed to detect suspicious logins or attempted logins and to suspend access by potentially compromised accounts or equipment.
+
+(D) Data breach response procedures.
+
+(7) (A) Records telephone calls with consumers conducted from a remote location to the same extent as telephone calls with consumers conducted from licensed locations.
+
+(B) This paragraph does not require telephone call recording if the licensee
+ does not do so in the normal course of business for the employee or business in question.
+
+(8) All books, records, and persons that the commissioner is entitled to examine, inspect, or interview shall be made available to the commissioner at a licensed location.
+
+(c) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 22.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22158.
@@ -33334,7 +33935,26 @@ Nothing contained in Sections 22156 and 22157 shall require the maintenance or p
 
 (e) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 55) and added by Stats. 2017, Ch. 475, Sec. 56.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 55) and added by Stats. 2017, Ch. 475, Sec. 56.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22159.
+
+(a) (1) Each finance lender, broker, commercial financing provider, commercial financing broker, and program administrator licensee shall file an annual report with the commissioner, on or before March 15, giving the relevant information that the commissioner reasonably requires concerning the business and operations conducted by the licensee or authorized by the program administrator licensee within the state during the preceding calendar year for each licensed place of business. The individual annual reports filed pursuant to this section shall be made available to the public for inspection except, upon request in the annual report to the commissioner, the balance sheet contained in the annual report of a sole proprietor
+ or any other nonpublicly traded person. The report shall be made under oath and in the form prescribed by the commissioner.
+
+(2) As used in this subdivision, “nonpublicly traded person” means a person with securities owned by 35 or fewer individuals.
+
+(b) A licensee shall make other special reports required by the commissioner.
+
+(c) The commissioner may require a licensee that employs one or more mortgage loan originators to submit to the Nationwide Mortgage Licensing System and Registry reports of condition, which shall be in the form and shall contain the information as the Nationwide Mortgage Licensing System and Registry may require.
+
+(d) The commissioner may
+ by rule or order require a mortgage loan originator to submit reports of condition to the Nationwide Mortgage Licensing System and Registry, in lieu of the reports of condition required of the mortgage loan originator’s employer pursuant to subdivision (c).
+
+(e) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 23.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22159.5.
@@ -33376,7 +33996,32 @@ The commissioner shall make and file annually with the Department of Financial P
 
 (b) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 57) and added by Stats. 2017, Ch. 475, Sec. 58.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 57) and added by Stats. 2017, Ch. 475, Sec. 58.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22161.
+
+(a) A person subject to this division shall not do any of the following:
+
+(1) Make a materially false or misleading statement or representation to a borrower or recipient about the terms or conditions of that borrower’s loan or that recipient’s commercial financing transaction when making or brokering the loan or commercial financing transaction.
+
+(2) Make a materially false or misleading statement or representation to a property owner about the terms or conditions of an assessment contract.
+
+(3) Advertise, print, display, publish, distribute, or broadcast, or
+ cause or permit to be advertised, printed, displayed, published, distributed, or broadcast in any manner, any statement or representation with regard to the business subject to the provisions of this division, including the rates, terms, or conditions for making or negotiating loans, making or negotiating commercial financing transactions, or for making or negotiating assessment contracts, that is false, misleading, or deceptive, or that omits material information that is necessary to make the statements not false, misleading, or deceptive, or in the case of a licensee, that refers to the supervision of the business by the state or any department or official of the state.
+
+(4) Commit an act in violation of Section 1695.13 of the Civil Code.
+
+(5) Engage in any act in violation of
+ Section 17200 of the Business and Professions Code.
+
+(6) Knowingly misrepresent, circumvent, or conceal, through subterfuge or device, any material aspect or information regarding a transaction to which the person is a party.
+
+(7) Commit an act that constitutes fraud or dishonest dealings.
+
+(b) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 24.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22162.
@@ -33387,7 +34032,19 @@ The commissioner shall make and file annually with the Department of Financial P
 
 (c) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 59) and added by Stats. 2017, Ch. 475, Sec. 60.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 59) and added by Stats. 2017, Ch. 475, Sec. 60.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22162.
+
+(a) A finance lender, broker, commercial financing provider, commercial financing broker, or mortgage loan originator licensee shall not place an advertisement disseminated primarily in this state for a loan or commercial financing transaction unless the licensee discloses in the printed text of the advertisement, or in the oral text in the case of a radio or television advertisement, the license under which the loan or commercial financing transaction would be made or arranged.
+
+(b) A program administrator licensee shall not place an advertisement disseminated primarily in this state for an assessment contract unless the licensee discloses in the printed text of the advertisement,
+ or in the oral text in the case of a radio or television advertisement, the license under which the assessment contract would be administered.
+
+(c) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 25.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22163.
@@ -33405,7 +34062,17 @@ The commissioner shall make and file annually with the Department of Financial P
 
 (b) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 63) and added by Stats. 2017, Ch. 475, Sec. 64.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 63) and added by Stats. 2017, Ch. 475, Sec. 64.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22164.
+
+(a) If any person engaged in the business regulated by this division refers in any advertising to rates of interest, charges, or cost of loans, commercial financing transactions, or assessment contracts, the commissioner shall require that the rates, charges, or costs are stated fully and clearly in the manner that the commissioner deems necessary to give adequate information to prospective borrowers or property owners. If the rates or costs advertised do not apply to loans or assessment contracts of all classes made or negotiated by the person, this fact shall be clearly indicated in the advertisement.
+
+(b) The amendments made to this section by the act adding this
+ subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 26.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22165.
@@ -33429,6 +34096,15 @@ A licensed finance lender may act as a broker as defined in Section 22004 at its
 (History: Added by Stats. 1994, Ch. 1115, Sec. 2.   Effective January 1, 1995.   Operative July 1, 1995, by Sec. 5 of Ch. 1115.)
 -------------------------------------------
 
+22167.1.
+
+(a) A licensed commercial financing provider may act as a commercial financing broker at its licensed place of business without obtaining an additional license as a commercial financing broker under this division only if the licensee has notified the commissioner of the action in writing.
+
+(b) This section shall become operative on January 1, 2028.
+
+(History: Added by Stats. 2026, Ch. 823, Sec. 27.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
+-------------------------------------------
+
 22168.
 
 (a) The commissioner may, after appropriate notice and opportunity for hearing, suspend for a period not to exceed 12 months or bar a person from any position of employment with a licensee if the commissioner finds that the person has willfully used or claimed without authority a designation or certification of special education, practice, or skill that the person has not attained, or willfully held out to the public a confusingly similar designation or certification for the purpose of misleading the public regarding his or her qualifications or experience.
@@ -33443,7 +34119,24 @@ A licensed finance lender may act as a broker as defined in Section 22004 at its
 
 (e) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 65) and added by Stats. 2017, Ch. 475, Sec. 66.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 65) and added by Stats. 2017, Ch. 475, Sec. 66.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22168.
+
+(a) The commissioner may, after appropriate notice and opportunity for hearing, suspend for a period not to exceed 12 months or bar a person from any position of employment with a licensee if the commissioner finds that the person has willfully used or claimed without authority a designation or certification of special education, practice, or skill that the person has not attained, or willfully held out to the public a confusingly similar designation or certification for the purpose of misleading the public regarding the person’s qualifications or experience.
+
+(b) Within 15 days from the date of a notice of intention to issue an order pursuant to subdivision (a), the person may request a
+ hearing under the Administrative Procedure Act (Chapter 5 (commencing with Section 11500) of Part 1 of Division 3 of Title 2 of the Government Code). Upon receiving a request, the matter shall be set for hearing to commence within 30 days after receipt unless the person subject to this division consents to a later date. If no hearing is requested within 15 days after the mailing or service of the notice and none is ordered by the commissioner, the failure to request a hearing shall constitute a waiver of the right to a hearing.
+
+(c) Upon receipt of a notice of intention to issue an order pursuant to subdivision (a), the person who is the subject of the proposed order is immediately prohibited from engaging in any activities subject to licensure under this division.
+
+(d) Persons suspended or barred under this section are prohibited from participating in any business activity of a licensed finance lender, broker, commercial financing provider, commercial financing broker, program administrator, or mortgage loan originator, and from engaging in any business activity on the premises where a licensed finance lender, broker, commercial financing provider, commercial financing broker, program administrator, or mortgage loan originator is conducting its business. This subdivision does not prohibit suspended or barred persons from having their personal transactions processed by a licensed finance lender, broker, commercial financing provider, commercial financing broker, mortgage loan originator, or program administrator.
+
+(e) The amendments made to this section by the act adding this subdivision
+ shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 28.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22169.
@@ -33465,7 +34158,28 @@ A licensed finance lender may act as a broker as defined in Section 22004 at its
 
 (e) This section shall become operative on January 1, 2019.
 
-(History: Amended by Stats. 2023, Ch. 100, Sec. 3.   (AB 1312)   Effective January 1, 2024.)
+(History: Amended by Stats. 2023, Ch. 100, Sec. 3.   (AB 1312)   Effective January 1, 2024.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22169.
+
+(a) The commissioner may, after appropriate notice and opportunity for hearing, by order, censure or suspend for a period not exceeding 12 months, or bar a person, including a mortgage loan originator, from any position of employment with, or management or control of, any finance lender, broker, commercial financing provider, commercial financing broker, program administrator, or any other person, if the commissioner finds either of the following:
+
+(1) That the censure, suspension, or bar is in the public interest and that the person has committed or caused a violation of this division or rule or order of the commissioner, which violation was either known or should have been known
+ by the person committing or causing it or has caused material damage to the finance lender, broker, commercial financing provider, commercial financing broker, program administrator, or mortgage loan originator, or to the public.
+
+(2) That the person has been convicted of or pleaded nolo contendere to any crime, or has been held liable in any civil action by final judgment, or any administrative judgment by any public agency, if that crime or civil or administrative judgment involved any offense involving dishonesty, fraud, or deceit, or any other offense reasonably related to the qualifications, functions, or duties of a person engaged in the business in accordance with the provisions of this division.
+
+(b) Within 15 days from the date of a notice of intention to issue an
+ order pursuant to subdivision (a), the person may request a hearing under the Administrative Procedure Act (Chapter 4.5 (commencing with Section 11400) of Part 1 of Division 3 of Title 2 of the Government Code). Upon receipt of a request, the matter shall be set for hearing to commence within 30 days after such receipt unless the person subject to this division consents to a later date. If no hearing is requested within 15 days after the mailing or service of such notice and none is ordered by the commissioner, the failure to request a hearing shall constitute a waiver of the right to a hearing.
+
+(c) Upon receipt of a notice of intention to issue an order pursuant to this section, the person who is the subject of the proposed order is immediately prohibited from engaging in any activities subject to licensure under the law.
+
+(d) Persons suspended or barred under this section are prohibited from participating in any business activity of a finance lender, broker, commercial financing provider, commercial financing broker, program administrator, or mortgage loan originator, and from engaging in any business activity on the premises where a finance lender, broker, commercial financing provider, commercial financing broker, program administrator, or mortgage loan originator is conducting business.
+
+(e) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 29.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22170.
@@ -35485,6 +36199,269 @@ As used in this division, “open-end credit program” means a licensee’s pla
 
 
 
+CHAPTER 3.1. Commercial Financing for Small Businesses [22655. - 22662.]
+
+
+
+  ARTICLE 1. Definitions [22655. - 22655.]
+
+22655.
+
+As used in this chapter:
+
+(a) “Accounts receivable purchase transaction” has the same meaning as defined in Section 22800.
+
+(b) “Annual percentage rate” or “APR” means an annualized rate calculated pursuant to Subchapter 3 (commencing with Section 900) of Chapter 3 of Title 10 of the California Code of Regulations.
+
+(c) “Asset-based lending transaction” has the same meaning as defined in Section 22800.
+
+(d) (1) “Charge” includes the aggregate interest, fees, bonuses, commissions, brokerage,
+ discounts, expenses, and other forms of costs charged, contracted for, or received by a licensee or any other person in connection with the investigating, arranging, negotiating, procuring, guaranteeing, making, servicing, collecting, and enforcing of a commercial financing transaction or forbearance of money, credit, goods, or things in action, or any other service rendered.
+
+(2) “Charge” includes a profit or advantage of any kind that a licensee may contract for, collect, receive, or obtain by a collateral sale, purchase, or agreement, in connection with negotiating, arranging, making, or otherwise in connection with any commercial financing transaction.
+
+(e) (1) “Commercial financing” means an accounts receivable purchase transaction, including factoring,
+ asset-based lending transaction, commercial loan, commercial open-end credit plan, or lease financing, intended by the recipient for use primarily for a purpose other than a personal, family, or household purpose.
+
+(2) For purposes of determining the primary purpose of the financing within the meaning of this subdivision, the provider may rely on any written statement of intended purposes signed by the recipient. The statement may be a separate statement signed by the recipient or may be contained in a loan application or other document signed by the recipient. The provider is not required to ascertain that the proceeds of the financing are used in accordance with the statement of intended purposes.
+
+(f) (1) “Commercial financing broker” means a person who is engaged
+ in the business of performing any of the following acts in connection with commercial financing made by a commercial financing provider:
+
+(A) Transmitting sensitive data about a prospective recipient to a commercial financing provider with the expectation of compensation in connection with making a referral.
+
+(B) Making a referral to a commercial financing provider under an agreement with the commercial financing provider that a prospective recipient referred by the person to the commercial financing provider meets certain criteria involving sensitive data.
+
+(C) Participating in a commercial financing negotiation between a commercial financing provider and prospective recipient.
+
+(D) Counseling, advising, or making recommendations to a prospective recipient about a commercial financing transaction based on the prospective recipient’s sensitive data.
+
+(E) (i) Subject to clause (ii), participating in the preparation of commercial financing documents, including, but not limited to, commercial financing applications, other than providing a prospective recipient blank copies of commercial financing documents.
+
+(ii) Transmitting information that is not sensitive data to a commercial financing provider at the request of a prospective recipient shall not, by itself, constitute participation in the preparation of commercial financing documents.
+
+(F) Communicating to a
+ prospective recipient a commercial financing provider’s commercial financing approval decisions.
+
+(G) Charging a fee to a prospective recipient for services related to a prospective recipient’s application for a commercial financing transaction from a commercial financing provider.
+
+(2) Notwithstanding paragraph (1), a person is not a “commercial financing broker” solely because they take any of the following actions:
+
+(A) Perform support tasks, including, but not limited to, typing, word processing, data entry, filing, billing, answering telephone calls, taking and receiving messages, and scheduling, in support of the performance by a broker of any of the activities described in subparagraphs (E) to (G), inclusive, of
+ paragraph (1).
+
+(B) Furnish a consumer report to a licensee by a consumer reporting agency in accordance with subsection (a) or (c) of Section 1681b of Title 15 of the United States Code.
+
+(C) Furnish a consumer credit report, as defined in Section 1785.3 of the Civil Code, to a licensee by a consumer credit reporting agency in accordance with subdivision (a) or paragraph (1) of subdivision (b) of Section 1785.11 of the Civil Code.
+
+(D) Furnish a prequalifying report, as defined in Section 1785.3 of the Civil Code, to a licensee by a consumer credit reporting agency in accordance with paragraph (2) of subdivision (b) of Section 1785.11 of the Civil Code.
+
+(E) Distribute or disseminate to a prospective recipient of a provider’s marketing materials or factual information about the provider, its lending activities, or its loan products, including, but not limited to, the provider’s interest rates, the provider’s minimum or maximum loan amounts or loan periods, or a general description of the provider’s underwriting criteria.
+
+(g) “Commercial financing provider” means a person who extends a specific offer of commercial financing to a recipient, including, but not limited to, a nondepository institution that enters into a written agreement with a depository institution to arrange for the extension of commercial financing by the depository institution to a recipient via an online lending platform administered by the nondepository institution.
+
+The
+ fact that a commercial financing provider extended a specific offer of commercial financing on behalf of a depository institution shall not be construed to mean that the commercial financing provider engaged in, or originated, that financing.
+
+(h) “Commercial loan” has the same meaning as defined in Section 22502.
+
+(i) “Commercial open-end credit plan” has the same meaning as defined in Section 22800.
+
+(j) “Factoring” has the same meaning as defined in Section 22800.
+
+(k) “Lease financing” has the same meaning as defined in Section 22800.
+
+(l) “Recipient” means a small business or small business
+ owner who is presented a specific commercial financing offer by a commercial financing provider that is equal to or less than five hundred thousand dollars ($500,000).
+
+(m) “Referral” means the introduction of a prospective recipient to a commercial financing provider, or the delivery of a prospective recipient’s contact information to a commercial financing provider, for the purpose of making an introduction.
+
+(n) “Sensitive data” means any of the following:
+
+(1) A bank account number.
+
+(2) A bank statement.
+
+(3) A credit or debit card account number.
+
+(4) A credit score, as defined in Section 1785.15.1 of the Civil Code.
+
+(5) All of, or a portion of, a social security number.
+
+(6) Personal or business income information, including information self-reported by the person.
+
+(7) A taxpayer or employer identification number.
+
+(o) (1) “Small business” means a business entity organized for profit with annual gross receipts of no more than sixteen million dollars ($16,000,000) or the annual gross receipt level as biennially adjusted by the Department of General Services in accordance with Section 14837 of the Government Code, whichever is greater.
+
+(2) For purposes of determining a business entity’s annual gross receipts, a licensee may rely on any relevant written representation by the business entity, including information provided in any application or agreement for commercial financing.
+
+(History: Added by Stats. 2026, Ch. 823, Sec. 30.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, pursuant to Section 22662.)
+-------------------------------------------
+
+
+
+  ARTICLE 2. Exemptions [22656. - 22657.]
+
+22656.
+
+This chapter does not apply to any of the following:
+
+(a) A commercial financing provider that is a lender regulated under Chapter 23 (commencing with Section 2001) of Title 12 of the United States Code.
+
+(b) A commercial financing transaction secured by real property.
+
+(c) A commercial financing transaction in which the recipient is either of the following:
+
+(1) A dealer, as defined in Section 285 of the Vehicle Code, or an affiliate of a dealer.
+
+(2) A vehicle rental company, or an affiliate of a vehicle rental
+ company, pursuant to a specific commercial financing offer or commercial open-end credit plan of at least fifty thousand dollars ($50,000), including a commercial loan made pursuant to that commercial financing transaction.
+
+(d) A person who makes one or fewer commercial financing transactions in the state in a 12-month period.
+
+(e) A person who makes five or fewer commercial financing transactions in the state in a 12-month period that are incidental to the business of the person relying upon the exemption.
+
+(History: Added by Stats. 2026, Ch. 823, Sec. 30.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, pursuant to Section 22662.)
+-------------------------------------------
+
+22657.
+
+Sections 22152, 22154, and 22155 do not apply to a commercial financing transaction or to a licensed commercial financing provider or licensed commercial financing broker in connection with any commercial financing transaction.
+
+(History: Added by Stats. 2026, Ch. 823, Sec. 30.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, pursuant to Section 22662.)
+-------------------------------------------
+
+
+
+  ARTICLE 3. Regulations [22658. - 22661.]
+
+22658.
+
+A commercial financing agreement is not enforceable unless any of the following requirements is met:
+
+(a) The person providing the commercial financing transaction is a licensed commercial financing provider.
+
+(b) The person providing the commercial financing transaction has submitted a complete application and is awaiting approval or denial pursuant to subdivision (b) of Section 22100.6.
+
+(c) The commercial financing transaction was entered into prior to January 1, 2028.
+
+(History: Added by Stats. 2026, Ch. 823, Sec. 30.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, pursuant to Section 22662.)
+-------------------------------------------
+
+22659.
+
+(a) A commercial financing provider or a commercial financing broker shall not take a confession of judgment or any power of attorney at any time before a default by a recipient under the terms of a commercial financing transaction agreement or contract.
+
+(b) A commercial financing transaction found to be unconscionable pursuant to Section 1670.5 of the Civil Code shall be deemed to be in violation of this division and subject to the remedies specified in this division.
+
+(c) A commercial financing provider or a commercial financing broker shall not include a provision in a contract or agreement with a recipient that limits or restricts the recipient from disclosing information that the recipient gains
+ from the recipient’s business activities with the commercial financing provider, including, but not limited to, terms or conditions of a product or service offered by the commercial financing provider.
+
+(d) A commercial financing broker shall clearly and conspicuously display on their internet website the average and maximum annual percentage rates for the commercial financing transactions facilitated by them in the most recent calendar year.
+
+(History: Added by Stats. 2026, Ch. 823, Sec. 30.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, pursuant to Section 22662.)
+-------------------------------------------
+
+22660.
+
+(a) For purposes of this section:
+
+(1) “Amount financed” has the same meaning as defined in Section 900 of Title 10 of the California Code of Regulations.
+
+(2) “Type of commercial financing” means the types of commercial financing listed in subdivision (a) of Section 917 of Title 10 of the California Code of Regulations.
+
+(b) Except as provided in subdivision (c) or (d), on or before March 15 of each year, beginning in 2029, a commercial financing provider shall file electronically through the department’s internet website a report verified by an
+ authorized officer containing all of the following information for activity during the preceding calendar year:
+
+(1) The commercial financing provider’s identifying and contact information, including name, any fictitious business names, entity type, mailing address, telephone number, email address, internet website address, and designated contact person.
+
+(2) By type of commercial financing, the total number of commercial financing transactions and total dollar amount financed with recipients.
+
+(3) By type of commercial financing, the number of commercial financing transactions with recipients for each of the following amounts financed:
+
+(A) Ten thousand
+ dollars ($10,000) or less.
+
+(B) Over ten thousand dollars ($10,000) but not over twenty-five thousand dollars ($25,000).
+
+(C) Over twenty-five thousand dollars ($25,000) but not over fifty thousand dollars ($50,000).
+
+(D) Over fifty thousand dollars ($50,000) but not over one hundred thousand dollars ($100,000).
+
+(E) Over one hundred thousand dollars ($100,000) but not over two hundred fifty thousand dollars ($250,000).
+
+(F) Over two hundred fifty thousand dollars ($250,000) but not over five hundred thousand dollars ($500,000).
+
+(4) (A) Except as provided in subparagraph (B), by type of commercial financing and for each interval described in paragraph (3), the minimum, maximum, average, and median annual percentage rate disclosed in disclosures required to comply with
+ subdivision (a) of Section 920 of Title 10 of the California Code of Regulations.
+
+(B) For a given type of commercial financing and interval, if the commercial financing provider did not provide any disclosures required to comply with subdivision (a) of Section 920 of Title 10 of the California Code of Regulations, the commercial financing provider shall indicate that on the report and is not required to calculate or report that information.
+
+(c) A commercial financing provider shall not include in the report required by subdivision (a) information for commercial loan activity conducted under the authority of Chapter 1 (commencing with Section 22000) or Chapter 3 (commencing with Section 22500).
+
+(d) For purposes of this section, if a commercial financing does not meet any of the types of commercial financing, the commercial financing provider shall include the transaction as an “other” type.
+
+(History: Added by Stats. 2026, Ch. 823, Sec. 30.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, pursuant to Section 22662.)
+-------------------------------------------
+
+22661.
+
+(a) It is unlawful for a commercial financing provider or commercial financing broker to engage or have engaged in any unlawful, unfair, deceptive, or abusive act or practice in connection with the offering or provision of commercial financing or commercial financing brokering services to a recipient.
+
+(b) For purposes of subdivision (a), an act or practice is unfair if either of the following conditions is met:
+
+(1) It meets all of the following conditions:
+
+(A) The act or practice causes or is likely to cause substantial injury to recipients.
+
+(B) The injury is not reasonably avoidable by recipients.
+
+(C) The injury is not outweighed by countervailing benefits to recipients or to competition.
+
+(2) It is unfair in accordance with Section 17200 of the Business and Professions Code and the case law thereunder.
+
+(c) For purposes of subdivision (a), an act or practice, including, but not limited to, a representation or an omission, is deceptive if either of the following conditions is met:
+
+(1) It meets all of the following conditions:
+
+(A) The act or practice misleads or is likely to mislead the
+ recipient.
+
+(B) The recipient’s interpretation of the act or practice is reasonable under the circumstances.
+
+(C) The act or practice is material.
+
+(2) It is deceptive in accordance with Section 17200 of the Business and Professions Code and the case law thereunder.
+
+(d) For purposes of subdivision (a) an act or practice is abusive if either of the following conditions is met:
+
+(1) It materially interferes with the ability of a recipient to understand a term or condition of commercial financing or commercial financing brokering services.
+
+(2) It takes unreasonable advantage of any of the following:
+
+(A) A lack of understanding on the part of the recipient of the material risks, costs, or conditions of the commercial financing or commercial financing brokering services.
+
+(B) The inability of the recipient to protect its interests in selecting or using commercial financing.
+
+(C) The reasonable reliance by the recipient on a commercial financing provider or commercial financing broker to act in the interests of the recipient.
+
+(History: Added by Stats. 2026, Ch. 823, Sec. 30.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, pursuant to Section 22662.)
+-------------------------------------------
+
+
+
+  ARTICLE 4. Operative Date [22662. - 22662.]
+
+22662.
+
+This chapter shall become operative on January 1, 2028.
+
+(History: Added by Stats. 2026, Ch. 823, Sec. 30.   (AB 2116)   Effective January 1, 2027.)
+-------------------------------------------
+
+
+
 CHAPTER 3.5. Program Administrators [22680. - 22697.]
 
 22680.
@@ -35926,7 +36903,21 @@ CHAPTER 4. Revocation and Penalties [22700. - 22780.1.]
 
 (d) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 72) and added by Stats. 2017, Ch. 475, Sec. 73.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 72) and added by Stats. 2017, Ch. 475, Sec. 73.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22700.
+
+(a) Finance lender, broker, commercial financing provider, commercial financing broker, and program administrator licenses issued under this division shall remain in effect until they are surrendered, revoked, or suspended.
+
+(b) Mortgage loan originator licenses issued under this division shall be renewed annually upon the payment of an annual assessment, and, if renewed by the licensee, shall remain in effect until they are surrendered, revoked, or suspended.
+
+(c) Surrender of a license becomes effective 30 days after receipt of an application to surrender the license or within a shorter period of time that the commissioner may
+ determine, unless a revocation or suspension proceeding is pending when the application is filed or a proceeding to revoke or suspend or to impose conditions upon the surrender is instituted within 30 days after the application is filed. If a proceeding is pending or instituted, surrender of a license becomes effective at the time and upon the conditions that the commissioner determines.
+
+(d) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 31.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22701.
@@ -35935,7 +36926,17 @@ CHAPTER 4. Revocation and Penalties [22700. - 22780.1.]
 
 (b) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 74) and added by Stats. 2017, Ch. 475, Sec. 75.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 74) and added by Stats. 2017, Ch. 475, Sec. 75.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22701.
+
+(a) For the purpose of discovering violations of this division or securing information required by the commissioner in the administration and enforcement of this division, the commissioner may at any time investigate the loans, commercial financing transactions, assessment contracts, and business, and examine the books, accounts, records, and files used in the business, of every person engaged in the business of a finance lender, broker, commercial financing provider, commercial financing broker, or program administrator, whether the person acts or claims to act as principal or agent, or under or without the authority of this division. For the purpose of examination, the commissioner and the commissioner’s representatives shall have free
+ access to the offices and places of business, books, accounts, papers, records, files, safes, and vaults of all these persons.
+
+(b) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 32.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22702.
@@ -36058,7 +37059,22 @@ Any licensee may surrender any license by delivering to the commissioner written
 
 (b) Notwithstanding subdivision (a), if, after an investigation, the commissioner has reasonable grounds to believe that a person is conducting or has conducted business in an unsafe or injurious manner, the commissioner shall, by written order addressed to that person, direct the discontinuance of the unsafe or injurious practices. The order shall be effective immediately, but shall not become final except in accordance with the provisions of Section 22717.
 
-(History: Amended by Stats. 2022, Ch. 188, Sec. 15.   (AB 2433)   Effective January 1, 2023.)
+(History: Amended by Stats. 2022, Ch. 188, Sec. 15.   (AB 2433)   Effective January 1, 2023.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22712.
+
+(a) (1) Whenever, in the opinion of the commissioner, any person is engaged or has engaged in business as a finance lender, broker, commercial financing provider, commercial financing broker, program administrator, or mortgage loan originator, as defined in this division, without a license from the commissioner, or any licensee is violating or has violated any provision of this division, any provision of an order, or any regulation adopted pursuant to this division, the commissioner may order that person or licensee to desist and to refrain from engaging in the business or further continuing that violation. In addition, the commissioner may include a claim for ancillary relief. The ancillary relief may include, but not be
+ limited to, refunds, restitution or disgorgement, or damages on behalf of the persons injured by the act or practice constituting the subject matter of the action. If, within 30 days after the order is served, a written request for a hearing is filed and no hearing is held within 30 days thereafter, the order is rescinded.
+
+(2) For purposes of this subdivision, “licensee” includes a mortgage loan originator.
+
+(b) Notwithstanding subdivision (a), if, after an investigation, the commissioner has reasonable grounds to believe that a person is conducting or has conducted business in an unsafe or injurious manner, the commissioner shall, by written order addressed to that person, direct the discontinuance of the unsafe or injurious practices. The order shall be effective immediately
+ but shall not become final except in accordance with the provisions of Section 22717.
+
+(c) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 33.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22713.
@@ -36095,7 +37111,32 @@ Any licensee may surrender any license by delivering to the commissioner written
 
 (c) This section shall become operative on January 1, 2019.
 
-(History: Repealed (in Sec. 80) and added by Stats. 2017, Ch. 475, Sec. 81.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.)
+(History: Repealed (in Sec. 80) and added by Stats. 2017, Ch. 475, Sec. 81.   (AB 1284)   Effective October 4, 2017.   Section operative January 1, 2019, by its own provisions.   Superseded on January 1, 2028; see amendment by Stats. 2026, Ch. 823.)
+-------------------------------------------
+
+22714.
+
+(a) The commissioner shall suspend or revoke any license, upon notice and reasonable opportunity to be heard, if the commissioner finds any of the following:
+
+(1) The licensee has failed to comply with any demand, ruling, or requirement of the commissioner made pursuant to and within the authority of this division.
+
+(2) The licensee has violated any provision of this division or any rule or regulation made by the commissioner under and within the authority of this division.
+
+(3) A fact or condition exists that, if it had existed at the time of the original
+ application for the license, reasonably would have warranted the commissioner in refusing to issue the license originally.
+
+(4) There has been repeated failure by the finance lender, when making or negotiating loans, to take into consideration in determining the size and duration of loans, the financial ability of the borrower to repay the loan in the time and manner provided in the loan contract, or to refinance the loan at maturity.
+
+(5) There has been repeated failure by the program administrator, when administering assessment contracts, to take into consideration in determining the size and duration of the assessment contracts, the property owner’s ability to meet the annual PACE obligations in the time and manner provided in the contract.
+
+(6) There has been repeated failure by the commercial financing provider, when making or negotiating commercial financing transactions, to take into consideration in determining the size, duration, and repayment features, the financial ability of the recipient to repay the commercial financing transaction in the time and manner provided in the commercial financing agreement or contract or to refinance the commercial financing transaction at maturity.
+
+(b) A master license shall not be suspended or revoked pursuant to this section as a result of any action or failure to act by a subsidiary licensee unless grounds exist for the suspension or revocation of the master license pursuant to this section. An order suspending or revoking a license or imposing sanctions against a licensee shall not affect other licensed locations unless
+ expressly stated in the order.
+
+(c) The amendments made to this section by the act adding this subdivision shall become operative on January 1, 2028.
+
+(History: Amended by Stats. 2026, Ch. 823, Sec. 34.   (AB 2116)   Effective January 1, 2027.   Operative January 1, 2028, by its own provisions.)
 -------------------------------------------
 
 22715.
@@ -36279,7 +37320,7 @@ A violation of Division 9.5 (commencing with Section 22800) by a licensee shall 
 
 ======================================================================
 
-DIVISION 9.5. COMMERCIAL FINANCING DISCLOSURES [22800. - 22807.]
+DIVISION 9.5. COMMERCIAL FINANCING DISCLOSURES [22800. - 22808.]
 
 22800.
 
@@ -36443,12 +37484,19 @@ No provision of this division imposes any liability on a provider as a result of
 
 22807.
 
+The commissioner may require that rates of charge be stated fully and clearly in the manner that the commissioner deems necessary to prevent misunderstanding by prospective borrowers or recipients.
+
+(History: Added by Stats. 2026, Ch. 823, Sec. 36.   (AB 2116)   Effective January 1, 2027.)
+-------------------------------------------
+
+22808.
+
 (a) A violation of this division by a person licensed under the California Financing Law (Division 9 (commencing with Section 22000)) shall be deemed a violation of the California Financing Law if the violation relates to a commercial financing transaction that is subject to the California Financing Law.
 
 (b) A violation of this provision shall be deemed an unfair, deceptive, or abusive act or practice under the California Consumer Financial Protection Law (Division 24 (commencing with Section 90000)) if the violation relates to a commercial financing transaction that is not subject to the California Financing Law (Division 9 (commencing with Section
  22000)).
 
-(History: Added by Stats. 2025, Ch. 352, Sec. 5.   (SB 362)   Effective January 1, 2026.)
+(History: Added by renumbering Section 22807 by Stats. 2026, Ch. 823, Sec. 35.   (AB 2116)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -36660,17 +37708,29 @@ The commissioner may make general rules and regulations and specific rulings, de
 
 (a) (1) Each licensee shall pay to the commissioner its pro rata share of all costs and expenses reasonably incurred in the administration of this division, as estimated by the commissioner, for the ensuing year and any deficit actually incurred or anticipated in the administration of the program in the year in which the assessment is made.
 
-(2) The pro rata share shall be the proportion that a licensee’s total dollar amount of deferred deposit transactions made bears to the aggregate total dollar amount of deferred deposit transactions made by all licensees as shown by the annual reports to the commissioner pursuant to Section
- 23026.
+(2) The pro rata share shall be the proportion that a licensee’s total dollar amount of deferred deposit transactions made bears to the aggregate total dollar amount of deferred deposit transactions made by all licensees as shown by the annual reports to the commissioner pursuant to Section 23026.
 
-(3) Notwithstanding paragraph (2), a licensee shall neither be assessed for nor be permitted to pay less than five hundred dollars ($500) per licensed location per year.
+(3) Notwithstanding paragraph (2), a
+ licensee shall neither be assessed for nor be permitted to pay less than five hundred dollars ($500) per licensed location per year.
 
-(b) On or before the 20th day of May in each year, the commissioner shall notify each licensee by mail of the amount assessed and levied against it and that amount shall be paid within 30 days thereafter. If payment is not made within 30 days, the commissioner may assess and collect a penalty, in addition to the assessment, of 1 percent of the assessment for each month or part of a month that the
- payment is delayed or withheld.
+(b) On or before the 20th day of May in each year, the commissioner shall notify each licensee of the amount assessed and levied against it and that amount shall be paid within 30 days thereafter. If payment is not made within 30 days, the commissioner may assess and collect a penalty, in addition to the assessment, of 1 percent of the assessment for each month or part of a month that the payment is delayed or withheld.
 
-(c) If a licensee fails to pay the assessment on or before the 30th day of June following the day upon which payment is due, the commissioner may by order summarily suspend or revoke the certificate issued to the licensee. If, after an order is made, a request for hearing is filed in writing within 30 days, and a hearing is not held within 60 days thereafter, the order is deemed rescinded as of its effective date. During any period when its certificate is revoked or suspended, a licensee shall not conduct business pursuant to this division except as may be permitted by order of the commissioner. However, the revocation, suspension, or surrender of a certificate shall not affect the powers of the commissioner as provided in this division.
+(c) If a licensee fails to pay the assessment on or before the 30th day of June following the day upon which payment is due, the commissioner may by order summarily suspend or revoke the certificate issued to the licensee. If, after an order is
+ made, a request for hearing is filed in writing within 30 days, and a hearing is not held within 60 days thereafter, the order is deemed rescinded as of its effective date. During any period when its certificate is revoked or suspended, a licensee shall not conduct business pursuant to this division except as may be permitted by order of the commissioner. However, the revocation, suspension, or surrender of a certificate shall not affect the powers of the commissioner as provided in this division.
 
-(History: Amended by Stats. 2024, Ch. 252, Sec. 1.   (AB 3148)   Effective January 1, 2025.)
+(d) An invoice or assessment notice issued by the commissioner to a licensee pursuant to this section shall include the pro rata amount calculation used to determine the amount due and payable by the licensee with each component listed as a separate line item, including, but not limited to, all of the following:
+
+(1) The total costs and expenses reasonably incurred in the administration of this division, as estimated by the commissioner, for the ensuing year.
+
+(2) Any deficit actually incurred or anticipated in the administration of the program in the year in which the assessment is made.
+
+(3) The aggregate total dollar amount of deferred deposit transactions made by all licensees.
+
+(4) The licensee’s total dollar amount of deferred deposit transactions.
+
+(5) The number of license locations operated by the licensee.
+
+(History: Amended by Stats. 2026, Ch. 573, Sec. 1.5.   (AB 2028)   Effective January 1, 2027.)
 -------------------------------------------
 
 23017.
@@ -39954,670 +41014,6 @@ In case any old corporation has, on the effective date of this division, any mem
 
 ======================================================================
 
-DIVISION 15.5. STATE ASSISTANCE FUND FOR ENTERPRISE, BUSINESS AND INDUSTRIAL DEVELOPMENT CORPORATION [32000. - 32823.]
-
-
-
-CHAPTER 1. General Provisions [32000. - 32219.]
-
-
-
-  ARTICLE 1. Short Title, Construction and Severability [32000. - 32002.]
-
-32000.
-
-This division shall be known and may be cited as the “State Assistance Fund for Enterprise Act of 1989.”
-
-(History: Amended by Stats. 1989, Ch. 1040, Sec. 2.)
--------------------------------------------
-
-32001.
-
-In this division, unless the context otherwise requires:
-
-(a) A reference to a statute or to a regulation includes such statute or regulation as amended, whether before or after the effective date of this division, as well as any new statute or regulation substituted for such statute or regulation after the effective date of this division.
-
-(b) A reference to a governmental agency or to a public officer includes any governmental agency or public officer which succeeds after the effective date of this division to substantially the
- same functions as those performed by such governmental agency or public officer on the effective date of this division.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32002.
-
-If any provision of this division or the application thereof to any person or circumstances is held invalid, illegal, or unenforceable, such invalidity, illegality, or enforceability shall not affect other provisions or applications of this division which can be given effect without the invalid, illegal, or unenforceable provision or application, and to this end, the provisions of this division are declared to be severable.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-
-
-  ARTICLE 2. Legislative Purposes [32101. - 32101.]
-
-32101.
-
-The purposes of this division are the following:
-
-(a) To enhance the availability of financial assistance for small business in California.
-
-(b) To increase the cost effectiveness and efficiency of financial assistance to small businesses provided by the state.
-
-(c) To provide maximum utilization of available federal assistance programs, including, but not limited to, the Small Business Administration’s loan guarantee program.
-
-(d) To reduce duplication and overlap in the provisions of financing assistance to small businesses through increased coordination and direction of state assistance programs.
-
-(e) To provide the maximum degree of leverage of the limited state resources available to assist small business, consistent with sound business practices and fiduciary responsibility.
-
-(f) To increase the competitiveness of California’s small businesses in the world economy and the creation of jobs.
-
-(History: Repealed and added by Stats. 1989, Ch. 1040, Sec. 5.)
--------------------------------------------
-
-
-
-  ARTICLE 3. Definitions [32200. - 32219.]
-
-32200.
-
-Subject to additional definitions contained in Division 15 (commencing with Section 31000) and this division which are applicable to specific provisions of these divisions and unless the context otherwise requires, the definitions in this article apply throughout this division.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32201.
-
-“Alternative energy system” means any device or combination of devices which conserves or produces heat, process heat, space heating, water heating, steam, space cooling, refrigeration, mechanical energy, electricity, or energy in any form convertible to these uses, which does not expend or use conventional energy fuels, except when such conventional energy fuels are used as a back up energy system for such alternative energy system or in conjunction with an alternative energy system.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32202.
-
-“Conventional energy fuel” means any fuel derived from petroleum deposits, including but not limited to oil, heating oil, gasoline, fuel oil, or natural gas, including liquified natural gas, or nuclear fissionable materials. “Conventional energy fuel” includes energy produced by the use of such fuels.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32203.
-
-“Small business” means a business defined as an eligible small business as set forth in Section 121.3-10 of Part 121, Chapter 1, Title 13 of the Code of Federal Regulations.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32204.
-
-“State Controller” means the State Controller or any person to whom the State Controller delegates the authority to act for him or her in the particular matter.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32205.
-
-“Rules Committee” means the rules committee of the State Senate or any person to whom the rules committee of the State Senate delegates to act for it in the particular matter.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32206.
-
-“Speaker” means the Speaker of the State Assembly or any person to whom the Speaker of the Assembly delegates the authority to act for him in the particular matter.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32207.
-
-“Corporation” means the State Assistance Fund for Enterprise Business and Industrial Development Corporation.
-
-(History: Amended by Stats. 2004, Ch. 25, Sec. 1.   Effective March 17, 2004.)
--------------------------------------------
-
-32208.
-
-“Energy Commission” means the State Energy Resources Conservation and Development Commission.
-
-(History: Amended by Stats. 2015, Ch. 303, Sec. 161.   (AB 731)   Effective January 1, 2016.)
--------------------------------------------
-
-32209.
-
-“ Alternative energy business firm” means any small business engaged primarily in the business of the design, manufacture, production, assembly, distribution, marketing, sale, transportation, or installation of an alternative energy system, or, any small business engaged primarily in the business of producing, transmitting, or selling energy produced by an eligible alternative energy system.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32210.
-
-“Board” means the board of directors of the corporation.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32211.
-
-“President” means the president of the corporation.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32212.
-
-“Finance officer” means the director of the finance division of the corporation.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32215.
-
-“Governor” means the Governor of the State of California or any person to whom the Governor of the State of California delegates the authority to act for him in the particular matter.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32216.
-
-“Savings-investment ratio” means an analysis of the proposed system in which energy cost savings are added to other net benefits and costs from operation, maintenance, replacements, depreciation, tax credits and financing costs, and divided by initial investment costs. All benefits and costs are to be evaluated in present or constant dollars.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32217.
-
-“Life cycle cost analysis” means an analysis of a proposed system in which all costs and benefits are evaluated over the expected life of the system.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32218.
-
-“Minimum economic feasibility” means that the net savings or benefits of an investment exceed the net costs.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32219.
-
-“Special projects” means any financing assistance or other program undertaken by the corporation pursuant to Article 3 (commencing with Section 32720) of Chapter 6.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-
-
-CHAPTER 2. Corporate Matters [32300. - 32352.5.]
-
-
-
-  ARTICLE 1. Creation of the Corporation [32300. - 32301.]
-
-32300.
-
-The Legislature hereby authorizes the creation of a nonprofit corporation pursuant to the provisions of the Nonprofit Corporation Law (Part 1 (commencing with Section 9000), Division 2, Title 1 of the Corporations Code) on January 1, 1981.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32301.
-
-Except as otherwise provided in this division:
-
-(a) The Nonprofit Corporation Law shall apply to the corporation. However, whenever any provision of the Nonprofit Corporation Law conflicts with any provision of this division, the provision of the Nonprofit Corporation Law shall not apply and the provision of this division shall apply.
-
-(b) The Business and Industrial Development Corporation Law (Division 15 (commencing with Section
- 31000)) shall apply to this corporation. However, whenever any provision of the Business and Industrial Development Corporation Law conflicts with any provision of this division, the provision of the Business and Industrial Development Corporation Law shall not apply and the provision of this division shall apply.
-
-(c) The Small Business Development Corporation Law (Chapter 1 (commencing with Section 14000) of Part 5 of Division 3 of Title 1 of the Corporations Code) shall apply to the corporation, except that, to the extent of any conflict between those provisions and this division, the provisions of this division shall prevail.
-
-(d) Whenever a conflict exists between any of the following acts, the conflict shall be resolved by applying the conflicting provision contained in the act in order of preference as listed in this subdivision, and the applicable provision shall prevail
- over the other conflicting provisions:
-
-(1) The Business and Industrial Development Corporations Law (Division 15 (commencing with Section 31000)).
-
-(2) The Small Business Development Corporation Law (Ch. 1 (commencing with Section 14000), Pt. 5, Div. 3, Corp. C.).
-
-(3) The Nonprofit Corporation Law (Div. 2 (commencing with Section 5000) Pt. 1, Corp. C.).
-
-(e) The State Assistance Fund for Enterprise, Business, and Industrial Development Corporation (SAFE-BIDCO), which was established by this division, meets the definition of a community development financial institution for purposes of eligibility consistent with Sections 12209, 17053.57, and 23657 of the Revenue and Taxation Code.
-
-(History: Amended by Stats. 2002, Ch. 939, Sec. 1.   Effective September 27, 2002.)
--------------------------------------------
-
-
-
-  ARTICLE 2. Corporate Name [32310. - 32310.]
-
-32310.
-
-The name of this corporation shall be: State Assistance Fund for Enterprise, Business and Industrial Development Corporation.
-
-(History: Amended by Stats. 1989, Ch. 1040, Sec. 6.5.)
--------------------------------------------
-
-
-
-  ARTICLE 3. Board of Directors [32320. - 32326.]
-
-32320.
-
-Except as provided in Sections 32325 and 32352.5, the board of directors of the corporation shall consist of six members, two official and four public directors.
-
-(History: Amended by Stats. 2004, Ch. 25, Sec. 4.   Effective March 17, 2004.)
--------------------------------------------
-
-32321.
-
-(a) The official members of the board shall be:
-
-(1) A member of the Governor’s cabinet, or his or her designee.
-
-(2) One member of the Energy Commission, selected and appointed by the members of the Energy Commission.
-
-(b) The public members of the board shall be:
-
-(1) One member
- selected and appointed by the Senate Rules Committee.
-
-(2) One member selected and appointed by the Speaker of the Assembly.
-
-(3) Two members selected and appointed by the Governor as follows:
-
-(A) One member with a minimum three years’ experience as an owner, partner, officer, or employee of a California-based small business.
-
-(B) One member with a minimum three years’ experience as an officer or employee of a financial institution.
-
-(History: Amended by Stats. 2004, Ch. 25, Sec. 5.   Effective March 17, 2004.)
--------------------------------------------
-
-32322.
-
-(a) The terms of official members of the board shall coincide with their official terms of office, except in the case of the member selected and appointed by the members of the Energy Commission, who shall serve on the board until he or she is no longer a member of the Energy Commission or until he or she is replaced by a vote of the Energy Commission.
-
-(b) The public members of the board shall be appointed by the Rules Committee, Speaker, and Governor in such a manner that they shall hold office for overlapping terms. At the time of the appointment of first directors,
- the first term of the directors appointed by the Rules Committee and Speaker shall be approximately two years. At the time of the appointment of first directors, the first term of the directors appointed by the Governor shall be approximately one year for one director and approximately three years for two directors. Thereafter, the terms of all public directors shall be three years. Directors shall be eligible for reappointment for an unlimited number of terms.
-
-(c) A public director’s tenure shall continue until his successor has been appointed and has taken his position on the board.
-
-(d) In the case of public members, vacancies shall be filled by appointment of the respective appointing authority for the unexpired remainder of the term.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32323.
-
-(a) The directors selected and appointed by the Governor, Rules Committee, and Speaker shall meet the requirements of subdivision (d) of Section 31152.
-
-(b) The directors shall hold office until the directors of the State Assistance Fund for Enterprise, Business and Industrial Development Corporation take office.
-
-(History: Amended by Stats. 1989, Ch. 1040, Sec. 8.)
--------------------------------------------
-
-32324.
-
-(a) The official directors shall serve without compensation, except that they shall be reimbursed for their actual and necessary expenses incurred in the performance of their duties, or at the discretion of the board, may receive a reasonable per diem payment and mileage charge as reimbursement for living and traveling expenses incurred in the performance of duties away from their principal areas of residence. The amount of such per diem payment shall not exceed the rate established by the state for any calendar day. No director shall
- receive per diem both in the course of his official duties and from the corporation for the same calendar day.
-
-(b) All other directors may, at the discretion of the board, be paid a stipend in addition to reimbursement for their actual and necessary expenses incurred in the performance of their duties or reasonable per diem payment and mileage charge. The amount of any per diem payment shall not exceed the rate established by the state for any calendar day. The board shall determine the amount of the stipend received by public directors, provided, however, that such stipend shall not exceed one hundred dollars ($100) for any calendar day. Additionally, public directors may not receive stipends for more than 25 days in any calendar year.
-
-(History: Amended by Stats. 2004, Ch. 25, Sec. 6.   Effective March 17, 2004.)
--------------------------------------------
-
-32325.
-
-If the corporation becomes a federal Community Development Financial Institution (CDFI), in addition to the official and public directors provided for in Section 32321, the board may select not more than three private directors to assist the board in managing the corporation, subject to the following:
-
-(a) Private directors shall serve on the board in an advisory and voluntary capacity.
-
-(b) Each private director shall be knowledgeable
- about the CDFI target market.
-
-(c) At the discretion of the board, private directors shall be eligible to receive compensation, subject to the limitations contained in subdivision (b) of Section 32324.
-
-(History: Amended by Stats. 2004, Ch. 25, Sec. 7.   Effective March 17, 2004.)
--------------------------------------------
-
-32326.
-
-The board of directors of the corporation shall establish a loan committee, which shall review, rank, and approve or disapprove applications for loans under this division in accordance with procedures and criteria adopted by the board of directors. The loan committee shall consist of persons appointed by, and who shall serve at the pleasure of, the board of directors of the corporation.
-
-(History: Repealed and added by Stats. 1989, Ch. 1040, Sec. 9.5.)
--------------------------------------------
-
-
-
-  ARTICLE 4. Management of the Corporation [32330. - 32332.]
-
-32330.
-
-The management of the corporation shall be conducted by the board of directors, subject to the following limitations:
-
-(a) All action taken by the board of directors shall require the approval of a majority of the board present at a meeting at which there is a quorum or by unanimous written consent of all directors.
-
-(b) The board of directors shall file revised articles of incorporation with the Secretary of State no later than January 30, 1990.
-
-(c) The board of
- directors shall apply for a revised license as a California Business and Industrial Development Corporation by March 1, 1990.
-
-(History: Amended by Stats. 1989, Ch. 1040, Sec. 10.)
--------------------------------------------
-
-32331.
-
-The operations of the corporation shall be directed by the president of the corporation, who shall be selected and appointed by the board.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32332.
-
-The corporation shall adopt bylaws, which shall include provisions governing the election of officers; the establishment and functions of committees; eligibility criteria for loan applications and application procedures; procedures for the deposit and sale of government guaranteed securities; and the establishment of loan loss reserves.
-
-(History: Added by Stats. 1989, Ch. 1040, Sec. 10.2.)
--------------------------------------------
-
-
-
-  ARTICLE 6. Powers, Exclusions and Prohibitions [32350. - 32352.5.]
-
-32350.
-
-(a) The corporation may appoint such agents and employees as it requires, and determine their qualifications, duties, terms of employment, and compensation. The corporation shall adopt personnel rules and regulations applicable to its employees.
-
-(b) The corporation may contract for such legal counsel as in its judgment is necessary or advisable to enable it to carry out its purposes.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32351.
-
-The corporation shall not provide financing assistance to any business firm in this state unless such business firm meets the financial and eligibility criteria for the specific type of financial assistance to be provided by the corporation, including, where appropriate, prior application to a bank or other financial institution for a loan or other financial assistance.
-
-(History: Amended by Stats. 1986, Ch. 1338, Sec. 6.)
--------------------------------------------
-
-32352.
-
-The corporation shall (a) be empowered to do and perform all acts contemplated for a business and industrial development corporation, and (b) upon approval of the Small Business Development Board, perform acts contemplated for a small business development corporation, pursuant to Part 5 (commencing with Section 14000) of the Corporations Code.
-
-Notwithstanding any other provision of law, upon approval by the Small Business Development Board of the corporation’s application to become a small business development corporation pursuant to this section, the sum of seven hundred fifty thousand dollars ($750,000)
- shall be transferred from the State Enterprise Loan Fund for deposit in the Small Business Expansion Fund created pursuant to Section 14029 of the Corporations Code for immediate transfer to a loan fund established pursuant to Section 14045 of the Corporations Code. Upon suspension of the corporation as a small business development corporation, the funds shall be transferred to the Small Business Expansion Fund pursuant to Section 14025 of the Corporations Code.
-
-(History: Amended by Stats. 1989, Ch. 1040, Sec. 12.)
--------------------------------------------
-
-32352.5.
-
-(a) If the corporation becomes a small business development corporation pursuant to Section 32352, the official and public members of the board of directors shall, within 30 days thereafter, appoint three additional directors to the board, who shall be residents of the region to be served by the corporation when acting as a small business development corporation.
-
-(b) For purposes of this section, the three regional directors appointed pursuant to subdivision (a) shall be
- appointed by the official and public members of the board as full voting members of the board.
-
-(History: Amended by Stats. 2004, Ch. 25, Sec. 8.   Effective March 17, 2004.)
--------------------------------------------
-
-
-
-CHAPTER 3. Corporate Finances [32400. - 32423.]
-
-
-
-  ARTICLE 1. Corporate Accounts [32400. - 32404.]
-
-32400.
-
-The financial accounts and records of the corporation shall be kept by the finance officer according to policies and rules which the board shall adopt.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32401.
-
-The corporation shall adopt as its fiscal year the period from July 1st to and including the following June 30th.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32402.
-
-In addition to other accounts the board may establish, the financial accounts of the corporation shall include:
-
-(a) A general operating account.
-
-(b) A general reserve account.
-
-(c) An enterprise loan fund.
-
-(d) A government guaranteed securities trust fund.
-
-(History: Amended by Stats. 1989, Ch. 1040, Sec. 15.)
--------------------------------------------
-
-32403.
-
-Except as otherwise provided for in this division, all funds received by the corporation shall be deposited in the general operating account of the corporation.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32404.
-
-Beginning with the fiscal year which begins July 1, 1982, and each fiscal year thereafter, the board shall not adopt any budget for the corporation in which the projected total operating expenditures exceed the expected balance of the general operating account.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-
-
-  ARTICLE 3. Government Guaranteed Securities Trust Fund [32420. - 32423.]
-
-32420.
-
-In this article “trust fund” means the government guaranteed securities trust fund of the corporation.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32421.
-
-The finance officer shall place into the trust fund all securities held by the corporation which carry a guarantee of repayment issued by the Small Business Administration or guarantee of repayment issued by any other governmental authority.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32422.
-
-According to policies and regulations which the board shall adopt, the finance officer shall use his or her best efforts to sell the guaranteed portion of the securities held in the trust fund to private investors or the state.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32423.
-
-The proceeds of the sale of government guaranteed securities shall be allocated to the accounts of the corporation in the following manner:
-
-(a) That portion of the proceeds of the sale of government guaranteed securities which represents the purchase of the principal amount of the securities shall be credited to the enterprise loan fund of the corporation; and
-
-(b) That portion of the proceeds of the sale of government guaranteed
- securities which represents the purchase of the future interest earnings of the securities shall be credited to the general operating account of the corporation.
-
-(History: Amended by Stats. 2004, Ch. 25, Sec. 9.   Effective March 17, 2004.)
--------------------------------------------
-
-
-
-CHAPTER 5. Loan Operations [32600. - 32601.]
-
-32600.
-
-(a) The finance officer shall not execute any loan that is not:
-
-(1) Approved for guarantee by the Small Business Administration, under that agency’s prevailing standards for loans of similar type, purpose, amount, and duration that are in effect at the time the guarantee is approved by the agency.
-
-(2) Approved for guarantee by another governmental loan guarantee authority, and the minimum amount of the guarantee
- is not less than 50 percent of the principal amount of the loan.
-
-(3) Made pursuant to the corporation’s participation with the Small Business Administration as a small business investment company or local development company.
-
-(4) Less than 16 percent of the total financing package arranged between the corporation and another lender or lenders on behalf of the applicant.
-
-(b) This section does not apply to loans made pursuant to Section 32724.
-
-(History: Amended by Stats. 1994, Ch. 929, Sec. 1.   Effective January 1, 1995.)
--------------------------------------------
-
-32601.
-
-The corporation shall not provide financing assistance on any application, except for any application submitted for review as a special project, which has not been reviewed in the manner specified by the board.
-
-(History: Repealed and added by Stats. 1989, Ch. 1040, Sec. 18.5.)
--------------------------------------------
-
-
-
-CHAPTER 6. Miscellaneous [32720. - 32724.]
-
-
-
-  ARTICLE 3. Special Projects [32720. - 32724.]
-
-32720.
-
-The corporation is authorized to accept any public or private financial grant in furtherance of the purposes of this division, including, but not limited to, grants for alternative energy research or demonstration projects, manpower training, or economic development.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32721.
-
-The board may consider and adopt rules for the acceptance and disbursement of grants, provided, however, that the cost of administering any grant, less any payment for grant administration made to the corporation by the granting authority, shall in no case exceed 5 percent of the operating budget of the corporation in any calendar year.
-
-(History: Amended by Stats. 2004, Ch. 25, Sec. 16.   Effective March 17, 2004.)
--------------------------------------------
-
-32722.
-
-The corporation may participate with any federal or state governmental agency, department, board, bureau, or office in any program which is intended to assist the development of the alternative energy industry or to encourage economic development.
-
-(History: Amended by Stats. 2004, Ch. 25, Sec. 17.   Effective March 17, 2004.)
--------------------------------------------
-
-32723.
-
-The corporation may develop and implement a program to assist private financial institutions, to evaluate investment opportunities in alternative energy systems, and to help potential small business borrowers make contact with appropriate private sources of funds for alternative energy investments.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32724.
-
-Notwithstanding any other provision of this division, loans or other financing programs undertaken by the corporation in furtherance of minority enterprises and export financing shall be funded from the enterprise loan fund, or other accounts which the corporation may establish. The board shall promulgate separate loan review procedures and criteria which shall be applicable to loans and other financing programs implemented by the corporation pursuant to this section.
-
-(History: Amended by Stats. 1989, Ch. 1040, Sec. 18.7.)
--------------------------------------------
-
-
-
-CHAPTER 7. Borrowing From the State [32810. - 32823.]
-
-
-
-  ARTICLE 2. State Enterprise Loan Fund [32810. - 32814.]
-
-32810.
-
-The Controller shall establish, maintain, and administer a separate account within the General Fund of the State of California to effect the provisions of this chapter.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32811.
-
-The name of this account shall be the “State Enterprise Loan Fund,” which fund shall be continuously appropriated for the purposes of this division.
-
-(History: Amended by Stats. 1989, Ch. 1040, Sec. 20.)
--------------------------------------------
-
-32812.
-
-The Controller shall transfer into the fund from the General Fund and from the Energy Resources Program Account in the General Fund all moneys required to meet the loan requests of the corporation, subject to the following terms and conditions:
-
-(a) The amount transferred to the fund from the General Fund shall not exceed one million five hundred thousand dollars ($1,500,000).
-
-(b) The amount transferred to the fund from the Energy Resources Programs Account in the General Fund shall not exceed one
- million dollars ($1,000,000) and the Controller shall not transfer any money from the account to the fund unless and until both of the following occur:
-
-(1) The corporation certifies to the Controller that it has approved not less than a total of five million dollars ($5,000,000) in loans to eligible small businesses in this state.
-
-(2) The corporation certifies to the Controller that it will use the additional money transferred to the fund only to make new loans to eligible small businesses in this state.
-
-(History: Amended by Stats. 1983, Ch. 323, Sec. 31.   Effective July 1, 1983.)
--------------------------------------------
-
-32813.
-
-The Controller shall disburse moneys from the fund to the corporation subject to the provisions of this chapter.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32814.
-
-The Controller shall deposit in the fund all moneys received from the corporation in repayment of the principal and interest of loans made to the corporation.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-
-
-  ARTICLE 3. Borrowing from the Fund [32820. - 32823.]
-
-32820.
-
-The corporation is authorized to borrow money from the fund, subject to the following terms and conditions:
-
-(a) The interest rate on loans from the fund to the corporation shall be six percent per annum;
-
-(b) The maximum term of the loans to the corporation shall be for 20 years;
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32820.5.
-
-Upon approval of the corporation to exercise the powers of a small business development corporation pursuant to Section 32352, the corporation shall cease to be liable for payment of interest on loans made or to be made from the fund pursuant to this article.
-
-(History: Added by Stats. 1989, Ch. 1040, Sec. 21.)
--------------------------------------------
-
-32821.
-
-The corporation shall make application in writing to the Controller for loans from the fund.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-32822.
-
-Within five working days after receipt of an application from the corporation for a loan from the fund, the Controller shall disburse the proceeds of the loan to the corporation, unless:
-
-(a) The corporation is in default on any previous loan from the fund; or
-
-(b) In order to lend the amount requested by the corporation, the Controller would be required to transfer to the fund amounts which cumulatively would exceed the maximum amount specified in Section 32812.
-
-(History: Amended by Stats. 1983, Ch. 323, Sec. 31.5.   Effective July 1, 1983.)
--------------------------------------------
-
-32823.
-
-If the Controller finds either subdivision (a) or (b) of Section 32822 to be the case, the Controller shall deny the loan application of the corporation.
-
-(History: Added by Stats. 1980, Ch. 819, Sec. 1.)
--------------------------------------------
-
-
-
-======================================================================
-
 DIVISION 19. RELEASE OF DEMAND DEPOSIT FUNDS [40500. - 40501.]
 
 40500.
@@ -41712,19 +42108,25 @@ Without limitation, the functions, powers, and duties of the commissioner includ
 
 50302.
 
-(a) As often as the commissioner deems necessary and appropriate, but at least once every 48 months, the commissioner shall examine the affairs of each residential mortgage lender and servicer licensee for compliance with this division. The commissioner shall appoint suitable persons to perform the examination. The commissioner and his or her appointees may examine the books, records, and documents of the
- licensee, and may examine the licensee’s officers, directors, employees, or agents under oath regarding the licensee’s operations. The commissioner may cooperate with any agency of the state or federal government, other states, agencies, the Federal National Mortgage Association, or the Federal Home Loan Mortgage Corporation. The commissioner may accept an examination conducted by one of these entities in place of an examination by the commissioner under this law, unless the commissioner determines that the examination does not provide information necessary to enable the commissioner to fulfill his or her responsibilities under this division.
+(a) (1) As often as the commissioner deems necessary and appropriate, but at least once every 48 months, the commissioner shall examine the affairs of each residential mortgage lender and servicer licensee for compliance with this division. The commissioner shall appoint suitable persons to perform the examination. The commissioner and the commissioner’s appointees may examine the books, records, and documents of the licensee, and may examine the licensee’s officers, directors, employees, or agents under oath regarding the licensee’s operations. The commissioner may cooperate with any agency of the state or federal government, other states, agencies, the Federal National Mortgage Association, or the Federal Home Loan Mortgage Corporation. The commissioner may accept an examination conducted by one of these
+ entities in place of an examination by the commissioner under this law unless the commissioner determines that the examination does not provide information necessary to enable the commissioner to fulfill the commissioner’s responsibilities under this division.
+
+(2) (A) As part of the examination required by this subdivision, the commissioner shall examine the licensee for compliance with any nondiscrimination law applicable to mortgage lending, including the federal Equal Credit Opportunity Act (15 U.S.C. Sec. 1691 et seq.), the federal Fair Housing Act (42 U.S.C. Sec. 3601 et seq.), the California Fair Employment and Housing Act (Part 2.8 (commencing with Section 12900) of Division 3 of Title 2 of the Government Code), the Holden Act (Part 6 (commencing with Section 35800) of Division 24 of the Health and Safety Code), and the Unruh Civil Rights Act (Section 51 of the Civil Code).
+
+(B) A violation of an applicable nondiscrimination law is a violation of this division, and the commissioner may use the authority provided by this division or Division 24 (commencing with Section 90000) to bring an appropriate enforcement action based on the nature of the violation.
+
+(3) In implementing and administering the scope of examination described in paragraph (2), commissioner shall seek to enhance the efficiency and effectiveness of required examinations to reduce the total exam costs billed to licensees.
 
 (b) The commissioner shall provide a written statement of the findings of the examination, issue a copy of that statement to each licensee’s principals, officers, or directors, and take appropriate steps to ensure correction of any violations of this division.
 
-(c) Affiliates of a licensee are subject to examination by the commissioner on the same terms as the licensee, but only when reports from, or examination of, a licensee provides documented evidence of unlawful activity between a licensee and affiliate benefiting, affecting, or arising from the activities regulated by this division.
+(c) Affiliates of a licensee are subject to examination by the commissioner on the same terms as the licensee but only when reports from, or examination of, a licensee provides documented evidence of unlawful activity between a licensee and affiliate benefiting, affecting, or arising from the activities regulated by this division.
 
 (d) The residential mortgage lender or servicer licensee shall pay, and the commissioner shall assess, the reasonable expenses of any examination of the licensee and affiliates, consistent with the requirements of subdivision (c) of Section 50314.
 
-(e) The statement of the findings of an examination shall belong to the commissioner and shall not be disclosed to anyone other than the licensee, law enforcement officials, or other state or federal regulatory agencies for further investigation and
- enforcement. Reports required of licensees by the commissioner under this division and results of examinations performed by the commissioner under this division are the property of the commissioner.
+(e) The statement of the findings of an examination shall belong to the commissioner and shall not be disclosed to anyone other than the licensee, law enforcement officials, or other state or federal regulatory agencies for further investigation and enforcement. Reports required of licensees by the
+ commissioner under this division and results of examinations performed by the commissioner under this division are the property of the commissioner and, pursuant to Section 50314, are not public records.
 
-(History: Amended by Stats. 2009, Ch. 160, Sec. 70.   (SB 36)   Effective October 11, 2009.)
+(History: Amended by Stats. 2026, Ch. 871, Sec. 4.   (AB 801)   Effective January 1, 2027.)
 -------------------------------------------
 
 50303.
@@ -42094,22 +42496,23 @@ The commissioner has the authority to levy assessments for the support of this p
 
 50401.
 
-(a) In addition to other fees and reimbursements required to be paid under this division, each residential mortgage lender or servicer licensee shall pay to the commissioner an amount equal to the lesser of: (1) its pro rata share of all costs and expenses (including overhead and the maintenance of a prudent reserve not to exceed 90 days’ costs and expenses) that the commissioner reasonably expects to incur in the current fiscal year in the administration of this division and not otherwise recovered by the commissioner under this division or from the Financial Protection Fund, plus a deficit or less a surplus actually incurred during the prior two fiscal years; or (2) fifteen thousand dollars ($15,000). The pro rata share shall be the greater of either three thousand dollars ($3,000) or the sum of: (A) a number derived from the ratio of the aggregate principal amount of the mortgage loans secured by residential real property originated by the licensee to all mortgage loans secured by residential real property originated by all licensees under this division, as shown by the annual financial reports to the commissioner, which number is then multiplied by one-half of the costs and expenses estimated by the commissioner; plus (B) a number derived from the ratio of the average value of mortgage loans secured by residential real property serviced by a licensee to the average value of all mortgage loans secured by residential real property serviced by all licensees under this division, as shown by the annual financial reports to the commissioner, which number is then multiplied by one-half of the costs and expenses estimated by the commissioner. For the purposes of this section, the “principal amount” of a mortgage loan means the initial total amount a borrower is obligated to repay the lender and the “average value” of loans serviced means the sum of the aggregate dollar value of all mortgage loans secured by residential real property serviced by a licensee, calculated as of the last day of each month in the calendar year just ended, divided by 12.
+(a) In addition to other fees and reimbursements required to be paid under this division, each residential mortgage lender or servicer licensee shall pay to the commissioner an amount equal to the lesser of: (1) its pro rata share of all costs and expenses (including overhead and the maintenance of a prudent reserve not to exceed 90 days’ costs and expenses) that the commissioner reasonably expects to incur in the current fiscal year in the administration of this division and not otherwise recovered by the commissioner under this division or from the Financial Protection Fund, plus a deficit or less a surplus actually incurred during the prior two fiscal years; or (2) fifteen thousand dollars ($15,000). The pro rata share shall be the greater of
+ either three thousand dollars ($3,000) or the sum of: (A) a number derived from the ratio of the aggregate principal amount of the mortgage loans secured by residential real property originated by the licensee to all mortgage loans secured by residential real property originated by all licensees under this division, as shown by the annual financial reports to the commissioner, which number is then multiplied by one-half of the costs and expenses estimated by the commissioner; plus (B) a number derived from the ratio of the average value of mortgage loans secured by residential real property serviced by a licensee to the average value of all mortgage loans secured by residential real property serviced by all licensees under this division, as shown by the annual financial reports to the commissioner, which number is then multiplied by one-half of the costs and expenses estimated by the commissioner.
+ For the purposes of this section, the “principal amount” of a mortgage loan means the initial total amount a borrower is obligated to repay the lender and the “average value” of loans serviced means the sum of the aggregate dollar value of all mortgage loans secured by residential real property serviced by a licensee, calculated as of the last day of each month in the calendar year just ended, divided by 12.
 
 In order for the commissioner to calculate the assessment under this section, each licensee shall file an annual report for the calendar year just ended containing the information required by the commissioner on or before March 1 of the year in which the assessment is to be calculated.
 
-In determining the
- amount assessed, the commissioner shall consider all appropriations from the Financial Protection Fund for the support of this division and all reimbursements provided for under this division.
+In determining the amount assessed, the commissioner shall consider all appropriations from the Financial Protection Fund for the
+ support of this division and all reimbursements provided for under this division.
 
 (b) In no case shall the reimbursement, payment, or other fee authorized by this section exceed the cost, including overhead, reasonably incurred in the administration of this division, and the maintenance of a prudent reserve not to exceed 90 days’ costs and expenses.
 
-(c) On or before the 30th day of September in each year, the commissioner shall notify each licensee by mail of the amount assessed and levied against it and that amount shall be paid within 20 days. If payment is not made within 20 days, the commissioner shall assess and collect a penalty, in addition to the assessment of
- 1 percent of the assessment for each month or part of a month that the payment is delayed or withheld.
+(c) On or before the 30th day of September in each year, the commissioner shall notify each licensee of the amount assessed and levied against it and that amount shall be paid within 20 days. If payment is not made within 20 days, the commissioner shall assess and collect a penalty, in addition to the assessment of 1 percent of the assessment for each month or part of a month that the payment is delayed or withheld.
 
-(d) If a licensee fails to pay the assessment on or before the 30th day following the day upon which payment is due, the commissioner may by order summarily suspend or revoke the license issued to the licensee. An order issued under this section is not stayed by the filing of a request for a hearing. If, after an order is made, the request for hearing is filed in writing within 15 days from the date of service of the order and a hearing is not held within 60 days of the filing, the order is deemed rescinded as of its effective date. During a period when its license is revoked or suspended, a licensee shall not conduct business pursuant to this division except as may be permitted by further order of the commissioner. However, the revocation, suspension, or surrender of a license shall not affect the powers of the commissioner as provided in
- this division.
+(d) If a licensee fails to pay the assessment on or before the 30th day following the day upon which payment is due, the commissioner may by order summarily suspend or revoke the license issued to the licensee. An order issued under this section is not stayed by the filing of a request for a hearing. If, after an order is made, the request for hearing is filed in writing within 15 days from the date of service of the order and a hearing is not held within 60 days of the filing, the order is deemed rescinded as of its effective date. During a period when its license is revoked or suspended, a licensee shall not conduct business pursuant to this division except as may be permitted by further order of the commissioner. However, the revocation, suspension, or surrender of a license shall not affect the powers of the commissioner as provided
+ in this division.
 
-(History: Amended by Stats. 2025, Ch. 20, Sec. 16.   (AB 137)   Effective June 30, 2025.)
+(History: Amended by Stats. 2026, Ch. 410, Sec. 12.   (AB 2795)   Effective January 1, 2027.)
 -------------------------------------------
 
 50402.
@@ -44090,5 +44493,48 @@ For purposes of this division, the following definitions apply:
 (C) Reasonable attorney’s fees and costs incurred in investigating and bringing an action under this division.
 
 (History: Amended by Stats. 2024, Ch. 80, Sec. 45.   (SB 1525)   Effective January 1, 2025.)
+-------------------------------------------
+
+
+
+======================================================================
+
+DIVISION 27. BUDGET REPORTS [110005. - 110005.]
+
+110005.
+
+(a) Except as provided in subdivision (b), on or before March 1, 2027, and annually thereafter, the commissioner shall report to the Joint Legislative Budget Committee, the Senate Banking and Financial Institutions Committee, and the Assembly Banking and Finance Committee the projected and actual revenues and expenditures, including the difference between revenues and expenditures, for the immediately preceding fiscal year for all of the following laws administered by the department:
+
+ (1) Part 3 (commencing with Section 25200) of Division 1 of Title 4 of the Corporations Code.
+
+(2) Division 5 (commencing with 31000) of Title 4 of the Corporations Code.
+
+(3) Division 20 (commencing with Section 50000).
+
+(4) Division 9 (commencing with Section 22000).
+
+(5) Division 6 (commencing with Section 17000).
+
+ (6) Division 10 (commencing with Section 23000).
+
+(7) Division 1.1 (commencing with Section 1000).
+
+(8) Division 1.2 (commencing with Section 2000).
+
+(9) Division 24 (commencing with Section 90000).
+
+(10) Division 25 (commencing with Section 100000).
+
+(11) Division 1.25 (commencing with Section
+ 3101).
+
+(b) The first report required under paragraph (11) of subdivision (a) shall be submitted on or before February 1, 2027, and subsequent annual reports shall be provided by March 1 of each year.
+
+(c) The projected and actual revenues reported pursuant to this section shall be categorized and reported as exam or nonexam revenues. Any nonexam revenues shall be reported in subcategories containing totals for annual assessment revenue, application and licensing fees, renewal fees, fingerprinting fees, penalties and settlement revenue, income from the Surplus Money Investment Fund (SMIF), investigation fees, delinquent fees, and cost recovery.
+
+(d) For each division listed in subdivision (a) that authorizes the Department of Financial Protection and Innovation to issue and collect assessments and charges on a pro rata
+ basis to recover the actual costs of administering that division, the department shall include in any report pursuant to this section the method of determining those assessments and charges.
+
+(History: Added by Stats. 2026, Ch. 141, Sec. 1.   (AB 2425)   Effective January 1, 2027.)
 -------------------------------------------
 
