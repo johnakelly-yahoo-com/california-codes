@@ -5,7 +5,7 @@
 
 Source: Official California Legislative Information
         https://downloads.leginfo.legislature.ca.gov/
-Last Updated by State of California: November 27, 2025
+Last Updated by State of California: December 04, 2026
 
 
 ======================================================================
@@ -289,6 +289,43 @@ Except as otherwise provided by law, the burden of proof requires proof by a pre
 “Relevant evidence” means evidence, including evidence relevant to the credibility of a witness or hearsay declarant, having any tendency in reason to prove or disprove any disputed fact that is of consequence to the determination of the action.
 
 (History: Enacted by Stats. 1965, Ch. 299.)
+-------------------------------------------
+
+212.
+
+(a) (1) Any provision that prohibits discrimination on the basis of sex, discrimination on the basis of gender, or similar discrimination shall also be interpreted as prohibiting sex discrimination, as defined in this section.
+
+(2) In case of a conflict between the provisions of this section and other provisions of this code that set forth the scope of sex discrimination, gender discrimination, or similar discrimination, the provisions
+ that would result in greater protections of individuals based on sex, gender, or similar discrimination shall prevail.
+
+(3) This section shall not be construed to impair or diminish any other civil rights protection that is broader in scope.
+
+(b) For purposes of this section, the following definitions shall apply:
+
+(1) “Discrimination” includes, but is not limited to, harassment.
+
+(2) “Pregnancy or related medical conditions” includes, but is not limited to, childbirth, abortion, lactation, miscarriage, fertility, and contraception.
+
+(3) “Sex discrimination” includes, but is not limited to, discrimination
+ based on any of the following actual or perceived characteristics or actions:
+
+(A) Assigned sex or gender category, including female, male, or nonbinary.
+
+(B) Degree of conformity to sex or gender stereotypes.
+
+(C) Gender, including gender identity, gender expression, and access to, and use of, gender affirming care and other related health care.
+
+(D) Pregnancy or related medical conditions.
+
+(E) Decisionmaking, access to care, or potential or actual use of a drug, device, product, or service relating to pregnancy or related medical conditions.
+
+(F) Sexual orientation.
+
+(G) Variations in sex characteristics, including intersex traits or differences in sex development.
+
+(c) This section reflects the existing protections of Sections 1, 1.1, 7, and 8 of Article I of the California Constitution recognizing the individual rights to pursue and obtain safety, happiness, and privacy, ensuring equal protection of the laws, protecting the ability to enter or pursue a business, profession, vocation, or employment, and protecting an individual’s reproductive freedom. This section shall be liberally construed to effectuate the purposes of these constitutional protections.
+
+(History: Added by Stats. 2026, Ch. 952, Sec. 11.   (AB 2563)   Effective January 1, 2027.)
 -------------------------------------------
 
 215.
@@ -1908,36 +1945,37 @@ Except as otherwise provided by statute, the court or jury may consider in deter
 
 (1) A written motion shall be made by the defendant to the court and prosecutor stating that the defense has an offer of proof of the relevance of evidence of the sexual conduct of the complaining witness that is proposed to be presented and of its relevance in attacking the credibility of the complaining witness.
 
-(2) The written motion shall be accompanied by an affidavit in which the offer of proof shall be stated. The affidavit shall be filed under seal and only unsealed by the court to determine if the offer of proof is sufficient to order a hearing pursuant to paragraph (3). After that determination, the affidavit shall be resealed by the court.
+(2) The written motion shall be accompanied by an affidavit in which the offer of proof shall be stated. The affidavit shall be
+ filed under seal and only unsealed by the court to determine if the offer of proof is sufficient to order a hearing pursuant to paragraph (3). After that determination, the affidavit shall be resealed by the court.
 
-(3) If the court finds that the offer of proof is
- sufficient, the court shall order a hearing out of the presence of the jury, if any, and at the hearing allow the questioning of the complaining witness regarding the offer of proof made by the defendant.
+(3) If the court finds that the offer of proof is sufficient, the court shall order a hearing out of the presence of the jury, if any, and at the hearing allow the questioning of the complaining witness regarding the offer of proof made by the defendant.
 
-(4) At the conclusion of the hearing, if the court finds that evidence proposed to be offered by the defendant regarding the sexual conduct of the complaining witness 
- is relevant pursuant to Section 780, and is not inadmissible pursuant to Section 352, the court may make an order stating what evidence may be introduced by the defendant, and the nature of the questions to be permitted. The defendant may then offer evidence pursuant to the order of the court.
+(4) At the conclusion of the hearing, if the court finds that evidence proposed to be offered by the defendant regarding the sexual conduct of the complaining witness is relevant pursuant to Section 780, and is not inadmissible pursuant to Section 352, the court may make an order stating what evidence may be introduced by the defendant, and the nature of the questions to be permitted. The defendant may then offer
+ evidence pursuant to the order of the court.
 
-(5) An affidavit resealed by the court pursuant to paragraph (2) shall remain sealed, unless the
- defendant raises an issue on appeal or collateral review relating to the offer of proof contained in the sealed document. If the defendant raises that issue on appeal, the court shall allow the Attorney General and appellate counsel for the defendant access to the sealed affidavit. If the issue is raised on collateral review, the court shall allow the district attorney and defendant’s counsel access to the sealed affidavit. The use of the information contained in the affidavit shall be limited solely to the pending proceeding.
+(5) An affidavit resealed by the court pursuant to paragraph (2) shall remain sealed, unless the defendant raises an issue on appeal or collateral review relating to the offer of proof contained in the sealed document. If the defendant raises that issue on appeal, the court shall allow the Attorney General and appellate counsel for the defendant access to the sealed affidavit. If the issue is raised on collateral review, the court shall allow the district attorney and defendant’s counsel access to the sealed affidavit. The use of the information contained in the affidavit shall be limited solely to the pending proceeding.
 
 (b) (1) As used in this section, “complaining witness” means:
 
-(A) The alleged victim of the crime charged, the prosecution of which is subject to this section, pursuant to paragraph (1) of subdivision (c).
+(A) The alleged victim of the crime charged, the prosecution of which
+ is subject to this section, pursuant to paragraph (1) of subdivision (c).
 
 (B) An alleged victim offering testimony pursuant to paragraph (2) or (3) of subdivision (c).
 
-(2) As used in this section, “evidence of sexual conduct” includes those portions of
- a social media account about the complaining witness, including any text, image, video, or picture, which depict sexual content, sexual history, nudity or partial nudity, intimate sexual activity, communications about sex, sexual fantasies, and other information that appeals to a prurient interest, unless it is related to the alleged offense.
+(2) As used in this section, “evidence of sexual conduct” includes those portions of a social media account about the complaining witness, including any text, image, video, or picture, which depict sexual content, sexual history, nudity or partial nudity, intimate sexual activity, communications about sex, sexual fantasies, and other information that appeals to a prurient interest, unless it is related to the alleged offense.
 
 (c) The procedure provided by subdivision (a) shall apply in any of the following circumstances:
 
-(1) In a prosecution under Section 261, 262, 264.1, 286, 287, 288, 288.5, or 289 of, or former Section 288a of, the Penal Code, or for assault with intent to commit, attempt to commit, or conspiracy to commit any crime defined in any of those sections, except if the crime is alleged to have occurred in a local detention facility, as defined in Section 6031.4
- of the Penal Code, or in the state prison, as defined in Section 4504.
+(1) In a prosecution under Section 261,
+ 264.1, 286, 287, 288, 288.5, or 289 of, or former Section 262 or 288a of, the Penal Code, or for assault with intent to commit, attempt to commit, or conspiracy to commit any crime defined in any of those sections.
 
-(2) When an alleged victim testifies pursuant to subdivision (b) of Section 1101 as a victim of a crime listed in Section 243.4, 261, 261.5, 269, 285, 286, 287, 288, 288.5, 289, 314, or 647.6 of, or former Section 288a of, the Penal Code, except if the crime is alleged to have occurred in a local detention facility, as defined in Section 6031.4 of the Penal Code, or in the state prison, as defined in Section 4504 of the Penal Code.
+(2) When an alleged victim testifies pursuant to subdivision (b) of Section 1101 as a victim of a crime listed in Section 243.4, 261, 261.5, 269, 285, 286, 287, 288, 288.5, 289, 314, or 647.6 of, or former Section 288a of, the Penal Code.
 
-(3) When an alleged victim of a sexual offense testifies pursuant to Section 1108, except if the crime is alleged to have occurred in a local detention facility, as defined in Section 6031.4 of the Penal Code, or in the state prison, as defined in Section 4504 of the Penal Code.
+(3) When an alleged victim of a sexual offense testifies
+ pursuant to Section
+ 1108.
 
-(History: Amended by Stats. 2021, Ch. 24, Sec. 1.   (AB 341)   Effective January 1, 2022.)
+(History: Amended by Stats. 2026, Ch. 50, Sec. 1.   (AB 2556)   Effective January 1, 2027.)
 -------------------------------------------
 
 782.1.
@@ -3875,20 +3913,21 @@ In a criminal action, evidence of the defendant’s character or a trait of his 
 (b) In a criminal action, evidence of the defendant’s character for violence or trait of character for violence (in the form of an
  opinion, evidence of reputation, or evidence of specific instances of conduct) is not made inadmissible by Section 1101 if the evidence is offered by the prosecution to prove conduct of the defendant in conformity with the character or trait of character and is offered after evidence that the victim had a character for violence or a trait of character tending to show violence has been adduced by the defendant under paragraph (1) of subdivision (a).
 
-(c) (1) Notwithstanding any other provision of this code to the contrary, and except as provided in this subdivision, in any prosecution under Section 261 or 264.1 of the Penal Code, or under Section 286, 287, or 289 of, or former Section 262 or 288a of, the Penal Code, or for assault with intent to commit, attempt to commit, or conspiracy to commit a crime defined in any of those sections, except where the crime is alleged to have occurred in a local detention facility, as
- defined in Section 6031.4, or in a state prison, as defined in Section 4504, opinion evidence, reputation evidence, and evidence of specific instances of the complaining witness’ sexual conduct, or any of that evidence, is not admissible by the defendant in order to prove consent by the complaining witness.
+(c) (1) Notwithstanding any other provision of this code to the contrary, and except as provided in this subdivision, in any prosecution under Section 261 or 264.1 of the Penal Code, or under Section 286, 287, or 289 of, or former Section 262 or 288a of, the Penal Code, or for assault with intent to commit, attempt to commit, or conspiracy to commit a crime defined in any of those sections, opinion evidence, reputation evidence, and evidence of specific instances of the complaining witness’ sexual conduct, or any of that evidence, is not admissible by the defendant in order to prove consent by the complaining witness.
 
 (2) Notwithstanding paragraph (3), evidence of the manner in which the victim was dressed at the time of the commission of the offense is not admissible when offered by either party on the issue of consent in any prosecution for an offense specified in paragraph (1). For the purposes of this paragraph, “manner of dress” does not include the condition of the victim’s clothing before, during, or after the commission of the offense.
 
-(3) Paragraph (1) does not apply to evidence of the complaining witness’ sexual conduct with the defendant.
+(3) Paragraph (1) does
+ not apply to evidence of the complaining witness’ sexual conduct with the defendant.
 
 (4) If the prosecutor introduces evidence, including testimony of a witness, or the complaining witness as a witness gives testimony, and that evidence or testimony relates to the complaining witness’ sexual conduct, the defendant may cross-examine the witness who gives the testimony and offer relevant evidence limited specifically to the rebuttal of the evidence introduced by the prosecutor or given by the complaining witness.
 
 (5) This subdivision does not make inadmissible any evidence offered to attack the credibility of the complaining witness as provided in Section 782.
 
-(6) As used in this subdivision, “complaining witness” means the alleged victim of the crime charged, the prosecution of which is subject to this subdivision.
+(6) As used in this subdivision, “complaining witness” means the alleged victim of the crime charged, the prosecution of which is subject to this
+ subdivision.
 
-(History: Amended by Stats. 2022, Ch. 197, Sec. 1.   (SB 1493)   Effective January 1, 2023.)
+(History: Amended by Stats. 2026, Ch. 50, Sec. 2.   (AB 2556)   Effective January 1, 2027.)
 -------------------------------------------
 
 1104.
