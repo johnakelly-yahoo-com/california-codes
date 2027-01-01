@@ -5,7 +5,7 @@
 
 Source: Official California Legislative Information
         https://downloads.leginfo.legislature.ca.gov/
-Last Updated by State of California: October 02, 2026
+Last Updated by State of California: December 08, 2026
 
 
 ======================================================================
@@ -348,6 +348,43 @@ Whenever the term “Agricultural Code” appears in any law, it means the “Fo
 (b) Applications to utilize Highway Patrol employee services shall be approved or disapproved by the Commissioner of the California Highway Patrol within 30 days of receipt of the application and shall be approved sooner, if possible.
 
 (History: Added by Stats. 1982, Ch. 454, Sec. 23.)
+-------------------------------------------
+
+52.
+
+(a) (1) Any provision that prohibits discrimination on the basis of sex, discrimination on the basis of gender, or similar discrimination shall also be interpreted as prohibiting sex discrimination, as defined in this section.
+
+(2) In case of a conflict between the provisions of this section and other provisions of this code that set forth the scope of sex discrimination, gender discrimination, or similar discrimination, the provisions
+ that would result in greater protections of individuals based on sex, gender, or similar discrimination shall prevail.
+
+(3) This section shall not be construed to impair or diminish any other civil rights protection that is broader in scope.
+
+(b) For purposes of this section, the following definitions shall apply:
+
+(1) “Discrimination” includes, but is not limited to, harassment.
+
+(2) “Pregnancy or related medical conditions” includes, but is not limited to, childbirth, abortion, lactation, miscarriage, fertility, and contraception.
+
+(3) “Sex discrimination” includes, but is not limited to,
+ discrimination based on any of the following actual or perceived characteristics or actions:
+
+(A) Assigned sex or gender category, including female, male, or nonbinary.
+
+(B) Degree of conformity to sex or gender stereotypes.
+
+(C) Gender, including gender identity, gender expression, and access to, and use of, gender affirming care and other related health care.
+
+(D) Pregnancy or related medical conditions.
+
+(E) Decisionmaking, access to care, or potential or actual use of a drug, device, product, or service relating to pregnancy or related medical conditions.
+
+(F) Sexual orientation.
+
+(G) Variations in sex characteristics, including intersex traits or differences in sex development.
+
+(c) This section reflects the existing protections of Sections 1, 1.1, 7, and 8 of Article I of the California Constitution recognizing the individual rights to pursue and obtain safety, happiness, and privacy, ensuring equal protection of the laws, protecting the ability to enter or pursue a business, profession, vocation, or employment, and protecting an individual’s reproductive freedom. This section shall be liberally construed to effectuate the purposes of these constitutional protections.
+
+(History: Added by Stats. 2026, Ch. 952, Sec. 15.   (AB 2563)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -1286,27 +1323,6 @@ For purposes of this article, the following terms have the following meanings:
 
 (c) The department shall do all of the following:
 
-(1) Consult with the Secretaries of the California Environmental Protection Agency,
- the Natural Resources Agency, the Business, Consumer Services, and Housing Agency, and the California Health and Human Services Agency, and all other interested members of the public and private sectors of the state on opportunities for socially disadvantaged farmers and ranchers and to coordinate state programs.
-
-(2) Disseminate information regarding opportunities provided by, including, but not limited to, the United States Department of Agriculture, the United States Environmental Protection Agency, the General Accounting Office, the Office of Management and Budget, and other federal agencies for socially disadvantaged farmers and ranchers.
-
-(3) Evaluate boards, committees, commissions, and advisory panels created pursuant to this code for opportunities for inclusion of socially disadvantaged farmers and ranchers, except those established pursuant to Article 8 (commencing with
- Section 58841) of Chapter 1 of Part 2 of Division 21, Article 7 (commencing with Section 59721) of Chapter 2 of Part 2 of Division 21, and Division 22 (commencing with Section 63901).
-
-(d) This section shall become inoperative on July 1, 2026, and, as of January 1, 2027, is repealed.
-
-(History: Amended by Stats. 2026, Ch. 28, Sec. 20.   (SB 170)   Effective June 29, 2026.   Inoperative July 1, 2026, by its own provisions   Repealed as of January 1, 2027, by its own provisions.   See later operative version added by Sec. 21 of Stats. 2026, Ch. 28.)
--------------------------------------------
-
-513.
-
-(a) The department shall ensure the inclusion of socially disadvantaged farmers and ranchers, including socially disadvantaged farmers and ranchers in urbanized areas, in the development, adoption, implementation, and enforcement of food and agriculture laws, regulations, and policies and programs.
-
-(b) The secretary shall create a position within the department’s executive office to support the efforts of this section and Section 514. The person appointed to that position shall report to the secretary.
-
-(c) The department shall do all of the following:
-
 (1) Consult with the Secretaries of the California Environmental
  Protection Agency, the Natural Resources Agency, the California Housing and Homelessness Agency, and the California Health and Human Services Agency, and all other interested members of the public and private sectors of the state on opportunities for socially disadvantaged farmers and ranchers and to coordinate state programs.
 
@@ -1318,6 +1334,24 @@ For purposes of this article, the following terms have the following meanings:
 (d) This section shall become operative on July 1, 2026.
 
 (History: Repealed (in Sec. 20) and added by Stats. 2026, Ch. 28, Sec. 21.   (SB 170)   Effective June 29, 2026.   Operative July 1, 2026, by its own provisions.)
+-------------------------------------------
+
+513.5.
+
+(a) The secretary may establish two advisory committees, which shall be known as the Black, Indigenous, and People of Color (BIPOC) Producer Advisory Committee and the Small-Scale Producer Advisory Committee, for the purpose of advising the secretary and the department with respect to their responsibilities under this article.
+
+(b) The advisory committees may advise the secretary and the department on programs, policies, education, outreach, technical assistance, and general needs for small-scale producers, medium-scale producers, and socially disadvantaged
+ farmers or ranchers in California.
+
+(c) The members of the advisory committees shall be small-scale or medium-scale socially disadvantaged farmers or ranchers.
+
+(d) While on official business of the advisory committees, all members of the advisory committees shall be reimbursed for actual and necessary travel expenses incurred in the performance of their duties.
+
+(e) (1) The meetings of the advisory committees shall be open and public in accordance with the Bagley-Keene Open Meeting Act (Article 9 (commencing with Section 11120) of Chapter 1 of Part 1 of Division 3 of Title 2 of the Government Code).
+
+(2) Notice of each regular meeting of the advisory committees shall be given in accordance with the Bagley-Keene Open Meeting Act (Article 9 (commencing with Section 11120) of Chapter 1 of Part 1 of Division 3 of Title 2 of the Government Code).
+
+(History: Added by Stats. 2026, Ch. 495, Sec. 1.   (AB 52)   Effective January 1, 2027.)
 -------------------------------------------
 
 514.
@@ -2392,11 +2426,14 @@ The director, the commissioner, or a peace officer may investigate to ascertain 
 
 884.
 
-(a) If for any reason the commodity is not released to the rightful owner after being in the custody of the commissioner for 48 hours or, in the case of a highly perishable commodity, any shorter period of time that the commissioner deems necessary, the commissioner may either sell the commodity by public auction or by private sale at fair market value to a commercial packer of the commodity, or, after 72 hours from the time of seizure, may donate the commodity to a nonprofit charitable organization. If donated, the commodity shall not be sold by the receiving party. If sold, all of the proceeds derived from the sale of the commodity shall be held by the commissioner for a period of not less than six months, during which time the lawful owner of the commodity may submit satisfactory proof of ownership and obtain possession of the proceeds. The commissioner may require the payment by the owner of an amount sufficient to cover the costs incurred for a storage and sale of the commodity, but not to exceed the sale price of the commodity. If, after retention of the proceeds for a period of at least six months, no demand is made or if proof of ownership is not supplied, the commissioner shall deposit the proceeds of the sale of the commodity in the general fund of the county.
+(a) If, for any reason, the commodity is not released to the rightful owner after being in the custody of the commissioner for 48 hours or, in the case of a highly perishable commodity, a shorter period of time that the commissioner deems necessary, the
+ commissioner may either sell the commodity by public auction or by private sale at fair market value to a commercial packer of the commodity, or, after 72 hours from the time of seizure, may donate the commodity to a nonprofit charitable organization. If donated, the commodity shall not be sold by the receiving party. If sold, all of the proceeds derived from the sale of the commodity shall be held by the commissioner for a period of not less than
+ three months, during which time the lawful owner of the commodity may submit satisfactory proof of ownership and obtain possession of the proceeds. The commissioner may require the payment by the owner of an amount sufficient to cover the costs incurred for a storage and sale of the commodity, but not to exceed the sale price of the commodity. If, after retention of the proceeds for a period of at least three months, no demand is made or if proof of ownership is not supplied, the commissioner shall deposit the proceeds of the sale of the commodity into the general fund of the
+ county.
 
 (b) If the commodity is unfit for human consumption, the commissioner may destroy it.
 
-(History: Amended by Stats. 2002, Ch. 946, Sec. 1.   Effective January 1, 2003.)
+(History: Amended by Stats. 2026, Ch. 262, Sec. 1.   (AB 312)   Effective January 1, 2027.)
 -------------------------------------------
 
 885.
@@ -3408,7 +3445,7 @@ Each fair shall make an annual report to the department, as prescribed by the de
 
 
 
-  CHAPTER 2. Fairs and District Agricultural Associations [3101. - 3106.]
+  CHAPTER 2. Fairs and District Agricultural Associations [3101. - 3107.]
 
 3101.
 
@@ -3643,6 +3680,19 @@ The provisions of this chapter, insofar as they are substantially the same as ex
 (History: Added by Stats. 2024, Ch. 559, Sec. 35.   (AB 2143)   Effective January 1, 2025.)
 -------------------------------------------
 
+3107.
+
+(a) A fair shall not issue any invitation to bid or request for proposal, in connection with the awarding of a contract, for services to any person or entity, in a manner that limits the bidding directly or indirectly to any one bidder.
+
+(b) Subdivision (a) does not apply in cases of an emergency, as defined in Section 1102 of the Public Contract Code, where a contract is necessary for the immediate preservation of the public health, welfare, or safety, or protection of fair property, or to any contract with a musician or musical group for the purpose of a live performance event.
+
+(c) Any contract awarded in violation of subdivision (a) shall be void.
+
+(d) For purposes of this section, “fair” means a fair as defined in Section 3101, 3102, 3103, or 3104.
+
+(History: Added by Stats. 2026, Ch. 1018, Sec. 1.   (SB 1223)   Effective January 1, 2027.)
+-------------------------------------------
+
 
 
   CHAPTER 3. Revenue and Fiscal Provisions [3200. - 3224.]
@@ -3736,12 +3786,20 @@ From the total revenue received by the department, the Legislature shall annuall
 
 3204.
 
-(a) Any unallocated balance from Section 3202, 3203, or 3205, revenue deposited into the Fair and Exposition Fund pursuant to Section 19614 of the Business and Professions Code, and funding appropriated by the Legislature or otherwise designated for California fairs pursuant to this chapter or any other law is hereby appropriated without regard to fiscal years for allocation by the Secretary of Food and Agriculture for capital outlay to California fairs for fair projects involving public health and safety, for fair projects involving major and deferred maintenance, for fair projects necessary due to any emergency, for projects that are required by physical changes to the fair site, for projects that are required to protect the fair property or installation, such as fencing and flood protection, and for the
+(a) Any unallocated balance from Section 3202, 3203, or 3205, revenue deposited into the Fair and Exposition Fund pursuant to Section 19614 of the Business and Professions Code, and funding appropriated by the Legislature or otherwise designated for California fairs pursuant to this chapter or any other law is hereby appropriated without regard to fiscal years for allocation by the secretary for capital outlay to California fairs for fair projects involving public health, fire and life safety, and emergency services improvement projects at fairs, California Code of Regulations compliance projects, and maintenance projects at fairgrounds, for projects that are required by physical changes to the fair site, for projects that are required to protect the
+ fair property or installation, such as fencing and flood protection, and for the
  acquisition or improvement of any property or facility that will serve to enhance the operation of the fair.
 
-(b) A portion of the funds subject to allocation pursuant to subdivision (a) may be allocated to California fairs for general operational support. It is the intent of the Legislature that these moneys be used primarily for those fairs whose sources of revenue may be limited for purposes specified in this section.
+(b) A portion of the moneys subject to allocation pursuant to subdivision (a) may be allocated to California fairs for general operational support. It is the intent of the Legislature that these moneys be used primarily for those fairs whose sources of revenue may be limited for purposes specified in this section.
 
-(History: Added by Stats. 2024, Ch. 559, Sec. 41.   (AB 2143)   Effective January 1, 2025.)
+(c) Except as provided in subdivision (e), moneys deposited into the Fair and Exposition Fund after November 1 of each year shall be allocated for purposes of subdivisions (a) and (b) within 90 days of the receipt of the moneys.
+
+(d) Except as provided in subdivision (e), all available moneys in the Fair and Exposition Fund shall be allocated to the network of California fairs pursuant to an approved expenditure plan no later than December 31 of each calendar year.
+
+(e) Beginning January
+ 1, 2027, and every year thereafter, from the total moneys deposited into the Fair and Exposition Fund and subject to allocation pursuant to subdivision (a), including moneys appropriated pursuant to subdivision (e) of Section 3203, a reasonable amount may be retained from year to year as a prudent reserve for contingencies. The remainder of the moneys shall be allocated annually as specified in subdivision (d).
+
+(History: Amended by Stats. 2026, Ch. 270, Sec. 1.   (AB 1711)   Effective January 1, 2027.)
 -------------------------------------------
 
 3205.
@@ -8977,7 +9035,7 @@ Upon termination of this article, any remaining funds received pursuant to this 
 
 (b) There exists an ongoing need for at least fifteen million dollars ($15,000,000) annually in research and programs to combat Pierce’s disease and its vectors in California.
 
-(History: Amended by Stats. 2015, Ch. 303, Sec. 171.   (AB 731)   Effective January 1, 2016.   Inoperative March 1, 2031.   Repealed as of January 1, 2032, pursuant to Section 6046.)
+(History: Amended by Stats. 2015, Ch. 303, Sec. 171.   (AB 731)   Effective January 1, 2016.   Conditionally inoperative, pursuant to Section 6046.   Conditionally repealed, pursuant to Section 6046.)
 -------------------------------------------
 
 6046.
@@ -8988,13 +9046,13 @@ Upon termination of this article, any remaining funds received pursuant to this 
 
 (c) (1) There is hereby created the Pierce’s Disease Management Account in the Department of Food and Agriculture Fund.
 
-(2) The account shall consist of money transferred from the General Fund and money made available from federal, industry, and other sources. Money made available from federal, industry, and other sources shall be available for expenditure
- without regard to fiscal year for the purpose of combating Pierce’s disease or its vectors and for the purpose described in Section 6047.30. State general funds to be used for research shall be expended only when the secretary has received commitments from nonstate sources for at least a 25-percent match for each state dollar to be expended.
+(2) The account shall consist of money transferred from the General Fund and money made available from federal, industry, and other sources. Money made available from federal, industry, and other sources shall be available for
+ expenditure without regard to fiscal year for the purpose of combating Pierce’s disease or its vectors and for the purpose described in Section 6047.30. State general funds to be used for research shall be expended only when the secretary has received commitments from nonstate sources for at least a 25-percent match for each state dollar to be expended.
 
 (d) The funds appropriated pursuant to this section to the Department of Food and Agriculture Fund for the purpose of combating Pierce’s disease and its vectors shall be used for costs that are incurred by the state or by local entities for the purpose of research and other efforts to combat Pierce’s disease and its vectors.
 
-(e) Whenever, in any county, funds are allocated by the department for local assistance regarding Pierce’s disease and its vectors, those funds shall be made available to a local public entity, or local public entities,
- designated by that county’s board of supervisors.
+(e) Whenever, in any county, funds are allocated by the department for local assistance regarding Pierce’s disease and its vectors, those funds shall be made available to a local public entity, or local public
+ entities, designated by that county’s board of supervisors.
 
 (f) Funds appropriated for local assistance shall not be allocated to the local public entity until the local public entity creates a Pierce’s disease work plan that is approved by the department. Any funds allocated by the department to a designated local public entity shall be used for activities consistent with the local Pierce’s disease work plan or other programs or work plans approved by the department. It shall be the responsibility of the designated local public entity to develop and implement the local Pierce’s disease work plan. Upon request, the department shall provide consultation to the local public entity regarding its work plan.
 
@@ -9012,22 +9070,21 @@ Upon termination of this article, any remaining funds received pursuant to this 
 
 (h) On an annual basis, while funds appropriated by this section are available for encumbrance, the department shall review the progress of each local public entity’s activities regarding Pierce’s disease and its vectors and, as needed, make recommendations regarding those activities to the local public entity.
 
-(i) This article shall become inoperative on March 1, 2031, and as of January 1, 2032, is repealed, unless a later enacted statute that is enacted before January 1, 2032, deletes or extends the dates on which it becomes inoperative and is
- repealed.
+(i) If Article 8.5 (commencing with Section 6047.1) becomes inoperative pursuant to Section 6047.27 as a result of the secretary making a finding that a favorable vote in the referendum has not been given, this article shall become inoperative on March 1 on the fifth calendar year following the calendar year in which the referendum is held, and as of January 1 of the following calendar year, is repealed.
 
-(History: Amended by Stats. 2024, Ch. 197, Sec. 1.   (AB 1861)   Effective January 1, 2025.   Repealed as of January 1, 2032, by its own provisions.    Note: Termination clause affects Article 8, comprising Sections 6045 to 6047.)
+(History: Amended by Stats. 2026, Ch. 498, Sec. 1.   (AB 230)   Effective January 1, 2027.   Conditionally repealed, as prescribed by its own provisions.   Note: Termination clause affects Article 8, comprising Sections 6045 to 6047.)
 -------------------------------------------
 
 6047.
 
 The secretary may establish, maintain, and enforce regulations consistent with the intent of the Legislature as expressed in this article as may be necessary to interpret, clarify, or implement this article. This authority shall be liberally construed to effectuate the intent of this article.
 
-(History: Added by Stats. 2000, Ch. 21, Sec. 1.   Effective May 19, 2000.   Inoperative March 1, 2031.   Repealed as of January 1, 2032, pursuant to Section 6046.)
+(History: Added by Stats. 2000, Ch. 21, Sec. 1.   Effective May 19, 2000.   Conditionally inoperative, pursuant to Section 6046.   Conditionally repealed, pursuant to Section 6046.)
 -------------------------------------------
 
 
 
-  ARTICLE 8.5. Pierce’s Disease and the Glassy-winged Sharpshooter [6047.1. - 6047.30.]
+  ARTICLE 8.5. Winegrape Pest and Disease Prevention [6047.1. - 6047.31.]
 
 6047.1.
 
@@ -9046,14 +9103,14 @@ The Legislature finds and declares the following:
 
 (f) The assessments shall be collected and expended for purposes consistent with Sections 6046 and 6047.30.
 
-(History: Amended by Stats. 2009, Ch. 325, Sec. 2.   (SB 2)   Effective January 1, 2010.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Amended by Stats. 2009, Ch. 325, Sec. 2.   (SB 2)   Effective January 1, 2010.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.2.
 
-For the purposes of this article, the following definitions shall govern its construction:
+For the purposes of this article, the following definitions apply:
 
-(a) “Board” means the Pierce’s Disease and Glassy-winged Sharpshooter Board.
+(a) “Board” means the Winegrape Pest and Disease Prevention Board.
 
 (b) “Department” means the Department of Food and Agriculture.
 
@@ -9061,17 +9118,16 @@ For the purposes of this article, the following definitions shall govern its con
 
 (d) “Producer” means a grower, including a cooperative, of grapes in California for wine, wine vinegar, juice, concentrate, or beverage brandy.
 
-(e) “Processor” means a processor
- who crushes grapes in California for wine, wine vinegar, juice, concentrate, or beverage brandy.
+(e) “Processor” means a processor who crushes grapes in California for wine, wine vinegar, juice, concentrate, or beverage brandy.
 
 (f) “Person” means a producer, processor, or any other entity that holds title to grapes subject to assessment.
 
-(g) “Purchase” means the taking by sale, discount, negotiation, mortgage, pledge, lien, issue or reissue, gift, or any other voluntary transaction creating an interest in property. For purposes of this subdivision, “sale” shall consist of the passing of title from the seller to the buyer for a price.
+(g) “Purchase” means the taking by sale, discount, negotiation, mortgage, pledge, lien, issue or reissue, gift, or any other voluntary transaction creating an interest in property. For purposes of this subdivision, “sale” shall consist of the passing of title from the seller to
+ the buyer for a price.
 
 (h) “Purchased grapes” means grapes grown in California, crushed by a processor for wine, wine vinegar, juice, concentrate, or beverage brandy, and purchased from a person considered a separate entity from the purchaser.
 
-(i) “Grapes not purchased”
- means all other grapes grown in California and crushed by a processor for wine, wine vinegar, juice, concentrate, or beverage brandy, including, but not limited to, the following:
+(i) “Grapes not purchased” means all other grapes grown in California and crushed by a processor for wine, wine vinegar, juice, concentrate, or beverage brandy, including, but not limited to, the following:
 
 (1) Grapes grown by a person who is not considered a separate entity from the processor or who is a member of the processor cooperative.
 
@@ -9081,12 +9137,12 @@ For the purposes of this article, the following definitions shall govern its con
 
 (k) “Other designated pests and diseases” means pests and diseases designated by the secretary as provided in Section 6047.30.
 
-(History: Amended by Stats. 2009, Ch. 325, Sec. 3.   (SB 2)   Effective January 1, 2010.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Amended by Stats. 2026, Ch. 498, Sec. 3.   (AB 230)   Effective January 1, 2027.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.3.
 
-(a) Within 90 days after the effective date of this section, the secretary shall create in the department the Pierce’s Disease and Glassy-winged Sharpshooter Board, which shall consist of at least 14, but not more than 15 members, of which eight shall be representatives of producers who are not also processors and six shall be representatives of processors who are also producers.
+(a) The secretary shall create in the department the Winegrape Pest and Disease Prevention Board, which shall consist of at least 14, but not more than 15 members, of which eight shall be representatives of producers who are not also processors and six shall be representatives of processors who are also producers.
 
 (b) The secretary shall appoint the members of the board from recommendations received from the industry. In making the appointments, the secretary shall select no more than one person from a producer or processor entity and shall ensure that there is representation on the board from each of the major grape production areas in the state.
 
@@ -9096,14 +9152,14 @@ For the purposes of this article, the following definitions shall govern its con
 
 (e) It is hereby declared, as a matter of legislative determination, that persons appointed to the board are intended to represent and further the interests of the industry concerned, and that this representation and furtherance is intended to serve the public interest. Accordingly, the Legislature finds that, with respect to persons who are appointed to the board, the industry concerned is tantamount to, and constitutes, the public generally within the meaning of Section 87103 of the Government Code.
 
-(History: Amended by Stats. 2004, Ch. 485, Sec. 3.   Effective September 10, 2004.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Amended by Stats. 2026, Ch. 498, Sec. 4.   (AB 230)   Effective January 1, 2027.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.3.5.
 
-Notwithstanding any other provision of law, the secretary, upon the recommendation of the board, may contract with any nonprofit authoritative scientific body with expertise in agricultural issues in order to expedite research relating to the eradication of Pierce’s disease.
+Notwithstanding any other law, the secretary, upon the recommendation of the board, may contract with any nonprofit authoritative scientific body with expertise in agricultural issues in order to expedite research relating to the prevention of Pierce’s disease and other designated pests and diseases.
 
-(History: Added by renumbering Section 6047.35 by Stats. 2005, Ch. 12, Sec. 3.   Effective June 9, 2005.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Amended by Stats. 2026, Ch. 498, Sec. 5.   (AB 230)   Effective January 1, 2027.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.4.
@@ -9133,7 +9189,7 @@ Notwithstanding any other provision of law, the secretary, upon the recommendati
 (c) As
  authorized by the board, members of the board may receive per diem and mileage in accordance with the rules of the Department of Human Resources for attendance at meetings and other approved board activities.
 
-(History: Amended by Stats. 2012, Ch. 665, Sec. 17.   (SB 1308)   Effective January 1, 2013.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Amended by Stats. 2012, Ch. 665, Sec. 17.   (SB 1308)   Effective January 1, 2013.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.5.
@@ -9154,14 +9210,14 @@ Notwithstanding any other provision of law, the secretary, upon the recommendati
 
 (d) Processors subject to this article and expenditure of the funds collected pursuant to this article are subject to audit by the department.
 
-(History: Amended by Stats. 2004, Ch. 485, Sec. 6.   Effective September 10, 2004.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Amended by Stats. 2004, Ch. 485, Sec. 6.   Effective September 10, 2004.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.6.
 
 The secretary shall accept the recommendations of the board unless he or she determines that the recommendations are not practicable or in the interest of the industry or the public. The secretary shall provide the board with the reasons for his or her decision within 15 days if the secretary does not accept a recommendation of the board.
 
-(History: Amended by Stats. 2002, Ch. 741, Sec. 4.   Effective September 20, 2002.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Amended by Stats. 2002, Ch. 741, Sec. 4.   Effective September 20, 2002.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.7.
@@ -9181,7 +9237,7 @@ The secretary shall accept the recommendations of the board unless he or she det
 
 (3) Grapes for which an assessment has been withheld, paid, or is already owed.
 
-(History: Amended by Stats. 2014, Ch. 231, Sec. 3.   (AB 1642)   Effective January 1, 2015.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Amended by Stats. 2014, Ch. 231, Sec. 3.   (AB 1642)   Effective January 1, 2015.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.8.
@@ -9196,7 +9252,7 @@ The secretary shall accept the recommendations of the board unless he or she det
 
 (2) Be responsible for the remittance of the assessment for the crushing of grapes from persons not considered a separate entity from the processor.
 
-(History: Added by Stats. 2001, Ch. 103, Sec. 3.   Effective July 25, 2001.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Added by Stats. 2001, Ch. 103, Sec. 3.   Effective July 25, 2001.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.9.
@@ -9210,7 +9266,7 @@ The secretary shall accept the recommendations of the board unless he or she det
 (2) The weighted average price per ton delivered basis
  purchased from all nonrelated sources for wine, concentrate, juice, wine vinegar, and beverage brandy by processors, by type, variety, and reporting district where grown for the grapes delivered, sources as reported by the secretary pursuant to Section 55601.5 for the immediately preceding marketing season.
 
-(History: Amended by Stats. 2015, Ch. 303, Sec. 172.   (AB 731)   Effective January 1, 2016.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Amended by Stats. 2015, Ch. 303, Sec. 172.   (AB 731)   Effective January 1, 2016.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.10.
@@ -9221,14 +9277,14 @@ The secretary shall accept the recommendations of the board unless he or she det
 
 (c) Processors shall not charge producers an administrative fee for collecting and remitting assessments.
 
-(History: Amended by Stats. 2025, Ch. 188, Sec. 1.   (AB 1322)   Effective January 1, 2026.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.    Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Amended by Stats. 2025, Ch. 188, Sec. 1.   (AB 1322)   Effective January 1, 2026.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.11.
 
 Any producer who disputes the amount of the assessment may file a claim with the department. The producer shall prove his or her claim by a preponderance of the evidence.
 
-(History: Added by Stats. 2001, Ch. 103, Sec. 3.   Effective July 25, 2001.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Added by Stats. 2001, Ch. 103, Sec. 3.   Effective July 25, 2001.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.12.
@@ -9238,7 +9294,7 @@ Any producer who disputes the amount of the assessment may file a claim with the
 (b) Notwithstanding subdivision (a), the Joint Legislative Audit Committee and the State Auditor shall maintain independent authority to audit the expenditure of industry
  assessments.
 
-(History: Amended by Stats. 2010, Ch. 328, Sec. 73.   (SB 1330)   Effective January 1, 2011.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Amended by Stats. 2010, Ch. 328, Sec. 73.   (SB 1330)   Effective January 1, 2011.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.13.
@@ -9249,7 +9305,7 @@ Any producer who disputes the amount of the assessment may file a claim with the
 
 (c) The court shall, in the court’s discretion, issue orders restraining a party or parties to a judicial proceeding involving this article from disseminating any proprietary information to the public or any other person not a party to that judicial proceeding.
 
-(History: Amended by Stats. 2005, Ch. 12, Sec. 1.   Effective June 9, 2005.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Amended by Stats. 2005, Ch. 12, Sec. 1.   Effective June 9, 2005.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.14.
@@ -9258,121 +9314,122 @@ Any producer who disputes the amount of the assessment may file a claim with the
 
 (b) A producer may not bring any claim against a processor for damages, or otherwise, in connection with the assessment or the required deduction by the processor of the moneys owed to the producer as provided in this article.
 
-(History: Added by Stats. 2001, Ch. 103, Sec. 3.   Effective July 25, 2001.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Added by Stats. 2001, Ch. 103, Sec. 3.   Effective July 25, 2001.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.15.
 
 Upon termination of this article, and based upon a recommendation of the board subject to approval by the secretary, any collected assessments not required to defray financial obligations incurred pursuant to this article shall be returned on a pro rata basis to all persons from whom assessments were collected during the marketing season immediately preceding the date of termination or paid to any existing state or federal program engaged in disease prevention or research activities in the grape industry. The assessments refunded to processors shall be paid to producers if the assessment was previously deducted from moneys owed to the producer by the processor.
 
-(History: Added by Stats. 2001, Ch. 103, Sec. 3.   Effective July 25, 2001.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Added by Stats. 2001, Ch. 103, Sec. 3.   Effective July 25, 2001.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.16.
 
 No action in law or equity may be brought against any members or agent of the board, nor shall any member or agent of the board be personally liable for the actions of the board or the department. No member or agent of the board is responsible individually in any way to any other person for errors in judgment, mistakes, or other acts, either of commission or omission, as a principal, agent, or employee, except for his or her own individual acts of dishonesty or crime. No member or agent of the board, is responsible individually for an act or omission of any other member or agent of the board, or the department. Liability is several and not joint, and no member or agent of the board is liable for the default of any other member or agent of the board, or the department.
 
-(History: Added by Stats. 2001, Ch. 103, Sec. 3.   Effective July 25, 2001.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Added by Stats. 2001, Ch. 103, Sec. 3.   Effective July 25, 2001.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.17.
 
 This article shall not be subject to Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code.
 
-(History: Added by Stats. 2001, Ch. 103, Sec. 3.   Effective July 25, 2001.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Added by Stats. 2001, Ch. 103, Sec. 3.   Effective July 25, 2001.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.18.
 
 This article shall be liberally construed. If any provision of this article or the application thereof to any person or circumstances is held to be invalid, the invalidity shall not affect other provisions or applications of the article which can be given effect without the invalid provision or application, and, to this end, the provisions of this article are severable.
 
-(History: Added by Stats. 2001, Ch. 103, Sec. 3.   Effective July 25, 2001.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Added by Stats. 2001, Ch. 103, Sec. 3.   Effective July 25, 2001.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.19.
 
-(a) On or before December 31 of every year, the secretary, after consultation with the board, shall make publicly available on the department’s internet website, a report on the status of this article and Article 8 (commencing with Section 6045), including, but not limited to, program expenditures, progress, and ongoing priorities in
- combating Pierce’s disease and its vectors in California for the previous calendar year.
+(a) On or before December 31 of every year, the secretary, after consultation with the board, shall make publicly available on the department’s internet website, a report on the status of this article and Article 8 (commencing with Section 6045), including, but not limited to, program expenditures, progress, and ongoing priorities in combating Pierce’s disease and its vectors and other designated pests and diseases in California for the previous calendar year.
 
-(b) The report shall include a financial accounting, including the distribution of industry assessments and any unexpended amount on deposit, of the department’s efforts to contain Pierce’s disease and its vectors.
+(b) The report shall include a financial accounting, including the distribution of industry assessments and any unexpended amount on deposit, of the department’s efforts to contain Pierce’s disease
+ and its vectors and other designated pests and diseases.
 
-(c) If this article does not become inoperative on an earlier date pursuant to Section 6047.20 or 6047.27, this article shall remain in effect only until March 1, 2031, and in any case is repealed as of that date, unless a later enacted statute, that is enacted before March 1,
- 2031,
- deletes or extends that date.
-
-(History: Amended by Stats. 2024, Ch. 197, Sec. 2.   (AB 1861)   Effective January 1, 2025.   Repealed as of March 1, 2031, by its own provisions.    Note: Repeal affects Article 8.5, comprising Sections 6047.1 to 6047.30. See also repeal in Section 6047.29.)
+(History: Amended by Stats. 2026, Ch. 498, Sec. 6.   (AB 230)   Effective January 1, 2027.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.20.
 
-This article shall become inoperative as of March 1, 2026, unless the secretary finds, in a referendum conducted by the secretary, or a person designated by the secretary, subsequent to the operative date of the amendments to this section adopted in 2024, that a favorable vote has been given pursuant to this article.
+No later than June 30, 2030, the secretary shall hold one or more public hearings to determine whether the operation of this article should be continued. Thereafter, the secretary shall conduct the review process as necessary, but not less frequent than once every five years.
 
-(History: Amended by Stats. 2024, Ch. 197, Sec. 3.   (AB 1861)   Effective January 1, 2025.   Repealed as of March 1, 2031, pursuant to Section 6047.19.    Note: Except for Sections 6047.19 and 6047.29, the inoperation clause in this section applies to Article 8.5, comprising Sections 6047.1 to 6047.30.)
+(History: Repealed and added by Stats. 2026, Ch. 498, Sec. 8.   (AB 230)   Effective January 1, 2027.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.21.
 
-(a) No later than April 15, 2025, the secretary shall establish a list of those persons eligible to vote on the continued implementation of this article.
+(a) (1) If the secretary finds after the hearing conducted pursuant to Section 6047.20 that a substantial question of opposition does not exist among affected producers under this article, the operation of this article shall continue in effect without a referendum.
 
-(b) Eligibility shall be limited to the producers, processors, and persons who paid the assessment on grapes crushed in the immediately preceding season.
+(2) If the secretary finds after the hearing conducted pursuant to Section 6047.20 that a substantial question of opposition exists among affected producers under this article regarding whether the operation of this article should be continued, the secretary shall submit the article for approval using the following voting procedures set forth in this section and Sections 6047.22 to 6047.27, inclusive. If the secretary determines the requirement for referendum has been met, the secretary shall establish a list of persons eligible to vote on the continued implementation of this article.
 
-(c) (1) In establishing the list, the secretary may require processors, producers, and others to submit the names, mailing addresses, and assessment values of all producers who paid
- the assessment on grapes crushed in the immediately preceding marketing season.
+(3) As used in this subdivision, “substantial question of opposition” means opposition to the substance of the petition among currently affected producers and is not intended to mean a particular number of producers.
 
-(2) The information required by the secretary shall be filed either with the annual assessment report or no later than 30 days following receipt of a written notice from the secretary requesting the information.
+(b) Eligibility shall be limited to the producers, processors, and persons who paid the assessment on grapes crushed in the immediately preceding marketing season.
 
-(d) Any producer whose name does not appear on the secretary’s list may have their name added to the list by filing with the secretary a signed statement identifying them as a producer that paid an assessment during the most recent marketing season.
+(c) (1) In establishing the list, the secretary may require processors, producers, and others to submit the names, mailing addresses, and assessment values of all producers who paid the assessment on grapes crushed in the immediately preceding marketing season.
 
-(History: Amended by Stats. 2024, Ch. 197, Sec. 4.   (AB 1861)   Effective January 1, 2025.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.    Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(2) The information required by the secretary shall be filed either with the
+ information submitted to the department pursuant to Sections 55601.5 and 55601.6 or no later than 30 days following receipt of a written notice from the secretary requesting the information.
+
+(d) Any producer whose name does not appear on the secretary’s list may have their name added to the list by filing with the secretary a signed statement identifying themselves as a producer that paid an assessment during the most recent marketing season.
+
+(History: Amended by Stats. 2026, Ch. 498, Sec. 9.   (AB 230)   Effective January 1, 2027.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.22.
 
-For the purpose of voting in the referendum required in Section 6047.20, only a person required to pay the assessment pursuant to Section 6047.8 shall have the right to vote.
+For the purpose of voting in the referendum required in Section 6047.21, only a person required to pay the assessment pursuant to Section 6047.8 shall have the right to vote.
 
-(History: Added by Stats. 2004, Ch. 485, Sec. 11.   Effective September 10, 2004.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Amended by Stats. 2026, Ch. 498, Sec. 10.   (AB 230)   Effective January 1, 2027.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.23.
 
-In determining whether this article shall become inoperative, the secretary shall find that at least 40 percent of the total number of persons from the list established by the secretary participated in the referendum, and that either one of the following occurred:
+In determining whether this article shall become inoperative, the secretary shall find that either one of the following occurred:
 
-(a) 65 percent or more of the persons who voted in the referendum voted in favor of this article, and the persons who voted paid a majority of the assessment dollars on grapes in the preceding marketing season that were paid by all the persons who voted in the referendum.
+(a) Sixty-five percent or more of the persons who voted in the referendum voted in favor of this article, and the persons who voted paid a majority of the assessment dollars on grapes in the preceding marketing season that were paid by all the
+ persons who voted in the referendum.
 
 (b) A majority of the persons who voted in the referendum voted in favor of this article, and the persons who voted paid 65 percent or more of the assessment dollars on grapes in the preceding marketing season that were paid by all the persons who voted in the referendum.
 
-(History: Added by Stats. 2004, Ch. 485, Sec. 12.   Effective September 10, 2004.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Amended by Stats. 2026, Ch. 498, Sec. 11.   (AB 230)   Effective January 1, 2027.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.24.
 
 In determining whether the referendum is approved by producers pursuant to the provisions of this article, the secretary shall consider the vote in favor of the referendum of any nonprofit agricultural cooperative marketing association, which is authorized by its members so to assent, as being the assent, approval, or favor of the producers that are members of, or stockholders in, that nonprofit agricultural cooperative marketing association.
 
-(History: Added by Stats. 2004, Ch. 485, Sec. 13.   Effective September 10, 2004.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Added by Stats. 2004, Ch. 485, Sec. 13.   Effective September 10, 2004.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.25.
 
 The secretary shall establish a period in which to conduct the referendum that shall not be less than 10 days nor more than 60 days in duration. The secretary may prescribe additional procedures to conduct the referendum. If the initial period established is less than 60 days, the secretary may extend the period. However, the total referendum period may not exceed 60 days.
 
-(History: Added by Stats. 2004, Ch. 485, Sec. 13.5.   Effective September 10, 2004.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Added by Stats. 2004, Ch. 485, Sec. 13.5.   Effective September 10, 2004.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.26.
 
 Nonreceipt of a ballot shall not invalidate a referendum.
 
-(History: Added by Stats. 2004, Ch. 485, Sec. 14.   Effective September 10, 2004.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Added by Stats. 2004, Ch. 485, Sec. 14.   Effective September 10, 2004.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.27.
 
-(a) If the secretary finds that a favorable vote as provided in this article has not been given subsequent to the operative date of the amendments to this section adopted in 2024, this article shall become inoperative as of March 1, 2026.
+(a) (1) If the secretary finds that a favorable vote as provided in this article has not been given, this article, except as provided in Sections 6047.29 and 6047.31, shall become inoperative as of March
+ 1 of the calendar year immediately following the calendar year in which the referendum is held.
 
-(b) If the secretary finds that a favorable vote has been given as provided in this article, the secretary shall certify and give notice of
- the favorable vote to all persons whose names and addresses may be on file with the secretary as provided in Section 6047.21.
+(b) If the secretary finds that a favorable vote has been given as provided in this article, the secretary shall certify and give notice of the favorable vote to all persons whose names and addresses may be on file with the secretary as provided in Section 6047.21.
 
-(History: Amended by Stats. 2024, Ch. 197, Sec. 5.   (AB 1861)   Effective January 1, 2025.   Repealed as of March 1, 2031, pursuant to Section 6047.19.    Note: Except for Sections 6047.19 and 6047.29, the inoperation clause in subd. (a) applies to Article 8.5, comprising Sections 6047.1 to 6047.30.)
+(History: Amended by Stats. 2026, Ch. 498, Sec. 12.   (AB 230)   Effective January 1, 2027.   Conditionally repealed pursuant to Section 6047.31.   Note: Except for Section 6047.29, the inoperation clause applies to Article 8.5, comprising Sections 6047.1 to 6047.30.)
 -------------------------------------------
 
 6047.28.
@@ -9381,19 +9438,18 @@ Nonreceipt of a ballot shall not invalidate a referendum.
 
 (b) If any provision of this section or its application is held invalid, that invalidity shall not affect other provisions or applications that can be given effect without the invalid provision or application.
 
-(History: Added by Stats. 2004, Ch. 485, Sec. 16.   Effective September 10, 2004.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Added by Stats. 2004, Ch. 485, Sec. 16.   Effective September 10, 2004.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.29.
 
-(a) The secretary shall appoint an advisory task force consisting of scientific experts, including, but not limited to, university researchers and agricultural representatives, for the purpose of advising the secretary on the control and management of Pierce’s disease.
+(a) The secretary shall appoint an advisory task force consisting of scientific experts, including, but not limited to, university researchers and agricultural representatives, for the purpose of advising the secretary on the control and management of Pierce’s disease and other designated pests and diseases.
 
 (b) Members of the advisory task force, or alternate members when acting as members, may be reimbursed, upon request, for necessary expenses incurred by them in the performance of their duties.
 
-(c) Notwithstanding Sections 6047.20 and 6047.27, this section shall remain in effect until March 1,
- 2031, and as of that date is repealed, unless a later enacted statute, that is enacted before March 1, 2031, deletes or extends that date.
+(c) Notwithstanding Section 6047.27, if this article becomes inoperative pursuant to Section 6047.27 as a result of the secretary making a finding that a favorable vote in the referendum has not been given, this section shall become inoperative on March 1 on the fifth calendar year following the calendar year in which the referendum is held.
 
-(History: Amended by Stats. 2024, Ch. 197, Sec. 6.   (AB 1861)   Effective January 1, 2025.   Repealed as of March 1, 2031, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 498, Sec. 13.   (AB 230)   Effective January 1, 2027.   Conditionally inoperative by its own provisions.   Conditionally repealed pursuant to Section 6047.31.)
 -------------------------------------------
 
 6047.30.
@@ -9414,7 +9470,14 @@ Nonreceipt of a ballot shall not invalidate a referendum.
 
 (5) Scientific experts, including, but not limited to, university researchers, entomologists, plant pathologists, economists, and other agricultural representatives have provided information and advice in support of the findings described in paragraphs (1), (2), (3), and (4). For purposes of this paragraph, it is not required that all scientific experts consulted by the board agree or provide similar advice.
 
-(History: Added by Stats. 2009, Ch. 325, Sec. 11.   (SB 2)   Effective January 1, 2010.   Conditionally inoperative on March 1, 2026, as provided in Sections 6047.20 and 6047.27.   Repealed as of March 1, 2031, pursuant to Section 6047.19.)
+(History: Added by Stats. 2009, Ch. 325, Sec. 11.   (SB 2)   Effective January 1, 2010.   Conditionally inoperative pursuant to Section 6047.27.   Conditionally repealed pursuant to Section 6047.31.)
+-------------------------------------------
+
+6047.31.
+
+If this article becomes inoperative pursuant to Section 6047.27, this article shall be repealed as of January 1 of the calendar year following the calendar year that Section 6047.29 becomes inoperative.
+
+(History: Added by Stats. 2026, Ch. 498, Sec. 14.   (AB 230)   Effective January 1, 2027.   Conditionally repealed by its own provisions.   Note: Repeal affects Article 8.5, comprising Sections 6047.1 to 6047.31.)
 -------------------------------------------
 
 
@@ -11678,7 +11741,7 @@ PART 2. SHIPMENTS [6301. - 6524.]
 
 
 
-  CHAPTER 1. Generally [6301. - 6344.]
+  CHAPTER 1. Generally [6301. - 6353.]
 
 
 
@@ -11806,6 +11869,82 @@ If the director or the commissioner determines that the pest seeds can be destro
 If the director or the commissioner determines that no adverse effect to agriculture would result from allowing the shipment to be stored in quarantine pending treatment or shipment out of the state, or from procedures incidental thereto, the shipment may be so stored for such a period of time in an approved place under such conditions as the director or commissioner may require.
 
 (History: Enacted by Stats. 1967, Ch. 15.)
+-------------------------------------------
+
+
+
+  ARTICLE 4. Noxious Weeds Online Marketplaces [6351. - 6353.]
+
+6351.
+
+For purposes of this article, all of the following definitions apply:
+
+(a) “Online marketplace” means an electronically accessed platform that includes features that facilitate a third-party seller to engage in any part of a transaction, including the sale, purchase, payment, storage, shipping, or delivery
+ of a product for delivery into this state.
+
+(b) “Reasonable controls” means reasonable procedures, acts, or practices that are designed and implemented to do all of the following:
+
+(1) Prevent the acceptance of payment for a noxious weed listed for delivery to an address in the state, including, but not limited to, a noxious weed listed for sale by its scientific name, common name, or a publicly known variation of either.
+
+(2) Maintain a process to identify and address mislabeling or deceptive marketing of a plant for the purpose of avoiding detection of a noxious weed.
+
+(3) Identify and restrict a third-party seller whose listings for noxious
+ weeds are repeatedly successfully processed on the online marketplace despite the reasonable controls.
+
+(c) “Third-party seller” means a person or entity, independent of an online marketplace, who sells, offers to sell, or contracts with an online marketplace to sell or ship a product for delivery into this state using an online marketplace.
+
+(History: Added by Stats. 2026, Ch. 290, Sec. 1.   (AB 2143)   Effective January 1, 2027.   Operative on April 1, 2027, pursuant to Section 6353.)
+-------------------------------------------
+
+6352.
+
+(a) An online marketplace shall not facilitate the sale or shipment of a noxious weed for delivery to an address located in the state.
+
+(b) If the secretary or commissioner identifies a shipment of a noxious
+ weed and the secretary determines that the shipment originated from, or occurred through a transaction conducted through, an online marketplace in violation of subdivision (a), the secretary may provide written notice to the online marketplace that it may be subject to an administrative penalty for that violation that includes, to the extent feasible, all of the following information:
+
+(1) The identity of the third-party seller.
+
+(2) The product listing.
+
+(3) The noxious weed identified in the shipment.
+
+(c) (1) The secretary may levy an
+ administrative penalty against the online marketplace for a violation of subdivision (a), except as provided in subdivision (e), if both of the following occur:
+
+(A) The online marketplace received written notice pursuant to subdivision (b).
+
+(B) The secretary or commissioner identifies a shipment of a noxious weed and the secretary determines that the shipment originated from, or occurred through a
+ transaction conducted through, an online marketplace in violation of subdivision (a) following the online marketplace receiving any written notice pursuant to subdivision (b).
+
+(2) If the secretary levies an administrative penalty pursuant to paragraph (1), the administrative penalty shall be as follows:
+
+(A) Twenty-five thousand dollars ($25,000) for the first violation after written notice pursuant to subdivision (b).
+
+(B) Fifty thousand dollars ($50,000) for a second violation.
+
+(C) Seventy-five thousand dollars ($75,000) for a third or subsequent violation.
+
+(d) The secretary may levy a separate
+ administrative penalty against the online marketplace, in addition to any other administrative penalty levied pursuant to subdivision (c), in an amount equal to the reasonable costs associated with remediating damage caused by a violation of subdivision (a).
+
+(e) An online marketplace shall not be subject to an administrative penalty pursuant to subdivision (c) or (d) if the online marketplace demonstrates to the satisfaction of the secretary that it has implemented, and maintains, reasonable controls.
+
+(f) Review of a decision of
+ the secretary to impose a penalty pursuant to this section may be sought by the online marketplace that the penalty was levied against within 30 days of the date of the decision pursuant to Section 1094.5 of the Code of Civil Procedure.
+
+(g) The revenues from an administrative penalty levied pursuant to this section shall be deposited into the Department of Food and Agriculture Fund to, upon appropriation by the Legislature, cover costs related to the enforcement of this division.
+
+(h) Notwithstanding any other law, an online marketplace subject to an administrative penalty pursuant to this section shall only be subject to the administrative penalties described in this section.
+
+(History: Added by Stats. 2026, Ch. 290, Sec. 1.   (AB 2143)   Effective January 1, 2027.   Operative on April 1, 2027, pursuant to Section 6353.)
+-------------------------------------------
+
+6353.
+
+This article shall become operative on April 1, 2027.
+
+(History: Added by Stats. 2026, Ch. 290, Sec. 1.   (AB 2143)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -12751,13 +12890,13 @@ For the purposes of this article:
 
 (c) Moneys appropriated for expenditure by the secretary for the purposes of this article may be spent without regard to fiscal year and shall be allocated as follows:
 
-(1) Sixty percent of the moneys in the account shall be made available to eligible weed management areas or county agricultural
- commissioners for the control and abatement of noxious and invasive weeds according to an approved integrated weed management plan. These control moneys shall be made available through a grant program administered by the department. Proposals shall be evaluated based on the strategic importance for local and regional eradication of high priority noxious and invasive weeds.
+(1) Sixty percent of the moneys in the account shall be made available to eligible weed management areas for the control and
+ abatement of noxious and invasive weeds according to an approved integrated weed management plan. These control moneys shall be made available through a grant program administered by the department. Proposals shall be evaluated based on the strategic importance for local and regional eradication of high priority noxious and invasive weeds.
 
-(2) (A) Twenty percent shall be made available toward research on the biology, ecology, or management of noxious and invasive weeds; the mapping, risk assessment, and prioritization of weeds; the prevention of weed introduction and spread; and education and outreach activities. These moneys shall be made available to qualified applicants through a grant program administered by the department. Proposals shall be evaluated in consultation with the Range Management Advisory Committee, established pursuant to Section 741 of the Public Resources Code, with an
- emphasis placed on funding of needs-based, applied, and practical research.
+(2) (A) Twenty percent shall be made available toward research on the biology, ecology, or management of noxious and invasive weeds; the mapping, risk assessment, and prioritization of weeds; the prevention of weed introduction and spread; and education and outreach activities. These moneys shall be made available to qualified applicants through a grant program administered by the department.
 
-(B) For purposes of this paragraph, a qualified applicant includes nonprofits, publicly funded educational institutions, state and local agencies, and California Native American tribes.
+(B) For purposes of this paragraph, “qualified applicant” includes a county agricultural commissioner, resource conservation
+ district, or other entity chosen by a weed management area to serve as its fiscal agent.
 
 (3) Twenty percent shall be made available to the department, and shall only be used for the following purposes:
 
@@ -12767,35 +12906,25 @@ For the purposes of this article:
 
 (C) Seeking new, effective biological control agents for the long-term control of noxious weeds.
 
-(D) Conducting private and public workshops as needed to discuss
- and plan weed management strategies with all interested and affected local, state, and federal agencies, private landowners, educational institutions, interest groups, and county agricultural commissioners.
+(D) Conducting private and public workshops as needed to discuss and plan weed management strategies with all interested and affected local, state, and federal agencies, private landowners, educational institutions, interest groups, and county agricultural commissioners.
 
 (E) Appointing a noxious weed coordinator and weed mapping specialist to assist in weed inventory, mapping, and control strategies.
 
-(History: Amended by Stats. 2018, Ch. 870, Sec. 2.   (AB 2470)   Effective January 1, 2019.)
+(History: Amended by Stats. 2026, Ch. 395, Sec. 1.   (AB 2326)   Effective January 1, 2027.)
 -------------------------------------------
 
 7272.
 
 (a) To be eligible to receive funding from the Noxious Weed Management Account pursuant to this article, a weed management area, as defined in subdivision (b), shall be formed in a county or other geographic area.
 
-(b) A “weed management area” is a local organization that brings together all interested landowners, land managers (private, city, county, state, and federal), special districts, and the public in a county or other geographical area for the purpose of coordinating and combining their action and expertise to deal with their common weed control problems. The organization shall function under the authority of a mutually developed memorandum of understanding and subject to statutory and regulatory requirements. A weed
- management area may be voluntarily governed by a chairperson or a steering committee.
+(b) A “weed management area” is a local organization that brings together all interested landowners, land managers (private, city, county, state, and federal), special districts, and the public in a county or other geographic area for the purpose of coordinating and combining their action and expertise to deal with their common weed control problems. A given geographic area may only be part of a single weed management area. The organization shall function under the authority of a mutually developed memorandum of understanding and subject to statutory and
+ regulatory requirements. A weed management area may be voluntarily governed by a chairperson or a steering committee.
 
-(c) Not more than 10 percent of the noxious weed management funds distributed to a weed management area subject to this section may be used by that local organization for meeting, travel, administration, and coordination costs.
+(c) Not more than 25 percent of the noxious weed management funds distributed to a weed management area subject to this section may be used by that local organization for meeting, travel, administration, and coordination costs.
 
 (d) Each weed management area within the state shall create an integrated weed management plan for the management of noxious weeds within that area. The plan shall be submitted to the department for review, approval, and funding.
 
-(e) The secretary and weed management areas shall consider the use of the California Conservation Corp and local conservation corps to assist in implementing integrated weed management plans pursuant to this article.
-
-(f) If feasible, the integrated weed management plan established pursuant to subdivision (d) shall prioritize a cost-share plan.
-
-(History: Amended by Stats. 2023, Ch. 208, Sec. 2.   (AB 1763)   Effective January 1, 2024.)
--------------------------------------------
-
-7272.5.
-
-(a) To be eligible to receive funding from the Noxious Weed Management Account pursuant to this article, a county agricultural commissioner shall submit an integrated weed management plan to implement an aggressive control program for noxious weeds. The goals of the program shall include, but not be limited to, the following:
+(e) The goals of an integrated weed management plan shall include, but not be limited to, all of the following:
 
 (1) Increase the profitability and value of cropland and rangeland.
 
@@ -12803,27 +12932,29 @@ For the purposes of this article:
 
 (3) Reduce the fire hazard and fire control costs in the state.
 
-(4) Protect the biodiversity of native
- ecosystems.
+(4) Protect the biodiversity of native ecosystems.
 
 (5) Maintain the recreational and aesthetic value of open space, recreational, and public areas.
 
 (6) Increase water supply and flow.
 
-(b) Funds dispersed pursuant to this section shall be allocated on the basis of the total number of infested acres in each county and the degree of infestation that exists in the counties, and shall only be used for the following purposes upon submission of a plan approved by county boards of supervisors and the department:
+(f) Funds distributed pursuant to this section shall be used for any of the following purposes:
 
-(1) Operation of programs by the county agricultural commissioner for control of noxious weeds along county roads and other local government owned property.
+(1) Operating a program by a county agricultural commissioner for control of noxious or invasive weeds along county roads and other local government-owned
+ property.
 
-(2) Matching funds for control of noxious weeds on city owned streets,
- parks, rights-of-way, and other public areas.
+(2) Matching funds for control of noxious weeds on city-owned streets, parks, rights-of-way, and other public areas.
 
-(3) Disseminating biological control agents by the county agricultural commissioner for the long-term control of yellow starthistle or other noxious weeds.
+(3) Disseminating biological control agents by a county agricultural commissioner for the long-term control of yellow starthistle or other noxious weeds.
 
 (4) Abatement of noxious weed infestations on land vital to the success of the program.
 
-(5) Not more than 10 percent of the noxious weed management funds distributed to a county agricultural commissioner subject to this section may be used by that commissioner for meeting, travel, administration, and coordination costs.
+(g) The secretary and weed management areas shall consider the use of the California Conservation Corp and local conservation corps to assist in implementing integrated weed management plans pursuant to this article.
 
-(History: Amended by Stats. 2023, Ch. 208, Sec. 3.   (AB 1763)   Effective January 1, 2024.)
+(h) If feasible, the integrated weed management plan established pursuant to subdivision (d) shall prioritize a
+ cost-share plan.
+
+(History: Amended by Stats. 2026, Ch. 395, Sec. 2.   (AB 2326)   Effective January 1, 2027.)
 -------------------------------------------
 
 7273.
@@ -12885,7 +13016,7 @@ For the purposes of this article:
 
 (a) The Adopt-A-Riverway Fund is hereby established in the State Treasury. The fund is a trust fund and shall contain money and any other proceeds donated, appropriated, transferred, or otherwise received for purposes pertaining to the Adopt-A-Riverway Program. The secretary may collect for deposit into the fund, gifts, donations, bequests, and moneys made available from federal, state, and local sources.
 
-(b) Notwithstanding subdivision (c) of Section 7271, the secretary of the department shall award grants from the Adopt-A-Riverway Fund to weed management areas, as defined by subdivision (b) of Section 7272, for the purpose of integrated weed management along riverways and in riparian habitats consistent with Sections 7272 and 7272.5.
+(b) Notwithstanding subdivision (c) of Section 7271, the secretary of the department shall award grants from the Adopt-A-Riverway Fund to weed management areas, as defined by subdivision (b) of Section 7272, for the purpose of integrated weed management along riverways and in riparian habitats consistent with Section 7272.
 
 (c) Notwithstanding subdivision (c) of Section 7271, the secretary of the department may award grants from the Adopt-A-Riverway Fund to nonprofit organizations for integrated weed management along riverways and in riparian habitats. The department shall establish regulations for grant eligibility and award pursuant to this subdivision.
 
@@ -12899,11 +13030,12 @@ For the purposes of this article:
 
 (4) Conducting private and public workshops as needed to discuss and plan weed management strategies with all interested and affected local, state, and federal agencies, private landowners, educational institutions, interest groups, and county agricultural commissioners.
 
-(e) Upon receipt of donations to the fund totaling a minimum of one hundred thousand dollars ($100,000), up to 5 percent of any individual donation of five thousand dollars ($5,000) or more may be used for courtesy signs to be produced, placed, and maintained pursuant to Chapter 2 (commencing with Section 1975) of Division 2.7 of the Streets and Highways Code.
+(e) Upon receipt of donations to the fund totaling a minimum of one hundred thousand dollars ($100,000), up to 5 percent of any individual donation of five thousand dollars ($5,000) or more may be used for courtesy signs to be produced, placed, and maintained pursuant to Division 2.7 (commencing with Section 1970) of the Streets and Highways Code.
 
-(f) All startup costs incurred by the state in establishing the Adopt-A-Riverway Program shall be reimbursed to the General Fund from the Adopt-A-Riverway Fund before any money or other proceeds in the fund may be expended for program purposes or transferred by grant award.
+(f) All startup costs incurred by the state in establishing the Adopt-A-Riverway Program shall be reimbursed to the General Fund from the Adopt-A-Riverway Fund before any money or other proceeds in the fund
+ may be expended for program purposes or transferred by grant award.
 
-(History: Added by Stats. 2003, Ch. 675, Sec. 4.   Effective January 1, 2004.)
+(History: Amended by Stats. 2026, Ch. 395, Sec. 4.   (AB 2326)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -12977,14 +13109,14 @@ The Legislature hereby finds and declares all of the following:
 
 (f) This chapter is enacted in the exercise of the police power of the state for the purpose of protecting the health, peace, safety, and general welfare of the people of this state.
 
-(History: Amended by Stats. 2024, Ch. 80, Sec. 51.   (SB 1525)   Effective January 1, 2025.   Inoperative July 1, 2028, pursuant to Section 7440.    Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Amended by Stats. 2024, Ch. 80, Sec. 51.   (SB 1525)   Effective January 1, 2025.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 7402.
 
 There is hereby established in the department a Broomrape Program.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 
@@ -13003,8 +13135,7 @@ Unless the context requires otherwise, the following definitions govern the cons
 
 (A) District 1: The Counties of Butte, Colusa, Glenn, Placer, Solano, Sutter, Yolo, and Yuba.
 
-(B) District 2: The Counties of Alameda, Contra Costa, Sacramento, San Benito, San Joaquin, Santa Clara, and
- Stanislaus.
+(B) District 2: The Counties of Alameda, Contra Costa, Sacramento, San Benito, San Joaquin, Santa Clara, and Stanislaus.
 
 (C) District 3: The Counties of Fresno, Madera, Merced, Monterey, San Luis Obispo, Santa Barbara, and Santa Cruz.
 
@@ -13012,14 +13143,16 @@ Unless the context requires otherwise, the following definitions govern the cons
 
 (2) When necessary to accomplish the purposes of this chapter, additional areas of the state may be added to these districts or additional districts may be established through regulation when recommended by the board and approved by the secretary.
 
-(d) “Handler” means a person or entity who receives tomatoes from a producer and who prepares the tomatoes for processing.
+(d) “Commodity” means tomatoes intended for processing and any other commodity impacted by broomrape, as specified by the secretary.
 
-(e) “Person” means a producer,
- handler, or any other entity that holds title to tomatoes subject to assessment pursuant to this chapter.
+(e) “Handler” means a person or entity
+ who receives a commodity from a producer and who prepares the commodity for processing.
 
-(f) “Producer” means a person engaged in the commercial production of processing tomatoes in California.
+(f) “Person” means a producer, handler, or any other entity that holds title to a commodity subject to assessment pursuant to this chapter.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(g) “Producer” means a person engaged in the commercial production of a commodity in California.
+
+(History: Amended by Stats. 2026, Ch. 395, Sec. 5.   (AB 2326)   Effective January 1, 2027.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 
@@ -13030,40 +13163,40 @@ Unless the context requires otherwise, the following definitions govern the cons
 
 There is hereby established in the department a Broomrape Board.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 7411.
 
-(a) The secretary shall appoint at least 12 members to the board. The board shall consist of at least three representatives from each district and shall be comprised of persons recommended by the tomato industry and approved by the secretary.
+(a) The secretary shall appoint at least 12 members to the board. The board shall consist of at least three representatives from each district and shall be comprised of persons recommended by the tomato industry and other commodities subject to assessment pursuant to this chapter, and approved by the secretary.
 
 (b) The term of service and other board related operational issues shall be established by the board and approved by the secretary.
 
-(c) The secretary may appoint a public member to the board from a list of persons provided by the board who do not have a financial interest in any commodities subject to this chapter but may have general knowledge of commercial agricultural practices. The public member shall have the same voting and other
- rights and immunities as other members of the board.
+(c) The secretary may appoint a public member to the board from a list of persons provided by the board who do not have a financial interest in any commodities subject to this chapter but may have general knowledge of commercial agricultural practices. The public
+ member shall have the same voting and other rights and immunities as other members of the board.
 
 (d) The secretary, in consultation with the board, may appoint nonvoting ex officio members to the board, including, but not limited to, county agricultural commissioners, pest control advisors, and representatives of the University of California and California State University system.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Amended by Stats. 2026, Ch. 395, Sec. 6.   (AB 2326)   Effective January 1, 2027.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 7412.
 
 Persons appointed to the board are intended to represent and further the interest of the particular agricultural commodities concerned, and that the representation and furtherance is intended to serve the public interest and accordingly is tantamount to, and constitutes, the public generally within the meaning of Section 87103 of the Government Code.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 7413.
 
 A member or agent of the board shall not be personally liable for the actions of the board or the department. A member or agent of the board shall not be responsible individually in any way to any other person for errors in judgment, mistakes, or other acts, by either commission or omission, as a principal, agent, or employee except for their own individual acts of dishonesty or crime. A member or agent of the board is not responsible individually for an act or omission of any other member or agent of the board or the department. Liability is several and not joint, and a member or agent of the board is not liable for the default of any other member or agent of the board or the department.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 
 
-  ARTICLE 4. Powers and Duties [7420. - 7424.]
+  ARTICLE 4. Powers and Duties [7420. - 7425.]
 
 7420.
 
@@ -13086,7 +13219,7 @@ The board shall recommend specific actions to the secretary, including, but not 
 
 (h) Adoption of regulations recommended by the board relating to broomrape.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 7421.
@@ -13099,28 +13232,35 @@ Upon receipt of a recommendation from the board for the adoption of regulations,
 
 (c) Request that the board provide additional information regarding the recommendation.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 7422.
 
 The secretary may appoint a statewide coordinator to establish the board and enact any activities specified in this chapter.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 7423.
 
 The board shall authorize reimbursement of the secretary for all expenditures incurred by the secretary in carrying out the duties and responsibilities specified in this chapter.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 7424.
 
 The secretary shall not receive reimbursement for costs that exceed expenditures authorized in the annual budget without first receiving authorization from the board.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
+-------------------------------------------
+
+7425.
+
+Notwithstanding the California Public Records Act (Division 10 (commencing with Section 7920.000) of Title 1 of the Government Code), any information collected pursuant to this chapter that identifies specific producers or specific properties shall be held confidential and shall not be disclosed to any person or governmental agency, other than the department or a county department of agriculture. The information shall also be considered privileged under Sections 1040 and 1060 of the Evidence Code.
+
+(History: Added by Stats. 2026, Ch. 395, Sec. 7.   (AB 2326)   Effective January 1, 2027.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 
@@ -13135,7 +13275,7 @@ The secretary shall not receive reimbursement for costs that exceed expenditures
 
 (c) Any funds within the Broomrape Management Account shall be used to reimburse the secretary for the costs of carrying out recommendations of the board.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 7431.
@@ -13146,14 +13286,14 @@ The secretary shall not receive reimbursement for costs that exceed expenditures
 
 (c) The assessment rate or schedule of rates may vary from district to district and from commodity to commodity based on multiple factors, including the degree of vulnerability to damage from broomrape experienced by producers.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 7432.
 
 The assessments collected from producers shall be paid by handlers to the secretary as provided by the secretary.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 7433.
@@ -13164,7 +13304,7 @@ The assessments collected from producers shall be paid by handlers to the secret
 
 (c) Any person who fails to file a report or pay the assessment or otherwise comply with this chapter shall pay a penalty of 10 percent of the amount of the assessment determined to be due, and, in addition, shall pay 1.5 percent interest per month on the unpaid balance of the assessment and the penalty.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 7434.
@@ -13173,14 +13313,14 @@ The assessments collected from producers shall be paid by handlers to the secret
 
 (b) To the extent that revenue generated from Section 7430 is insufficient to repay the expenditures associated with this program, the Department of Food and Agriculture Fund shall be held harmless, and the secretary shall not be required to administer the provisions of this chapter.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 7434.5.
 
 Any costs incurred by the department in establishing, administering, and enforcing the provisions of this chapter shall be solely reimbursed by the assessment. These costs include, but are not limited to, startup costs incurred by the department before collecting the assessment, the costs of developing any regulations pursuant to this chapter, and the ongoing costs associated with the statewide coordinator.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 
@@ -13191,7 +13331,7 @@ Any costs incurred by the department in establishing, administering, and enforci
 
 The secretary may establish regulations and enforcement provisions for purposes of this chapter consistent with the intent expressed in this division and any action shall be liberally construed to effectuate the intent of this chapter.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 
@@ -13200,16 +13340,16 @@ The secretary may establish regulations and enforcement provisions for purposes 
 
 7440.
 
-This chapter shall become inoperative on July 1, 2028, and, as of January 1, 2029, is repealed.
+This chapter shall become inoperative on July 1, 2030, and, as of January 1, 2031, is repealed.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Repealed as of January 1, 2029, by its own provisions.   Note: Repeal affects Ch. 1.5, comprising Sections 7401 to 7441.)
+(History: Amended by Stats. 2026, Ch. 395, Sec. 8.   (AB 2326)   Effective January 1, 2027.   Repealed as of January 1, 2031, by its own provisions.   Note: Repeal affects Ch. 1.5, comprising Sections 7401 to 7441.)
 -------------------------------------------
 
 7441.
 
 Upon the inoperative date of this chapter, any remaining funds received pursuant to this chapter shall be refunded on a pro rata basis to all persons from whom assessments were collected during the 12-month period before the inoperative date, unless the secretary finds the amounts returnable are minimal and therefore impractical to refund, or the person who paid the assessment cannot be located, in which case the funds may be used for broomrape control or related research activities.
 
-(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2028, pursuant to Section 7440.   Repealed as of January 1, 2029, pursuant to Section 7440.)
+(History: Added by Stats. 2023, Ch. 651, Sec. 2.   (AB 402)   Effective January 1, 2024.   Inoperative July 1, 2030, pursuant to Section 7440.   Repealed as of January 1, 2031, pursuant to Section 7440.)
 -------------------------------------------
 
 
@@ -17347,6 +17487,24 @@ The director may do all of the following:
 (History: Added by Stats. 2022, Ch. 60, Sec. 4.   (AB 203)   Effective June 30, 2022.)
 -------------------------------------------
 
+11457.
+
+(a) In order to protect the privacy of individual applicants, licensees, and certificate holders, personal information collected pursuant to this division shall not be considered a public record and shall not be disclosed pursuant to a request under the California Public Records Act (Division 10 (commencing with Section 7920.000) of Title 1 of the Government Code), unless required pursuant to a court order by a court of competent jurisdiction.
+
+(b) (1) The department may disclose an
+ individual applicant, licensee, or certificate holder’s address of record, unless the individual applicant, licensee, or certificate holder has designated the address of record as personal information, as defined in subdivision (d).
+
+(2) This section does not prevent the department from also requiring an individual applicant, licensee, or certificate holder who has provided a post office box number or other alternative mailing address as the address of record pursuant to paragraph (1) to provide a physical business or residential address only
+ for the department’s internal administrative use and not for disclosure as the applicant, licensee, or certificate holder’s address of record on the department’s internet website.
+
+(c) This section does not prohibit the department from using personal information, as defined in subdivision (d), for internal administrative uses.
+
+(d) For purposes of this section, “personal information” means information, other than the
+ name, that identifies an individual, including an individual’s photograph, social security number, address, telephone number, and medical or disability information, but does not include other information related to licensing such as incidents, rules or safety violations, misconduct, commendations, and license status.
+
+(History: Added by Stats. 2026, Ch. 288, Sec. 1.   (AB 2086)   Effective January 1, 2027.)
+-------------------------------------------
+
 11472.
 
 The director shall keep a separate record of the classes and sources of income that is credited to, and disbursed from, the Department of Pesticide Regulation Fund.
@@ -17928,9 +18086,9 @@ The registrant shall report the information to the commissioner or the director 
 
 11734.
 
-The board of supervisors of any county may establish reasonable fees for the registration required under Section 11732. Payment of the fee shall be due by the date designated by the commissioner. However, registration fees for pest control businesses licensed pursuant to Section 11704 shall be that amount necessary to cover the costs of registration, but shall not exceed twenty-five dollars ($25) per year.
+The board of supervisors of any county may establish reasonable fees for the registration required under Section 11732. Payment of the fee shall be due by the date designated by the commissioner. However, registration fees for pest control businesses licensed pursuant to Section 11704 shall be that amount necessary to cover the costs of registration, but shall not exceed seventy-five dollars ($75) per year in its home county and fifty dollars ($50) per year for each additional county.
 
-(History: Amended by Stats. 2000, Ch. 1000, Sec. 1.   Effective January 1, 2001.)
+(History: Amended by Stats. 2026, Ch. 397, Sec. 1.   (AB 2380)   Effective January 1, 2027.)
 -------------------------------------------
 
 11735.
@@ -18325,9 +18483,26 @@ Registration shall be renewed annually by all pest control aircraft pilots.
 
 11923.
 
-County boards of supervisors may set fees for registration to cover the cost of registering pest control aircraft pilots but in no case shall such fee total more than ten dollars ($10) per year for a pilot who registers in person in the county in which he intends to work, and five dollars ($5) per year for a pilot already registered in another county and who is now registering in an additional county as provided in Section 11921.
+(a) County boards of supervisors may set fees for registration to cover the cost of registering pest control aircraft pilots pursuant to Section 11920.
 
-(History: Added by Stats. 1979, Ch. 732.)
+(b) For a pest control aircraft pilot who registers in their home county, the total amount of registration fees shall not exceed the following:
+
+(1) Fifty-five dollars ($55) per year in calendar year 2027.
+
+(2) Sixty-five dollars ($65) per year in calendar year
+ 2028.
+
+(3) Seventy-five dollars ($75) per year in calendar year 2029 and later.
+
+(c) For a pest control aircraft pilot who is already registered pursuant to subdivision (b) and is registering in an additional county, the total amount of the registration fees for registering in the additional county shall not exceed the following:
+
+(1) Ten dollars ($10) per year in calendar year 2027.
+
+(2) Fifteen dollars ($15) per year in calendar year 2028.
+
+(3) Twenty-five dollars ($25) per year in calendar year 2029 and later.
+
+(History: Amended by Stats. 2026, Ch. 397, Sec. 2.   (AB 2380)   Effective January 1, 2027.)
 -------------------------------------------
 
 11924.
@@ -18584,9 +18759,25 @@ Registration shall be renewed annually by all agricultural pest control advisers
 
 12034.
 
-County boards of supervisors may set fees for registration to cover the cost of registering pest control advisers, but in no case shall the fee total more than ten dollars ($10) per year for a pest control adviser to register in person in the county listed in the adviser’s address on the license issued pursuant to Article 2 (commencing with Section 12021) or the county of occupational choice, as the case may be, and five dollars ($5) per year for an adviser to register in an additional county as provided in Section 12031.
+(a) County boards of supervisors may set fees for registration to cover the cost of registering pest control advisers pursuant to Section 12031.
 
-(History: Amended by Stats. 1985, Ch. 95, Sec. 2.)
+(b) For a pest control adviser who registers in their home county, the total amount of registration fees shall not exceed the following:
+
+(1) Fifty-five dollars ($55) per year in calendar year 2027.
+
+(2) Sixty-five dollars ($65) per year in calendar year 2028.
+
+(3) Seventy-five dollars ($75) per year in calendar year 2029 and later.
+
+(c) For a pest control adviser who is already registered pursuant to subdivision (b) and is registering in an additional county, the total amount of the registration fees for registering in the additional county shall not exceed the following:
+
+(1) Ten dollars ($10) per year in calendar year 2027.
+
+(2) Fifteen dollars ($15) per year in calendar year 2028.
+
+(3) Twenty-five dollars ($25) per year in calendar year 2029 and later.
+
+(History: Amended by Stats. 2026, Ch. 397, Sec. 3.   (AB 2380)   Effective January 1, 2027.)
 -------------------------------------------
 
 12035.
@@ -19080,11 +19271,25 @@ As used in Chapter 1.5 (commencing with Section 12501), Chapter 2 (commencing wi
 (History: Added by Stats. 1994, Ch. 545, Sec. 2.   Effective January 1, 1995.)
 -------------------------------------------
 
-12500.5.
+12500.2.
 
 “Director” means the Director of Pesticide Regulation.
 
-(History: Added by Stats. 1994, Ch. 545, Sec. 2.   Effective January 1, 1995.)
+(History: Added by renumbering Section 12500.5 by Stats. 2026, Ch. 531, Sec. 4.   (AB 1603)   Effective January 1, 2027.)
+-------------------------------------------
+
+12500.3.
+
+“Perfluoroalkyl and polyfluoroalkyl substances” or “PFAS” means a class of fluorinated organic chemicals containing at least one fully fluorinated carbon atom.
+
+(History: Added by Stats. 2026, Ch. 531, Sec. 2.   (AB 1603)   Effective January 1, 2027.)
+-------------------------------------------
+
+12500.4.
+
+“PFAS pesticide ingredients” means PFAS that are intentionally added to a pesticide as active, adjuvant, or inert ingredients.
+
+(History: Added by Stats. 2026, Ch. 531, Sec. 3.   (AB 1603)   Effective January 1, 2027.)
 -------------------------------------------
 
 12500.6.
@@ -19576,7 +19781,7 @@ It is unlawful for any person to harvest, pack, ship, sell, transport, destroy, 
 
 
 
-CHAPTER 2. Pesticides [12751. - 13192.]
+CHAPTER 2. Pesticides [12751. - 13202.]
 
 
 
@@ -22356,6 +22561,39 @@ Not later than April 1, 2003, the department shall, pursuant to Sections 12824 a
 (2) Cancel any lawn and turf use that the department determines is likely to result in persistent residues in compost.
 
 (History: Added by Stats. 2002, Ch. 591, Sec. 3.   Effective January 1, 2003.)
+-------------------------------------------
+
+
+
+  ARTICLE 19. Perfluoroalkyl and Polyfluoroalkyl Substances (PFAS) [13200. - 13202.]
+
+13200.
+
+On or before January 1, 2028, or on or before the posting of the pesticide use reporting database containing 2026 data, whichever occurs first, and annually thereafter, the department shall do both of the following:
+
+(a) The department shall indicate if a pesticide contains PFAS pesticide ingredients in the pesticide use reporting database on its internet website and shall include PFAS as a category of interest for
+ purposes of the pesticide use reporting database.
+
+(b) The department shall include any pesticide use trends of PFAS pesticide ingredients from the pesticide use reporting database in the pesticide use annual report and shall include these pesticide use trends in other relevant pesticide use reporting documents.
+
+(History: Added by Stats. 2026, Ch. 531, Sec. 5.   (AB 1603)   Effective January 1, 2027.)
+-------------------------------------------
+
+13201.
+
+(a) On or before January 1, 2028, the department shall publish a list of all registered pesticides that contain PFAS pesticide ingredients on its internet website and submit this list to the commissioner of each county.
+
+(b) After the publication and submission of the list pursuant to subdivision (a), the department shall update the list of all registered pesticides that contain PFAS pesticide ingredients on its internet website,
+ and shall submit the updated list to the commissioner of each county, within 60 calendar days of registration of a new pesticide containing PFAS pesticide ingredients.
+
+(History: Added by Stats. 2026, Ch. 531, Sec. 5.   (AB 1603)   Effective January 1, 2027.)
+-------------------------------------------
+
+13202.
+
+The provisions of this article are severable. If any provision of this article or its application is held invalid, that invalidity shall not affect other provisions or applications that can be given effect without the invalid provision or application.
+
+(History: Added by Stats. 2026, Ch. 531, Sec. 5.   (AB 1603)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -25540,26 +25778,67 @@ The director may adopt regulations to carry out the provisions of this chapter. 
 
 15204.
 
-(a) Each licensed Branch 2 and Branch 3 structural pest control operator qualifying manager, as defined in Section 8506.2 of the Business and Professions Code, and Structural Pest Control Board registered company, as defined in Section 8506.1 of the Business and Professions Code, shall register with the commissioner prior to operating a structural pest control business in the county. The registration shall cover a calendar year. A fee may also be required at the time of registration. The fee shall be set by the county board of supervisors, except that in no case shall the fee exceed the actual cost of processing the registration or ten dollars ($10), whichever is less. Payment of the fee shall be due by the date designated by the commissioner.
+(a) Each licensed Branch 2 and Branch 3 structural pest control operator qualifying manager, as defined in Section 8506.2 of the Business and Professions Code, and Structural Pest Control Board registered company, as defined in Section 8506.1 of the Business and Professions Code, shall register with the commissioner of a county before operating a structural pest control business in
+ that county. The registration shall cover a calendar year. A fee may also be required at the time of registration. The fee shall be set by the county board of supervisors, except the fee shall not exceed the actual cost of processing the
+ registration. Payment of the fee shall be due by the date designated by the commissioner.
 
-(b) Each registration shall be in a form prescribed by the director after consulting with the Structural Pest Control Board and commissioners and shall include the structural pest control licensee’s name and address, including all satellite locations conducting business in the county, telephone numbers, responsible persons, and the type of pest control to be conducted.
+(b) For a Structural Pest Control Board registered company that registers in its home county, the total amount of registration fees shall not exceed the following:
 
- (c) If ordered by the commissioner, other structural pest control licensees shall appear in person at the office of the commissioner to complete registration.
+(1) Fifty-five dollars ($55) per year in calendar year 2027.
 
-(d) The commissioner may levy a civil penalty against any person who violates the provisions of this section in accordance with the procedures provided in Section 12999.5.
+(2) Sixty-five dollars ($65) per year in calendar year 2028.
 
-(History: Amended by Stats. 2007, Ch. 338, Sec. 2.   Effective January 1, 2008.)
+(3) Seventy-five dollars ($75) per year in calendar year 2029 and later.
+
+(c) For a Structural Pest Control Board registered company that is already registered pursuant to subdivision (b) and is registering in an
+ additional county, the total amount of the registration fees for registering in the additional county shall not exceed the following:
+
+(1) Thirty dollars ($30) per year in calendar year 2027.
+
+(2) Forty dollars ($40) per year in calendar year 2028.
+
+(3) Fifty dollars ($50) per year in calendar year 2029 and later.
+
+(d) Each registration shall be in a form prescribed by the director after consulting with the Structural Pest Control Board
+ and commissioners and shall include the
+ Structural Pest Control Board registered company’s name and address, including all
+ branch offices conducting business in the county, telephone numbers, responsible persons, and the type of pest control to be conducted.
+
+(e) The commissioner may levy a civil penalty against any person who violates this section, in accordance with the procedures provided in Section 12999.5.
+
+(History: Amended by Stats. 2026, Ch. 397, Sec. 4.   (AB 2380)   Effective January 1, 2027.)
 -------------------------------------------
 
 15204.5.
 
-(a) It is unlawful for any licensed Branch 1 Structural Pest Controller licensee, including structural pest control operators, field representatives, applicators, and Structural Pest Control Board (SPCB) registered companies, as defined in Section 8506.1 of the Business and Professions Code, to conduct fumigations in any county unless that person or company has also registered for the current calendar year with the commissioner in that county. The registration fee for the SPCB registered company including structural pest control operators and field representatives and applicators shall be set by the county Board of Supervisors, but shall not exceed the cost of processing the registration or twenty-five dollars ($25), whichever is less. Payment of the fee shall be due at registration or on a date set by the commissioner. Structural pest control operators and field representatives may be added during the year, but the fee shall not exceed the actual cost of processing the registration or ten dollars ($10), whichever is less.
+(a) A licensed Branch 1 Structural Pest Control licensee, including structural pest control operators, field representatives, applicators, and Structural Pest Control Board registered companies, as defined in Section 8506.1 of the Business and Professions Code,
+ shall not conduct fumigations in any county unless that person or company is registered for the current calendar year with the commissioner in that county. The registration fee for the Structural Pest Control Board registered company, including structural pest control
+ operators, field
+ representatives, and applicators, shall be set by the county Board of Supervisors, but shall not exceed the cost of processing the
+ registration. Payment of the fee shall be due at registration or on a date set by the commissioner.
 
-(b) Each registration shall be in the form prescribed by the director after consulting with the SPCB and the commissioners and shall include the name and address of the SPCB registered company or structural pest control operator and all satellite offices conducting business in the county, the name of the qualifying manager or the structural pest control operator and his or her license number, and a business telephone number. The registration form for field representatives and applicators shall include their name, license number, business address, and telephone number, and may be included with the business registration.
+(b) For a Structural Pest Control Board registered company that registers in its home county, the total amount of registration fees shall not exceed the following:
 
-(c) Each licensed structural pest controller, including structural pest control operators, field representatives, applicators, or an SPCB registered company, that intends to conduct fumigation operations is required to appear in person at the office of the commissioner to complete the registration required by Section 15204.
+(1) Fifty-five dollars ($55) per year in calendar year 2027.
 
-(d) Each SPCB registered company or structural pest control operator that intends to conduct fumigation operations shall notify the agricultural commissioner at least 24 hours prior to commencing fumigation, or as approved on a case-by-case basis by the commissioner. This notice shall include all of the following:
+(2) Sixty-five dollars ($65) per year in calendar year 2028.
+
+(3) Seventy-five dollars ($75) per year in calendar year 2029 and later.
+
+(c) For a Structural Pest Control Board registered company that is already registered pursuant to subdivision (b) and is registering in an additional county, the total amount of the registration fees for registering in the additional county shall not exceed the following:
+
+(1) Thirty dollars ($30) per year in calendar year 2027.
+
+(2) Forty dollars ($40) per year in calendar year 2028.
+
+(3) Fifty dollars ($50) per year in calendar year 2029 and later.
+
+(d) Each registration shall be in the form prescribed by the director after consulting with the
+ Structural Pest Control Board and the commissioners and shall include the name and address of the
+ Structural Pest Control Board registered company or structural pest control operator and all
+ branch locations conducting business in the county, the name of the qualifying manager or the structural pest control operator and their license number, and a business telephone number. The registration form for field representatives and applicators shall include their name, license number, business address, and telephone number, and may be included with the business registration.
+
+(e) Each Structural Pest Control Board registered company or structural pest control operator that intends to conduct fumigation operations shall notify the agricultural commissioner at least 24 hours before commencing fumigation, or as approved on a case-by-case basis by the commissioner. This notice shall include all of the following:
 
 (1) Name and address of the registered company or structural pest control operator.
 
@@ -25569,9 +25848,10 @@ The director may adopt regulations to carry out the provisions of this chapter. 
 
 (4) The date of the intended application.
 
-(e) The commissioner may levy a civil penalty against any person who violates the provisions of this section in accordance with the procedures provided in Section 12999.5.
+(f) The commissioner may levy a civil penalty against any person who violates this
+ section, in accordance with the procedures provided in Section 12999.5.
 
-(History: Added by Stats. 2007, Ch. 338, Sec. 3.   Effective January 1, 2008.)
+(History: Amended by Stats. 2026, Ch. 397, Sec. 5.   (AB 2380)   Effective January 1, 2027.)
 -------------------------------------------
 
 15204.6.
@@ -28100,18 +28380,14 @@ The director may require a deposit to pay for the overtime charges which he or s
 
 (b) Each license shall expire on the last day of the calendar year for which it is issued. The fee shall not be prorated.
 
-(c) This section shall remain in effect only until January 1, 2027, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2027, deletes or extends that date.
-
-(History: Amended by Stats. 2021, Ch. 392, Sec. 1.   (SB 815)   Effective January 1, 2022.   Repealed as of January 1, 2027, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 174, Sec. 1.   (AB 2778)   Effective January 1, 2027.)
 -------------------------------------------
 
 18981.
 
-(a) Application for renewal of a license accompanied by a fee of one hundred dollars ($100) shall be made on or before its expiration. Applicants for renewal of a license who have not paid the renewal fee by the expiration date of the license shall be assessed a twenty-five dollar ($25) penalty. Failure to pay the renewal fee plus the penalty within 90 days of expiration shall cause a revocation of a license.
+Application for renewal of a license accompanied by a fee of one hundred dollars ($100) shall be made on or before its expiration. Applicants for renewal of a license who have not paid the renewal fee by the expiration date of the license shall be assessed a twenty-five dollar ($25) penalty. Failure to pay the renewal fee plus the penalty within 90 days of expiration shall cause a revocation of a license.
 
-(b) This section shall remain in effect only until January 1, 2027, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2027, deletes or extends that date.
-
-(History: Amended by Stats. 2021, Ch. 392, Sec. 2.   (SB 815)   Effective January 1, 2022.   Repealed as of January 1, 2027, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 174, Sec. 2.   (AB 2778)   Effective January 1, 2027.)
 -------------------------------------------
 
 18982.
@@ -28214,9 +28490,7 @@ The department may suspend or revoke the license of a licensed processing inspec
 (c) The fee for a
  license application submitted upon a change of ownership of an existing, previously licensed custom livestock slaughterhouse shall be based on the number of head of livestock slaughtered by the custom livestock slaughterhouse during the preceding October through September time period, as described in subdivision (a) of Section 19011.
 
-(d) This section shall remain in effect only until January 1, 2027, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2027, deletes or extends that date.
-
-(History: Amended by Stats. 2021, Ch. 392, Sec. 3.   (SB 815)   Effective January 1, 2022.   Repealed as of January 1, 2027, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 174, Sec. 3.   (AB 2778)   Effective January 1, 2027.)
 -------------------------------------------
 
 19011.
@@ -28236,9 +28510,7 @@ The department may suspend or revoke the license of a licensed processing inspec
 
 (b) Applicants for renewal who have not paid the renewal fee by the expiration date of the license shall be assessed a penalty of 10 percent of the unpaid balance. Failure to pay the renewal fee plus the penalty within 90 days of expiration shall cause a revocation of a license.
 
-(c) This section shall remain in effect only until January 1, 2027, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2027, deletes or extends that date.
-
-(History: Amended by Stats. 2021, Ch. 392, Sec. 4.   (SB 815)   Effective January 1, 2022.   Repealed as of January 1, 2027, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 174, Sec. 4.   (AB 2778)   Effective January 1, 2027.)
 -------------------------------------------
 
 19011.5.
@@ -31785,14 +32057,14 @@ When the brand inspection fees due are not paid in accordance with Section 21281
 
 (b) The fee for inspection is one dollar and sixty cents ($1.60) for each animal that is inspected, except as follows:
 
-(1) The fee for inspection at a registered feedlot, as defined in Section 20015, is eight-five cents ($0.85) for each animal that is inspected.
+(1) The fee for inspection at a registered feedlot, as defined in Section 20015, is eighty-five cents ($0.85) for each animal that is inspected.
 
-(2) The fee for inspecting an animal that originated in another state and was shipped into this state for feeding direct to a registered feedlot is sixty cents ($0.60) for each animal that is inspected.
+(2) The fee for inspecting an animal that originated in another state and
+ was shipped into this state for feeding direct to a registered feedlot is sixty cents ($0.60) for each animal that is inspected.
 
-(3) The
- fee for inspecting an animal that was inspected at a posted stockyard, or posted saleyard, in this state, and shipped direct to a registered feedlot, is sixty cents ($0.60) for each animal that is inspected.
+(3) The fee for inspecting an animal that was inspected at a posted stockyard, or posted saleyard, in this state, and shipped direct to a registered feedlot, is sixty cents ($0.60) for each animal that is inspected.
 
-(History: Amended by Stats. 2024, Ch. 214, Sec. 1.   (AB 2436)   Effective January 1, 2025.)
+(History: Amended by Stats. 2026, Ch. 57, Sec. 37.   (SB 1433)   Effective January 1, 2027.)
 -------------------------------------------
 
 21283.5.
@@ -33812,10 +34084,7 @@ The application for a license shall be accompanied by the license application fe
 
 (b) The fee for a license application submitted upon change of ownership of an existing, previously licensed poultry plant shall be based on the number of poultry slaughtered by the poultry plant during the preceding October through September time period, as described in subdivision (b) of Section 24745.
 
-(c) This section shall remain in effect only until January 1, 2027, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1,
- 2027, deletes or extends that date.
-
-(History: Amended by Stats. 2021, Ch. 392, Sec. 5.   (SB 815)   Effective January 1, 2022.   Repealed as of January 1, 2027, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 174, Sec. 5.   (AB 2778)   Effective January 1, 2027.)
 -------------------------------------------
 
 24745.
@@ -33831,9 +34100,7 @@ The application for a license shall be accompanied by the license application fe
 (3) One thousand two hundred dollars ($1,200) if the plant slaughtered over
  100,000 poultry during the preceding October through September time period.
 
-(c) This section shall remain in effect only until January 1, 2027, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2027, deletes or extends that date.
-
-(History: Amended by Stats. 2021, Ch. 392, Sec. 6.   (SB 815)   Effective January 1, 2022.   Repealed as of January 1, 2027, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 174, Sec. 6.   (AB 2778)   Effective January 1, 2027.)
 -------------------------------------------
 
 24745.5.
@@ -34176,11 +34443,9 @@ Each person before acting as a poultry meat inspector shall apply to and receive
 
 25053.
 
-(a) The application fee for a license is one hundred dollars ($100).
+The application fee for a license is one hundred dollars ($100).
 
-(b) This section shall remain in effect only until January 1, 2027, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2027, deletes or extends that date.
-
-(History: Amended by Stats. 2021, Ch. 392, Sec. 7.   (SB 815)   Effective January 1, 2022.   Repealed as of January 1, 2027, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 174, Sec. 7.   (AB 2778)   Effective January 1, 2027.)
 -------------------------------------------
 
 25054.
@@ -34192,20 +34457,16 @@ Every license shall expire on the last day of the calendar year for which it is 
 
 25055.
 
-(a) Application for renewal of a license accompanied by a fee of one hundred dollars ($100) shall be made on or before the last day of the calendar year for which the license was issued.
+Application for renewal of a license accompanied by a fee of one hundred dollars ($100) shall be made on or before the last day of the calendar year for which the license was issued.
 
-(b) This section shall remain in effect only until January 1, 2027, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2027, deletes or extends that date.
-
-(History: Amended by Stats. 2021, Ch. 392, Sec. 8.   (SB 815)   Effective January 1, 2022.   Repealed as of January 1, 2027, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 174, Sec. 8.   (AB 2778)   Effective January 1, 2027.)
 -------------------------------------------
 
 25056.
 
-(a) Applicants for renewal who have not paid the renewal fee by the expiration date of the license shall be assessed a twenty-five dollar ($25) penalty. Failure to pay the renewal fee plus the penalty within 90 days of expiration shall cause a revocation of a license.
+Applicants for renewal who have not paid the renewal fee by the expiration date of the license shall be assessed a twenty-five dollar ($25) penalty. Failure to pay the renewal fee plus the penalty within 90 days of expiration shall cause a revocation of a license.
 
-(b) This section shall remain in effect only until January 1, 2027, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2027, deletes or extends that date.
-
-(History: Amended by Stats. 2021, Ch. 392, Sec. 9.   (SB 815)   Effective January 1, 2022.   Repealed as of January 1, 2027, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 174, Sec. 9.   (AB 2778)   Effective January 1, 2027.)
 -------------------------------------------
 
 25057.
@@ -47660,7 +47921,7 @@ Each member of the committee, any alternate member serving in the absence of a r
 
 ======================================================================
 
-DIVISION 17. FRUIT, NUT, AND VEGETABLE STANDARDS [42501. - 49025.8.]
+DIVISION 17. FRUIT, NUT, AND VEGETABLE STANDARDS [42501. - 49029.]
 
 
 
@@ -50585,59 +50846,59 @@ For purposes of this chapter, the following definitions shall apply:
 
 (1) California Special Supplemental Nutrition Program for Women, Infants, and Children, as described in Section 123280 of the Health and Safety Code.
 
-(2) CalWORKs program, as described in Chapter 2 (commencing with Section 11200) of Part 3 of Division 9 of the Welfare and Institutions Code.
+(2) CalWORKs program, as
+ described in Chapter 2 (commencing with Section 11200) of Part 3 of Division 9 of the Welfare and Institutions Code.
 
 (3) CalFresh, as described in Section 18900.2 of the Welfare and Institutions Code.
 
 (4) Implementation of the federal WIC Farmers’ Market Nutrition Act of 1992 (Public Law 102-314).
 
-(5) The Senior Farmers’ Market Nutrition Program, as described in Section 3007 of Title 7 of the
- United States Code.
+(5) The Seniors Farmers’ Market Nutrition Program, as described in Section 3007 of Title 7 of the United States Code.
 
 (6) Supplemental Security Income or State Supplementary Payment, as described in Section 1381 and following of Title 42 of the United States Code.
 
 (c) “Qualified entity” means either of the following:
 
-(1) A certified farmers’ market, as described in Section 47004, an association of certified producers, a community-supported agriculture program, as defined in Section 47060, a farm stand, as defined in Section 47050, or a nonprofit organization representing a collective or association of certified producers that is authorized by the United States Department of Agriculture to accept federal Supplemental Nutrition Assistance Program (Chapter 51 (commencing with Section 2011) of Title 7 of the United States Code) benefits from recipient purchasers at a farmers’ market. Certified producers shall be
- certified by the county agricultural commissioner pursuant to Section 47020.
+(1) A certified
+ farmers’ market, as described in Section 47004, an association of certified producers, a community-supported agriculture program, as defined in Section 47060, a farm stand, as defined in Section 47050, a certified mobile farmers’ market, as defined in Section 47007, or a nonprofit organization representing a collective or association of certified producers that is authorized by the United States Department of Agriculture to accept federal Supplemental Nutrition Assistance Program (Chapter 51 (commencing with Section 2011) of Title 7 of the United States Code) benefits from recipient purchasers at a farmers’ market. Certified producers shall be certified by the county agricultural commissioner pursuant to Section 47020.
 
-(2) A small business, as defined in Section 14837 of the Government Code, that sells California grown fresh fruits, nuts, and vegetables and that is authorized to accept nutrition benefits from any of the programs listed in paragraphs (1) to (6), inclusive, of subdivision (b).
+(2) A small business, as defined in Section 14837 of the Government Code, that sells California grown fresh fruits, nuts, and vegetables and that is authorized to accept nutrition benefits from any of the programs listed in
+ paragraphs (1) to (6), inclusive, of subdivision (b).
 
-(History: Amended by Stats. 2018, Ch. 51, Sec. 2.   (SB 854)   Effective June 27, 2018.)
+(History: Amended by Stats. 2026, Ch. 174, Sec. 10.   (AB 2778)   Effective January 1, 2027.)
 -------------------------------------------
 
 49013.
 
-(a) The Nutrition Incentive Matching Grant Account is hereby created in the Department of Food and Agriculture Fund to collect matching funds from the federal Food Insecurity Nutrition Incentive Grant Program (7 U.S.C. Sec. 7517), if available, and from other public and private sources, to provide grants under the Nutrition Incentive Matching Grant Program. The Nutrition Incentive Matching Grant Program shall provide
- grants upon the deposit of sufficient funds, including from a successful application of federal grant funding, if available, into the Nutrition Incentive Matching Grant Account.
+(a) The Nutrition Incentive Matching Grant Account is hereby created in the Department of Food and Agriculture Fund to collect matching funds from the federal Gus Schumacher Nutrition Incentive Program (7 U.S.C. Sec. 7517), if available, and from other public and private sources, to provide grants under the Nutrition Incentive Matching Grant Program. The Nutrition Incentive Matching Grant Program shall provide grants upon the deposit of sufficient funds, including from a successful application of federal grant funding, if available, into the Nutrition Incentive Matching Grant Account.
 
-(b) Notwithstanding any other law, the department may provide grant funds to a grantee in advance of the expenditure of funds by the grantee for implementation of the Nutrition Incentive Matching Grant Program, instead of in the form of a reimbursement after the expenditure of funds for that program, in an amount equal to or less than 50 percent of the grant amount provided in the grantee’s grant agreement pursuant to subdivision (a) and Section 49014, if both of the following conditions are met:
+(b) Notwithstanding any other law, the department may provide grant funds to a grantee in advance of the expenditure of funds by the grantee for implementation of the Nutrition
+ Incentive Matching Grant Program, instead of in the form of a reimbursement after the expenditure of funds for that program, in an amount equal to or less than 50 percent of the grant amount provided in the grantee’s grant agreement pursuant to subdivision (a) and Section 49014, if both of the following conditions are met:
 
 (1) The grantee has declared an operating budget of no more than five hundred thousand dollars ($500,000).
 
-(2) The department makes a determination,
- based upon a request submitted by the grantee declaring hardship, that an advance payment is essential for the effective implementation of the Nutrition Incentive Matching Grant Program by the grantee.
+(2) The department makes a determination, based upon a request submitted by the grantee declaring hardship, that an advance payment is essential for the effective implementation of the Nutrition Incentive Matching Grant Program by the grantee.
 
-(History: Amended by Stats. 2018, Ch. 51, Sec. 3.   (SB 854)   Effective June 27, 2018.)
+(History: Amended by Stats. 2026, Ch. 174, Sec. 11.   (AB 2778)   Effective January 1, 2027.)
 -------------------------------------------
 
 49014.
 
 The Nutrition Incentive Matching Grant Program shall be administered in accordance with all of the following:
 
-(a) Subject to the regulations adopted by the National Institute of Food and Agriculture in the United States Department of Agriculture in accordance with the federal Agricultural Act of 2014 (Public Law 113-79), or any subsequent federal agricultural act, moneys in the
- Nutrition Incentive Matching Grant Account shall be awarded in the form of grants to qualified entities for consumer incentive programs.
+(a) The Nutrition Incentive Matching Grant Program shall be administered in a manner designed to maximize eligibility for, and alignment with, relevant federal grant programs supporting nutrition incentives, including programs administered by federal agencies when available.
 
-(b) (1) The Office of Farm to Fork shall establish minimum standards, funding schedules, and procedures for awarding grants in consultation with the United States Department of Agriculture and other interested stakeholders, including, but not limited to, the State Department of Public Health, State Department of Social Services, organizations with expertise in nutrition benefit programs or consumer incentive programs, small business owners that may qualify as a qualified entity, and certified farmers’ market operators.
+(b) (1) The Office of Farm to Fork shall establish minimum standards, funding schedules, and procedures for awarding grants in consultation with the United States Department of Agriculture and other interested stakeholders, including, but not limited to, the State Department of Public Health, State Department of Social
+ Services, organizations with expertise in nutrition benefit programs or consumer incentive programs, small business owners that may qualify as a qualified entity, and certified farmers’ market operators.
 
-(2) The department shall not use more than one-third of the Nutrition Incentive Matching Grant Program funds for consumer incentive programs with qualified entities described in paragraph (2) of subdivision
- (c) of Section 49012 that are not otherwise qualified pursuant to paragraph (1) of that subdivision.
+(2) The department shall not use more than one-third of the Nutrition Incentive Matching Grant Program funds for consumer incentive programs with qualified entities described in paragraph (2) of subdivision (c) of Section 49012 that are not otherwise qualified pursuant to paragraph (1) of that subdivision.
 
 (c) The department shall give priority in awarding grants to qualified entities based on, but not limited to, the following:
 
 (1) The service of an area of population currently not being served by a consumer incentive program.
 
-(2) The degree of the existence of the following demographic conditions and the character of the communities in which sales of California grown fresh fruits, nuts, and vegetables are made to the public by authorized vendors operating in conjunction with a qualified entity:
+(2) The degree of the
+ existence of the following demographic conditions and the character of the communities in which sales of California grown fresh fruits, nuts, and vegetables are made to the public by authorized vendors operating in conjunction with a qualified entity:
 
 (A) The number of people who are eligible for, or receiving, nutrition benefit program services.
 
@@ -50647,7 +50908,7 @@ The Nutrition Incentive Matching Grant Program shall be administered in accordan
 
 (3) Demonstrated efficiency in the administration of a consumer incentive program.
 
-(History: Amended by Stats. 2018, Ch. 51, Sec. 4.   (SB 854)   Effective June 27, 2018.)
+(History: Amended by Stats. 2026, Ch. 174, Sec. 12.   (AB 2778)   Effective January 1, 2027.)
 -------------------------------------------
 
 49015.
@@ -50880,6 +51141,79 @@ This chapter shall be known, and may be cited, as the California Farm to School 
 The department may adopt regulations necessary to implement and administer the California Farm to School Program.
 
 (History: Added by Stats. 2026, Ch. 84, Sec. 6.   (SB 172)   Effective July 13, 2026.)
+-------------------------------------------
+
+
+
+CHAPTER 14.6. Healthy Food for California Public Institutions Act [49026. - 49029.]
+
+49026.
+
+This chapter shall be known, and may be cited, as the Healthy Food for California Public Institutions Act.
+
+(History: Added by Stats. 2026, Ch. 718, Sec. 1.   (AB 1731)   Effective January 1, 2027.)
+-------------------------------------------
+
+49027.
+
+For purposes of this chapter, all of the following definitions apply:
+
+(a) “Local educational agency” has the same meaning as defined in Section 49557.5 of the Education Code.
+
+(b) “Office” means the Office of Farm to Fork created pursuant to Section 49001.
+
+(c) “Program” means the Healthy Food for California Public Institutions Program established pursuant to Section 49028.
+
+(d) “Public institution” means any state, city, city and county, or county agency, including a public postsecondary educational institution and a local educational agency.
+
+(e) “Public postsecondary educational institution” means the California Community Colleges and the California State University, but not the University of California.
+
+(History: Added by Stats. 2026, Ch. 718, Sec. 1.   (AB 1731)   Effective January 1, 2027.)
+-------------------------------------------
+
+49028.
+
+(a) Upon an appropriation by the Legislature for purposes of this chapter, the Office of Farm to Fork shall establish the Healthy Food for California Public Institutions Program for
+ the purpose of identifying vendors in California that have the capacity to provide healthy foods to California public institutions.
+
+(b) To the extent that funding is available, the office shall implement initiatives under the program, including, but not limited to, an initiative to do all of the following:
+
+(1) Develop a list of approved vendors that public institutions can use to procure food products that are whole or minimally processed and are grown or produced in California using climate-smart agriculture practices and climate-smart agriculture production systems.
+
+(2) Establish an application process to approve vendors that meet all of the following requirements:
+
+(A) The vendor sources and distributes food products that are whole or are minimally processed, and are grown or produced in California using climate-smart agriculture practices and climate-smart agriculture production systems. If the vendor sources food
+ products from multiple farms and ranches, 50 percent or more of the total farmers and ranchers that the vendor sources food products from are California farms and ranches using climate-smart agriculture practices and climate-smart agriculture production systems.
+
+(B) The vendor is capable of serving public institutions.
+
+(C) The vendor tracks and readily provides itemized source identification information, including the farm or ranch of origin, and certifications to the office.
+
+(D) The vendor keeps records of purchase invoices from sourced farms and ranches. After a vendor is approved, the vendor may be subject to an audit of its purchasing.
+
+(E) The vendor aligns with the priorities of the office.
+
+(F) The vendor maintains robust compliance that ensures the farms and ranches that the vendor sources food products
+ from comply with all laws, rules, and regulations, including food safety requirements and standards.
+
+(3) Publish the list of approved vendors on the department’s internet website, including the region that each vendor serves and their contact information.
+
+(4) Ensure that vendors throughout the geographic regions of the state are selected.
+
+(History: Added by Stats. 2026, Ch. 718, Sec. 1.   (AB 1731)   Effective January 1, 2027.)
+-------------------------------------------
+
+49029.
+
+Within one year of the office establishing the program, and every three years thereafter, the office shall submit a report on the status of the program to the Legislature, in accordance with Section 9795 of the Government Code. The report shall include information on the progress of the program, including, but not limited to, all of the following:
+
+(a) The number and type of public institutions served by approved vendors, and the volumes of food products provided to each public institution.
+
+(b) The number and type, with respect to business model, of vendors on the approved vendor list.
+
+(c) The benefits and challenges experienced by public institutions using the program.
+
+(History: Added by Stats. 2026, Ch. 718, Sec. 1.   (AB 1731)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -51271,9 +51605,9 @@ Members of the board shall receive no salary but may be allowed per diem in acco
 
 52296.
 
-The board shall be advisory to the secretary and may make recommendations on all matters pertaining to this chapter including, but not limited to, seed law and regulations, enforcement, seed laboratory diagnostics and annual budgets required to accomplish the purposes of this chapter. The board shall be advisory as to the scope of the program funded by industry and recommend the dollar volume assessments, which, when combined with the registration fee required by this chapter, shall provide adequate funds to support the program.
+The board shall be advisory to the secretary and may make recommendations on all matters pertaining to this chapter, including, but not limited to, seed law and regulations, enforcement, seed laboratory diagnostics, and annual budgets required to accomplish the purposes of this chapter. The board shall be advisory as to the scope of the program funded by industry and shall recommend the registration fee and dollar volume assessments, which, when combined, shall provide adequate funds to support the program.
 
-(History: Amended by Stats. 1998, Ch. 573, Sec. 5.   Effective January 1, 1999.)
+(History: Amended by Stats. 2026, Ch. 203, Sec. 1.   (AB 1848)   Effective January 1, 2027.)
 -------------------------------------------
 
 52297.
@@ -51414,10 +51748,9 @@ The secretary shall prepare an annual statement of the operating expenditures an
 
 (a) The department’s cost of carrying out this chapter shall be funded from money that is received by the secretary pursuant to this chapter. The secretary shall also pay annually, in arrears, one hundred twenty thousand dollars ($120,000) to counties as an annual subvention for costs incurred in the enforcement of this chapter. The department’s costs of administering this chapter shall be paid before allocating funds to the counties under this section.
 
-(b) This section shall become inoperative on July 1, 2027, and, as of January 1,
- 2031, is repealed.
+(b) This section shall become inoperative on July 1, 2032, and, as of January 1, 2036, is repealed.
 
-(History: Amended by Stats. 2023, Ch. 128, Sec. 1.   (AB 1583)   Effective January 1, 2024.   Inoperative July 1, 2027.    Repealed as of January 1, 2031, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 174, Sec. 13.   (AB 2778)   Effective January 1, 2027.    Inoperative July 1, 2032, by its own provisions.   Repealed as of January 1, 2036, by its own provisions.)
 -------------------------------------------
 
 52324.
@@ -51429,10 +51762,9 @@ The secretary shall prepare an annual statement of the operating expenditures an
 (2) Counties with registered seed labeler operations shall receive subventions based upon enforcement activity generated by the registered seed labeler operations within the county and upon the performance of enforcement activities necessary to carry out this chapter.
 
 (b) This
- section shall become inoperative on July 1,
- 2027, and, as of January 1, 2031, is repealed.
+ section shall become inoperative on July 1, 2032, and, as of January 1, 2036, is repealed.
 
-(History: Amended by Stats. 2023, Ch. 128, Sec. 2.   (AB 1583)   Effective January 1, 2024.   Inoperative July 1, 2027.    Repealed as of January 1, 2031, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 174, Sec. 14.   (AB 2778)   Effective January 1, 2027.    Inoperative July 1, 2032, by its own provisions.   Repealed as of January 1, 2036, by its own provisions.)
 -------------------------------------------
 
 52325.
@@ -51444,9 +51776,9 @@ The secretary shall prepare an annual statement of the operating expenditures an
 
 (c) The secretary shall provide a written justification to the board for any action taken by the secretary that does not fully implement a recommendation made by the board pursuant to subdivision (b).
 
-(d) This section shall become inoperative on July 1, 2027, and, as of January 1, 2031, is repealed.
+(d) This section shall become inoperative on July 1, 2032, and, as of January 1, 2036, is repealed.
 
-(History: Amended by Stats. 2023, Ch. 128, Sec. 3.   (AB 1583)   Effective January 1, 2024.   Inoperative July 1, 2027.    Repealed as of January 1, 2031, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 174, Sec. 15.   (AB 2778)   Effective January 1, 2027.    Inoperative July 1, 2032, by its own provisions.   Repealed as of January 1, 2036, by its own provisions.)
 -------------------------------------------
 
 
@@ -51546,9 +51878,11 @@ Every labeler of agricultural or vegetable seed offered for sale in this state, 
 
 52352.
 
-Each application for an annual registration shall be accompanied by the payment of a fee in the amount of forty dollars ($40) for each fiscal year or portion of a fiscal year beginning July 1.
+(a) Each application for an annual registration shall be accompanied by the payment of a registration fee in the amount of one hundred dollars ($100) for each fiscal year or portion of a fiscal year beginning July 1.
 
-(History: Added by Stats. 1973, Ch. 919.)
+(b) On and after January 1, 2028, the secretary, after consulting with the board, may annually increase the fee described in subdivision (a) by up to fifty dollars ($50) for each fiscal year or portion of a fiscal year beginning July 1, with a maximum fee of three hundred dollars ($300).
+
+(History: Amended by Stats. 2026, Ch. 203, Sec. 2.   (AB 1848)   Effective January 1, 2027.)
 -------------------------------------------
 
 52353.
@@ -51573,9 +51907,9 @@ Each person who is required to be registered pursuant to Section 52351 shall pay
 
 52354.5.
 
-The director shall fix the annual assessment established pursuant to Section 52354 in an amount that will provide sufficient funds to carry out this chapter, and the date and method of collecting the assessment. The board shall make a recommendation regarding the level of assessment to the director.
+The secretary shall fix the annual registration fee established pursuant to Section 52352 and the annual assessment established pursuant to Section 52354 in amounts that will provide sufficient funds to carry out this chapter, and the date and method of collecting the assessment. The board shall make a recommendation regarding the registration fee and the level of assessment to the secretary.
 
-(History: Added by Stats. 1992, Ch. 474, Sec. 2.   Effective January 1, 1993.)
+(History: Amended by Stats. 2026, Ch. 203, Sec. 3.   (AB 1848)   Effective January 1, 2027.)
 -------------------------------------------
 
 52354.8.
@@ -67341,9 +67675,9 @@ The director shall actively supervise the requirements of this chapter and condu
 
 63126.
 
-On or before the last day of each year in which a marketing order exclusively affecting processing strawberries is in effect, the director shall prepare and file with the Legislature a written report of the operations of this chapter and shall make recommendations regarding its various provisions. Each report and recommendation shall be based on determinations made by the director as a result of the annual review specified in Section 63125.
+On or before the last day of each year in which a marketing order exclusively affecting processing strawberries is in effect, the secretary shall prepare and make publicly available on the department’s internet website a written report of the operations of this chapter and shall make recommendations regarding its various provisions. Each report and recommendation shall be based on determinations made by the secretary as a result of the annual review specified in Section 63125.
 
-(History: Added by Stats. 1985, Ch. 18, Sec. 1.   Effective March 29, 1985.)
+(History: Amended by Stats. 2026, Ch. 173, Sec. 1.   (AB 2685)   Effective January 1, 2027.)
 -------------------------------------------
 
 63127.
@@ -72831,9 +73165,10 @@ The production and milling of rice in California has the potential to be one of 
 
 71003.
 
-The establishment of the commission is necessary for the efficient development and management of a national and international advertising and promotion program that will enhance the reputation of the California rice industry, create a more receptive environment for the industry and its products, and increase competitiveness of the California rice industry within the national and international marketplace. In addition, the commission is necessary to carry out the California rice industry’s commitment to responsible stewardship and increasingly efficient cultural practices.
+The establishment of the commission is necessary for the efficient development and management of a national and international advertising and promotion program that will enhance the reputation of the California rice industry, create a more receptive environment for the industry and its products, and increase competitiveness of the California rice industry within the national and international marketplace. In addition, the commission is necessary to carry out the California rice industry’s commitment to responsible stewardship and increasingly efficient cultural
+ practices, and to maintain a sufficient footprint of annual rice acreage to support the wildlife habitat objectives of the state.
 
-(History: Added by Stats. 1998, Ch. 567, Sec. 1.   Effective January 1, 1999.)
+(History: Amended by Stats. 2026, Ch. 521, Sec. 1.   (AB 1551)   Effective January 1, 2027.)
 -------------------------------------------
 
 71004.
@@ -82212,7 +82547,7 @@ If the commercial salmon vessel operators and the handlers vote to terminate the
 
 
 
-  CHAPTER 16.5. California Walnut Commission [77001. - 77195.]
+  CHAPTER 16.5. California Walnut Commission [77001. - 77198.]
 
 
 
@@ -82556,7 +82891,7 @@ The state is not liable for the acts of the commission or its contracts. Payment
 
 
 
-  ARTICLE 4. Powers and Duties of the Commission [77081. - 77102.]
+  ARTICLE 4. Powers and Duties of the Commission [77081. - 77103.]
 
 77081.
 
@@ -82712,6 +83047,13 @@ All lists of producers in the possession of the commission or the secretary are 
 The commission may investigate and prosecute civil violations of this chapter and file complaints with appropriate law enforcement agencies or officers for suspected criminal violations of this chapter.
 
 (History: Added by Stats. 1987, Ch. 12, Sec. 1.   Effective April 30, 1987.)
+-------------------------------------------
+
+77103.
+
+The commission may engage in activities and administer any program authorized pursuant to Article 9 (commencing with Section 77196) of this chapter.
+
+(History: Added by Stats. 2026, Ch. 173, Sec. 2.   (AB 2685)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -82944,6 +83286,41 @@ After the effective date of suspension of the operation of this chapter, the ope
 Upon suspension of the operation of this chapter, the commission shall mail a copy of the notice of suspension to all producers affected by the suspension whose names and addresses are on file.
 
 (History: Added by Stats. 1987, Ch. 12, Sec. 1.   Effective April 30, 1987.)
+-------------------------------------------
+
+
+
+  ARTICLE 9. Quality Standards [77196. - 77198.]
+
+77196.
+
+(a) (1) The commission may recommend to the secretary the adoption of walnut quality standards and product labeling requirements.
+
+(2) The secretary may adopt those walnut quality standards and product labeling requirements recommended by the commission.
+
+(3) If the secretary adopts those walnut quality standards and product labeling requirements, the secretary shall act in accordance with the procedures specified in the California Marketing Act of 1937 (Chapter 1 (commencing with Section 58601) of Part 2 of Division 21), unless otherwise specified in this article.
+
+(b) (1) The commission may engage in any activity related to walnuts that is authorized pursuant to the California Marketing Act of 1937 (Chapter 1 (commencing with Section 58601) of Part 2 of Division 21).
+
+(2) If the commission engages in an activity pursuant to paragraph (1), the commission shall act in accordance with the procedures specified in that act, unless otherwise specified in this article.
+
+(History: Added by Stats. 2026, Ch. 173, Sec. 3.   (AB 2685)   Effective January 1, 2027.)
+-------------------------------------------
+
+77197.
+
+(a) The secretary shall not implement any walnut quality standard or product labeling requirement adopted pursuant to this article until the beginning of the marketing season next succeeding the date on which the standard or requirement is adopted by the secretary.
+
+(b) The commission shall not engage in an activity authorized pursuant to this article until the beginning of the marketing season next succeeding the date on which the commission publicly announces its intent to engage in that activity.
+
+(History: Added by Stats. 2026, Ch. 173, Sec. 3.   (AB 2685)   Effective January 1, 2027.)
+-------------------------------------------
+
+77198.
+
+The commission shall serve as the advisory body to the secretary on all matters pertaining to this article.
+
+(History: Added by Stats. 2026, Ch. 173, Sec. 3.   (AB 2685)   Effective January 1, 2027.)
 -------------------------------------------
 
 
