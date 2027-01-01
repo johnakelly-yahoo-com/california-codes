@@ -5,7 +5,7 @@
 
 Source: Official California Legislative Information
         https://downloads.leginfo.legislature.ca.gov/
-Last Updated by State of California: July 17, 2026
+Last Updated by State of California: December 04, 2026
 
 
 ======================================================================
@@ -175,6 +175,43 @@ The Legislature hereby declares its intent that the term “workmen’s compensa
 Except as otherwise specified, for purposes of this code, “mail,” “mailing,” or “mailed” include a writing transmitted by the United States Postal Service or other common mail carrier or by electronic transmission. For purposes of an electronic transmission, “postmark date” means the date on which the writing was sent.
 
 (History: Added by Stats. 2025, Ch. 240, Sec. 1.   (SB 854)   Effective January 1, 2026.)
+-------------------------------------------
+
+23.
+
+(a) (1) Any provision that prohibits discrimination on the basis of sex, discrimination on the basis of gender, or similar discrimination shall also be interpreted as prohibiting sex discrimination, as defined in this section.
+
+(2) In case of a conflict between the provisions of this section and other provisions of this code that set forth the scope of sex discrimination, gender discrimination, or similar discrimination, the provisions
+ that would result in greater protections of individuals based on sex, gender, or similar discrimination shall prevail.
+
+(3) This section shall not be construed to impair or diminish any other civil rights protection that is broader in scope.
+
+(b) For purposes of this section, the following definitions shall apply:
+
+(1) “Discrimination” includes, but is not limited to, harassment.
+
+(2) “Pregnancy or related medical conditions” includes, but is not limited to, childbirth, abortion, lactation, miscarriage, fertility, and contraception.
+
+(3) “Sex discrimination” includes, but is not limited to,
+ discrimination based on any of the following actual or perceived characteristics or actions:
+
+(A) Assigned sex or gender category, including female, male, or nonbinary.
+
+(B) Degree of conformity to sex or gender stereotypes.
+
+(C) Gender, including gender identity, gender expression, and access to, and use of, gender affirming care and other related health care.
+
+(D) Pregnancy or related medical conditions.
+
+(E) Decisionmaking, access to care, or potential or actual use of a drug, device, product, or service relating to pregnancy or related medical conditions.
+
+(F) Sexual orientation.
+
+(G) Variations in sex characteristics, including intersex traits or differences in sex development.
+
+(c) This section reflects the existing protections of Sections 1, 1.1, 7, and 8 of Article I of the California Constitution recognizing the individual rights to pursue and obtain safety, happiness, and privacy, ensuring equal protection of the laws, protecting the ability to enter or pursue a business, profession, vocation, or employment, and protecting an individual’s reproductive freedom. This section shall be liberally construed to effectuate the purposes of these constitutional protections.
+
+(History: Added by Stats. 2026, Ch. 952, Sec. 30.   (AB 2563)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -2884,12 +2921,12 @@ All such members shall serve at the pleasure of the appointing power and their o
 
 832.
 
-The administrator shall at least annually calculate, as of the close of and for the immediately preceding fiscal year, the experiences of school employers relative to usage of the Unemployment Fund. The calculations shall include tabulations on the experience of each school employer in relation to the expenditures from and the income to the School Employees Fund from the wages paid by the employer. All school employers shall be listed and ranked by ratio of use. The report shall contain comments and recommendations on improvements to the administration, enforcement,
- and financing of the provisions relative to this article. The report by the administrator on the above shall be made each year to the affected school employer and governing board thereof prior to March 31.
+(a) The administrator shall at least annually calculate, as of the close of and for the immediately preceding fiscal year, the experiences of school employers relative to usage of the Unemployment Fund. The calculations shall include tabulations on the experience of each school employer in relation to the expenditures from and the income to the School Employees Fund from the wages paid by the employer. All school employers shall be listed and ranked by ratio of use. The administrator shall also develop experience relationships on all benefits paid to employees through the School Employees Fund and on school employers’ experience related to use and exposure. Data shall relate to numbers of employees and types of programs and shall be calculated as of the close of and for the immediately preceding fiscal year. The report shall
+ contain comments and recommendations on improvements to the administration, enforcement, and financing of the provisions relative to this article. The report by the administrator on the above shall be made each year to the Legislature and to the affected school employer, and governing board thereof, before March 31.
 
-The administrator shall develop experience relationships on all benefits paid to employees via the School Employees Fund and on school employers’ experience related to use and exposure. Data shall relate to numbers of employees and types of programs and shall be calculated as of the close of and for the immediately preceding fiscal year. A report by the administrator on the above shall be made each year to the Legislature prior to March 31 containing comments and recommendations on improvement to administration, enforcement and financing of the provisions relative thereto.
+(b) A report to be submitted pursuant to subdivision (a) shall be submitted in compliance with Section 9795 of the Government Code.
 
-(History: Amended by Stats. 2002, Ch. 29, Sec. 8.   Effective January 1, 2003.)
+(History: Amended by Stats. 2026, Ch. 162, Sec. 12.   (SB 1444)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -8841,30 +8878,64 @@ Notwithstanding any other provision of law, except as provided in subdivision (b
 
 (a) The department, in the administration of this part, shall collect demographic data for individuals who claim disability benefits under Chapter 2 (commencing with Section 2625) or family temporary disability insurance benefits under Chapter 7 (commencing with Section 3300), including race and ethnicity data and sexual orientation and gender identity data. The department shall implement the requirements of this section by July 1, 2026.
 
-(b) The department shall collect race and ethnicity data using standardized federal race and ethnicity categories from the federal Office of
- Management and Budget’s “Standards for Maintaining, Collecting, and Presenting Federal Data on Race and Ethnicity.”
+(b) The department shall collect race and ethnicity data using standardized federal race and ethnicity categories from the federal Office of Management and Budget’s “Standards for Maintaining, Collecting, and Presenting Federal Data on Race and
+ Ethnicity.”
 
 (c) (1) The department shall also collect subgroup data for race and ethnicity subgroups that aggregate to the federal Office of Management and Budget categories.
 
-(2) The department shall collect subgroup data for Hispanic or Latino individuals in a manner that is at least as detailed as that required by the 2011 federal standards for health care surveys, entitled “U.S. Department of Health and Human Services Implementation Guidance on Data Collection Standards for Race, Ethnicity,
- Sex, Primary Language, and Disability Status,” allowing individuals to not only self-identify as Hispanic or Latino but to also self-identify as Mexican, Mexican American, Chicano; Puerto Rican; Cuban; or other Hispanic or Latino origin.
+(2) The department shall collect subgroup data for Hispanic or Latino individuals in a manner that is at least as detailed as that required by the 2011 federal standards for health care surveys, entitled “U.S. Department of Health and Human Services Implementation Guidance on Data Collection Standards for Race, Ethnicity, Sex, Primary Language, and Disability Status,” allowing individuals to not only self-identify as Hispanic or Latino but to also self-identify as Mexican, Mexican American, Chicano; Puerto Rican; Cuban; or other Hispanic or Latino origin.
 
-(3) Individuals who choose the residual category “other
- Hispanic or Latino origin” shall be given the opportunity to specify the group with which they self-identify.
+(3) Individuals who choose the residual category “other Hispanic or Latino origin” shall be given the opportunity to specify the group with which they self-identify.
 
-(4) The department shall collect subgroup data for Asian and Pacific Islander individuals in a manner that provides for data reporting that is at least as detailed as that required by paragraphs (1) and (2) of subdivision (a) of Section 8310.5 of the Government Code for Asian and Pacific Islander individuals, allowing individuals to not only self-identify as Asian or Pacific Islander but to also self-identify as a member of one of the Asian or Pacific Islander subgroups specified in paragraphs (1) and (2) of
- subdivision (a) of Section 8310.5 of the Government Code or to choose a residual category of “other Asian” or “other Pacific Islander.”
+(4) The department shall collect subgroup data for Asian and Pacific Islander individuals in a manner that provides for data reporting that is at least as detailed as that required by paragraphs (1) and (2) of subdivision (a) of Section 8310.5 of the Government Code for Asian and Pacific Islander individuals, allowing individuals to not only self-identify as Asian or Pacific Islander but to also self-identify as a member of one of the Asian or Pacific Islander subgroups specified in paragraphs (1) and (2) of subdivision (a) of Section 8310.5 of the Government Code or to choose a residual category of “other Asian” or
+ “other Pacific Islander.”
 
 (5) Individuals who choose the residual categories “other Asian” or “other Pacific Islander” shall be given the opportunity to specify the group with which they self-identify.
 
 (d) The department shall collect sexual orientation and gender identity data in accordance with Section 8310.8 of the Government Code.
 
-(e) The department shall adopt demographic data collection standards, procedures, and processes to implement this section. As the federal Office of Management and Budget’s race and ethnicity categories and standards evolve, the department shall update demographic data collection standards, procedures, and processes in accordance with any new minimum federal Office of Management and Budget race and ethnicity categories or standards, including, but not limited to, those pertaining to Middle Eastern and North African populations and the manner in which race and ethnicity questions are sequenced or combined.
+(e) The department shall adopt demographic data collection standards, procedures, and processes to implement this section. As the federal Office of Management and Budget’s race and ethnicity categories and standards evolve, the department shall update demographic data collection standards, procedures, and processes in accordance with any new minimum federal Office of Management
+ and Budget race and ethnicity categories or standards, including, but not limited to, those pertaining to Middle Eastern and North African populations and the manner in which race and ethnicity questions are sequenced or combined.
 
-(f) The department shall develop and make available online a public-facing dashboard that publishes disaggregated demographic data pertaining to program participation by individuals and is updated on at least a quarterly basis. The department shall benchmark that information to relevant demographic population estimates to ascertain whether program enrollment by members of the state’s various demographic groups is consistent with, or departs from, their share of the appropriate
- estimated population benchmarks. For race and ethnicity demographic data, such benchmarks shall be determined using population estimates for the federal Office of Management and Budget categories initially specified in subdivision (b) and subsequently specified pursuant to subdivision (e). Wherever available, additional benchmarks shall also be used for population estimates for the subgroup categories specified pursuant to subdivision (c).
+(f) The department shall develop and make available online a public-facing dashboard that publishes disaggregated demographic data pertaining to program participation by individuals and is updated on at least a quarterly basis. The department shall benchmark that information to relevant demographic population estimates to ascertain whether program enrollment by members of the state’s various demographic groups is consistent with, or departs from, their share of the appropriate estimated population benchmarks. For race and ethnicity demographic data, such benchmarks shall be determined using population estimates for the
+ federal Office of Management and Budget categories initially specified in subdivision (b) and subsequently specified pursuant to subdivision (f). Wherever available, additional benchmarks shall also be used for population estimates for the subgroup categories specified pursuant to subdivision (c).
 
-(History: Added by Stats. 2022, Ch. 317, Sec. 1.   (SB 1058)   Effective January 1, 2023.)
+(g) This section shall remain in effect only until January 1, 2029, and as of that date is repealed.
+
+(History: Amended by Stats. 2026, Ch. 1033, Sec. 6.   (SB 1387)   Effective January 1, 2027.   Repealed as of January 1, 2029, by its own provisions.   See later operative version added by Sec. 7 of Stats. 2026, Ch. 1033.)
+-------------------------------------------
+
+2615.
+
+(a) The department, in the administration of this part, shall collect demographic data for individuals who claim disability benefits under Chapter 2 (commencing with Section 2625) or family temporary disability insurance benefits under Chapter 7 (commencing with Section 3300), including race and ethnicity data and sexual orientation and gender identity data. The department shall implement the requirements of this section by July 1, 2026.
+
+(b) The department shall collect race and ethnicity data using standardized federal race and ethnicity categories from the federal Office of Management and Budget’s “Standards for Maintaining, Collecting, and Presenting Federal
+ Data on Race and Ethnicity.”
+
+(c) (1) The department shall also collect subgroup data for race and ethnicity subgroups that aggregate to the federal Office of Management and Budget categories.
+
+(2) The department shall collect subgroup data for Hispanic or Latino individuals in a manner that is at least as detailed as that required by the 2011 federal standards for health care surveys, entitled “U.S. Department of Health and Human Services Implementation Guidance on Data Collection Standards for Race, Ethnicity, Sex, Primary Language, and Disability Status,” allowing individuals to not only self-identify as Hispanic or Latino but to also self-identify as Mexican, Mexican American, Chicano; Puerto Rican; Cuban; or other Hispanic or Latino origin.
+
+(3) Individuals who choose the residual category “other Hispanic or Latino origin” shall be given the opportunity to specify the group with which they self-identify.
+
+(4) The department shall collect subgroup data for Asian and Pacific Islander individuals in a manner that provides for data reporting that is at least as detailed as that required by paragraphs (1) and (2) of subdivision (a) of Section 8310.5 of the Government Code for Asian and Pacific Islander individuals, allowing individuals to not only self-identify as Asian or Pacific Islander but to also self-identify as a member of one of the Asian or Pacific Islander subgroups specified in paragraphs (1) and (2) of subdivision (a) of Section 8310.5 of the Government Code or to choose a residual category of “other Asian” or “other
+ Pacific Islander.”
+
+(5) Individuals who choose the residual categories “other Asian” or “other Pacific Islander” shall be given the opportunity to specify the group with which they self-identify.
+
+(d) The department shall collect sexual orientation and gender identity data in accordance with Section 8310.8 of the Government Code.
+
+(e) The department shall collect data on Jewish ancestry or ethnicity in accordance with Section 8310.2 of the Government Code.
+
+(f) The department shall adopt demographic data collection standards, procedures, and processes to implement this section. As the federal Office of Management and Budget’s race and ethnicity
+ categories and standards evolve, the department shall update demographic data collection standards, procedures, and processes in accordance with any new minimum federal Office of Management and Budget race and ethnicity categories or standards, including, but not limited to, those pertaining to Middle Eastern and North African populations and the manner in which race and ethnicity questions are sequenced or combined.
+
+(g) The department shall develop and make available online a public-facing dashboard that publishes disaggregated demographic data pertaining to program participation by individuals and is updated on at least a quarterly basis. The department shall benchmark that information to relevant demographic population estimates to ascertain whether program enrollment by members of the state’s various demographic groups is consistent
+ with, or departs from, their share of the appropriate estimated population benchmarks. For race and ethnicity demographic data, such benchmarks shall be determined using population estimates for the federal Office of Management and Budget categories initially specified in subdivision (b) and subsequently specified pursuant to subdivision (f). Wherever available, additional benchmarks shall also be used for population estimates for the subgroup categories specified pursuant to subdivision (c).
+
+(h) This section shall become operative January 1, 2029.
+
+(History: Repealed (in Sec. 6) and added by Stats. 2026, Ch. 1033, Sec. 7.   (SB 1387)   Effective January 1, 2027.   Operative January 1, 2029, by its own provisions.)
 -------------------------------------------
 
 
@@ -9399,11 +9470,11 @@ Notices, protests, and information required under this article shall be submitte
 
 2708.
 
-(a) (1) In accordance with the director’s authorized regulations, and except as provided in subdivision (c) and Sections 2708.1 and 2709, a claimant shall establish medical eligibility for each uninterrupted period of disability by filing a first claim for disability benefits supported by the certificate of a treating physician or practitioner that establishes the sickness, injury, or pregnancy of the employee, or the condition of the family member that warrants the care of the employee. For subsequent periods of uninterrupted disability after the period covered by the initial certificate or any preceding continued claim, a claimant shall file a continued claim for those benefits supported by the certificate of a treating
- physician or practitioner. A certificate filed to establish medical eligibility for the employee’s own sickness, injury, or pregnancy shall contain a diagnosis and diagnostic code prescribed in the International Classification of Diseases, or, if no diagnosis has yet been obtained, a detailed statement of symptoms.
+(a) (1) In accordance with the director’s authorized regulations, and except as provided in subdivision (c) and Sections 2708.1 and 2709, a claimant shall establish medical eligibility for each uninterrupted period of disability by filing a first claim for disability benefits supported by the certificate of a treating physician or practitioner that establishes the sickness, injury, or pregnancy of the employee, or the condition of the family member that warrants the care of the employee. For subsequent periods of uninterrupted disability after the period covered by the initial certificate or any preceding continued claim, a claimant shall file a continued claim for those benefits supported by the certificate of a treating physician
+ or practitioner. A certificate filed to establish medical eligibility for the employee’s own sickness, injury, or pregnancy shall contain a diagnosis and diagnostic code prescribed in the International Classification of Diseases, or, if no diagnosis has yet been obtained, a detailed statement of symptoms.
 
-(2) A certificate filed to establish medical eligibility of the employee’s own sickness, injury, or pregnancy shall also contain a statement of medical facts, including secondary diagnoses when applicable, within the physician’s or practitioner’s knowledge, based on a physical examination and a documented medical history of the claimant by the physician or practitioner, indicating the physician’s or practitioner’s conclusion as to the claimant’s disability, and a statement of the physician’s or practitioner’s opinion as to the
- expected duration of the disability.
+(2) A certificate filed to establish medical eligibility of the employee’s own sickness, injury, or pregnancy shall also contain a statement of medical facts, including secondary diagnoses when applicable, within the physician’s or practitioner’s knowledge, based on a physical examination and a documented medical history of the claimant by the physician or practitioner, indicating the physician’s or practitioner’s conclusion as to the claimant’s disability, and a statement of the physician’s or practitioner’s opinion as to the expected
+ duration of the disability.
 
 (b) An employee shall be required to file a certificate to establish eligibility when taking leave to care for a family member with a serious health condition. The certificate shall be developed by the department. In order to establish medical eligibility of the serious health condition of the family member that warrants the care of the employee, the information shall be within the physician’s or practitioner’s knowledge and shall be based on a physical examination and documented medical history of the family member and shall contain all of the following:
 
@@ -9432,11 +9503,11 @@ Notices, protests, and information required under this article shall be submitte
 
 (2) (A) “Practitioner” means a person duly licensed or certified in California acting within the scope of their license or certification who is a dentist, podiatrist, or a nurse practitioner, and in the case of a nurse practitioner, after performance of a physical examination by a nurse practitioner and collaboration with a physician and surgeon, or as to pregnancy, childbirth, or postpartum conditions consistent with the scope of their professional licensure, a midwife or nurse-midwife, or nurse practitioner.
 
-(B) “Practitioner” also means a physician assistant who has performed a physical examination under the supervision of a physician and surgeon. Funds appropriated to cover the costs required to
- implement this subparagraph shall come from the Unemployment Compensation Disability Fund. This subparagraph shall be implemented on or before January 1, 2017.
+(B) “Practitioner” also means a physician assistant who has performed a physical examination under the supervision of a physician and surgeon. Funds appropriated to cover the costs required to implement this
+ subparagraph shall come from the Unemployment Compensation Disability Fund. This subparagraph shall be implemented on or before January 1, 2017.
 
-(f) For a claimant who is hospitalized in or under the authority of a county hospital in this state, a certificate of initial and continuing medical disability, if any, shall satisfy the requirements of this section if the disability is shown by the claimant’s hospital chart, and the certificate is signed by the hospital’s registrar. For a claimant hospitalized in or under the care of a medical facility of the United States government, a certificate of initial and continuing medical disability, if any, shall satisfy the requirements of this section if the disability is shown by the claimant’s hospital chart, and the certificate is signed by a medical officer of the facility duly
- authorized to do so.
+(f) For a claimant who is hospitalized in or under the authority of a county hospital in this state, a certificate of initial and continuing medical disability, if any, shall satisfy the requirements of this section if the disability is shown by the claimant’s hospital chart, and the certificate is signed by the hospital’s registrar. For a claimant hospitalized in or under the care of a medical facility of the United States government, a certificate of initial and
+ continuing medical disability, if any, shall satisfy the requirements of this section if the disability is shown by the claimant’s hospital chart, and the certificate is signed by a medical officer of the facility duly authorized to do so.
 
 (g) Nothing in this section shall be construed to preclude the department from requesting additional medical evidence to supplement the first or any continued claim if the additional evidence can be procured without additional cost to the claimant. The department may require that the additional evidence include any or all of the following:
 
@@ -9446,16 +9517,20 @@ Notices, protests, and information required under this article shall be submitte
 
 (3) A statement setting forth the facts of the claimant’s disability. The statement shall be completed by any of the following individuals:
 
-(A) The physician or
- practitioner treating the claimant.
+(A) The physician or practitioner treating the claimant.
 
 (B) The registrar, authorized medical officer, or other duly authorized official of the hospital or health facility treating the claimant.
 
 (C) An examining physician or other representative of the department.
 
-(h) This section shall become operative on July 1, 2014.
+(h) (1) A physician or practitioner shall not charge a person an administrative fee to complete a form for a certificate required by this section.
 
-(History: Amended by Stats. 2023, Ch. 497, Sec. 5.   (SB 667)   Effective January 1, 2024.)
+(2) A physician or
+ practitioner shall not charge an administrative fee for a subsequent recertification examination or for completing a form required to maintain continued eligibility for disability benefits.
+
+(3) This subdivision does not prohibit a physician or practitioner from billing for medical services provided in connection with an examination, or from collecting any applicable copayment, coinsurance, or deductible, if those charges are consistent with charges for a comparable medical examination or service and are not imposed solely for the completion of a certificate or form required by this section.
+
+(History: Amended by Stats. 2026, Ch. 734, Sec. 1.   (AB 2292)   Effective January 1, 2027.)
 -------------------------------------------
 
 2708.1.
@@ -10528,20 +10603,40 @@ On and after July 1, 2028, for purposes of this part:
 
 3302.1.
 
-(a) For purposes of this chapter:
+(a) For the purposes of this chapter:
 
-(1) “Covered active duty” means, with respect to a member of the regular Armed Forces of the United States, duty during the deployment of the member with the regular armed forces to a foreign country and, with respect to a member of the reserve components of the Armed Forces of the United States, duty during the deployment of the member of those reserve components to a foreign country under a federal call or order to active duty.
+(1) “Covered active duty” means, with respect to a member of the regular Armed Forces of the United States, duty during the deployment
+ of the member with the regular armed forces to a foreign country and, with respect to a member of the reserve components of the Armed Forces of the United States, duty during the deployment of the member of those reserve components to a foreign country under a federal call or order to active duty.
 
-(2) “Disability benefit period” with respect to any individual, means the period of unemployment beginning with the first day an individual establishes a valid claim for family temporary disability insurance benefits to care for a seriously
- ill family member, to bond with a minor child during the first year after the birth or placement of the child in connection with foster care or adoption, or to participate in a qualifying exigency related to the covered active duty or call to covered active duty of the individual’s spouse, domestic partner, child, or parent in the Armed Forces of the United States.
+(2) “Disability benefit period” with respect to any individual, means the period of unemployment beginning with the first day an individual establishes a valid claim for family temporary disability insurance benefits to care for a seriously ill family member, to bond with a
+ minor child during the first year after the birth or placement of the child in connection with foster care or adoption, or to participate in a qualifying exigency related to the covered active duty or call to covered active duty of the individual’s spouse, domestic partner, child, or parent in the Armed Forces of the United States.
 
 (A) Periods of family care leave for the same care recipient within a 12-month period shall be considered one disability benefit period.
 
 (B) Periods of disability for pregnancy, as defined in Section 2608, and periods of family care leave for bonding associated with the birth of that child shall be considered one disability benefit period.
 
-(b) This section shall become operative on January 1, 2021.
+(b) This section shall remain in effect only until Section 3301.5 is incorporated in the Employment Development Department’s integrated claims management system as part of the EDDNext project, or until July 1, 2028, whichever occurs sooner, and as of that date is repealed.
 
-(History: Amended (as added by Stats. 2018, Ch. 849, Sec. 4) by Stats. 2019, Ch. 497, Sec. 270.   (AB 991)   Effective January 1, 2020.   Section operative January 1, 2021, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 729, Sec. 1.   (AB 2054)   Effective January 1, 2027.   Conditionally repealed on or before July 1, 2028, by its own provisions.   See later operative version added by Sec. 2 of Stats. 2026, Ch. 729.)
+-------------------------------------------
+
+3302.1.
+
+(a) For purposes of this chapter:
+
+(1) “Covered active duty” means, with respect to a member of the regular Armed Forces of the United States, duty during the deployment or training of the member with the regular armed forces and, with respect to a member of the reserve components of the Armed Forces of the United States, including the National Guard, duty during training or a call or order to federal or state active duty.
+
+(2) “Disability benefit period” with respect to any individual, means the period of unemployment beginning with the first day an individual establishes a valid claim for family temporary disability insurance benefits to care for a seriously ill family member, to bond with a minor
+ child during the first year after the birth or placement of the child in connection with foster care or adoption, or to participate in a qualifying exigency related to the covered active duty or call to covered active duty of the individual’s spouse, domestic partner, child, or parent in the Armed Forces of the United States.
+
+(A) Periods of family care leave for the same care recipient within a 12-month period shall be considered one disability benefit period.
+
+(B) Periods of disability for pregnancy, as defined in Section 2608, and periods of family care leave for bonding associated with the birth of that child shall be considered one disability benefit period.
+
+(b) This section shall become operative when Section 3301.5 is incorporated in the Employment Development Department’s integrated claims management system as
+ part of the EDDNext project, or on July 1, 2028, whichever occurs sooner.
+
+(History: Repealed (in Sec. 1) and added by Stats. 2026, Ch. 729, Sec. 2.   (AB 2054)   Effective January 1, 2027.   Conditionally operative on or before July 1, 2028, by its own provisions.)
 -------------------------------------------
 
 3302.2.
@@ -11482,17 +11577,19 @@ The director shall prepare a biennial report to the Legislature, on or before Fe
 
 4902.
 
-The report, required by Section 4901, shall be transmitted to the Legislative Analyst, the Assembly Committees on Insurance, Labor and Employment, and Budget, the Senate Committees on Industrial Relations and Budget and Fiscal Review, the Department of Finance, and the Governor, on or before February 1 of each even-numbered year. The report shall do all of the following:
+(a) The report, required by Section 4901, shall be transmitted to the Legislative Analyst, the Assembly Committees on Insurance, Labor and Employment, and Budget, the Senate Committees on Industrial Relations and Budget and Fiscal Review, the Department of Finance, and the Governor, on or before February 1 of each even-numbered year. The report shall do all of the following:
 
-(a) Provide a strategic information technology plan that describes the long-term goals and strategies which shall be undertaken by the department to create an information technology environment that will not only support the achievement of the department’s strategic business mission and goals but
- set the foundation for using information technology to make substantial and sustainable improvements in how it conducts business. The plan shall cover a 10-year planning horizon and include the department’s information vision, its information management principles, and long-term goals and strategies for achieving its information vision.
+(1) Provide a strategic information technology plan that describes the long-term goals and strategies that shall be undertaken by the department to create an information technology environment that will not only support the achievement of the department’s strategic business mission and goals but set the foundation for using information technology to make substantial and sustainable improvements
+ in how it conducts business. The plan shall cover a three-year planning horizon and include the department’s information vision, its information management principles, and long-term goals and strategies for achieving its information vision.
 
-(b) Provide a tactical information plan of specific automation and infrastructure projects to be undertaken within three years of the date of the report. The plan shall include project description and scope, consistency with the strategic information plan, relationship to other projects, priority of development, estimated project costs and benefits, and improvements in services. For automation projects, it shall also provide reductions in personnel and operating costs, and identification of how personnel and
- cost savings will be used, transferred, or otherwise accounted for.
+(2) Provide a tactical information plan of specific automation and infrastructure projects to be undertaken within three years of the date of the report. The plan shall include project description and scope, consistency with the strategic information plan, relationship to other projects, priority of development, estimated project costs and benefits, and improvements in services. For automation projects, it shall also provide reductions in personnel and operating costs, and identification of how personnel and cost savings will be used, transferred, or otherwise accounted for.
 
-(c) Not necessarily be in addition to or replace any reports now submitted by the director to the California Department of Technology.
+(3) Not necessarily be in addition to or replace any reports now
+ submitted by the director to the California Department of Technology.
 
-(History: Amended by Stats. 2015, Ch. 224, Sec. 5.   (AB 1514)   Effective January 1, 2016.)
+(b) A report to be submitted pursuant to subdivision (a) shall be submitted in compliance with Section 9795 of the Government Code.
+
+(History: Amended by Stats. 2026, Ch. 162, Sec. 13.   (SB 1444)   Effective January 1, 2027.)
 -------------------------------------------
 
 4903.
@@ -12458,12 +12555,12 @@ The Legislature finds and declares all of the following:
 
 (c) Populations eligible to be served by grants include, but are not limited to, workers on the front lines of the state’s transition to carbon neutrality and specifically workers in California’s oil and gas industry who are transitioning or dislocated.
 
-(History: Added by Stats. 2022, Ch. 67, Sec. 43.   (SB 191)   Effective June 30, 2022.   Repealed as of July 1, 2027, pursuant to Section 9925.)
+(History: Added by Stats. 2022, Ch. 67, Sec. 43.   (SB 191)   Effective June 30, 2022.)
 -------------------------------------------
 
 9921.
 
-(a) There is hereby established the Displaced Oil and Gas Worker Pilot Program, to be administered by the department, for the purpose of addressing employment dislocations associated with oil, gas, and related industries.
+(a) There is hereby established the Displaced Oil and Gas Worker Pilot Program, to be administered by the department, subject to an appropriation by the Legislature for purposes of this article, for the purpose of addressing employment dislocations associated with oil, gas, and related industries.
 
 (b) For purposes of this article:
 
@@ -12471,12 +12568,11 @@ The Legislature finds and declares all of the following:
 
 (2) “Program” means the Displaced Oil and Gas Worker Pilot Program.
 
-(3) “Qualified applicant” means a public or private nonprofit organization, local workforce development area, education and training provider, tribal organization,
- faith-based organization, or community-based organization. “Qualified applicant” does not include an individual applicant.
+(3) “Qualified applicant” means a public or private nonprofit organization, local workforce development area, education and training provider, tribal organization, faith-based organization, or community-based organization. “Qualified applicant” does not include an individual applicant.
 
 (4) “Target population” means individuals who are transitioning or have been displaced from the oil, gas, and related industries.
 
-(History: Added by Stats. 2022, Ch. 67, Sec. 43.   (SB 191)   Effective June 30, 2022.   Repealed as of July 1, 2027, pursuant to Section 9925.)
+(History: Amended by Stats. 2026, Ch. 385, Sec. 2.   (AB 2157)   Effective January 1, 2027.)
 -------------------------------------------
 
 9922.
@@ -12503,7 +12599,7 @@ The Legislature finds and declares all of the following:
 
 (d) Funding awarded for training shall meet the requirements of high road as defined in subdivisions (r) and (s) of Section 14005.
 
-(History: Added by Stats. 2022, Ch. 67, Sec. 43.   (SB 191)   Effective June 30, 2022.   Repealed as of July 1, 2027, pursuant to Section 9925.)
+(History: Added by Stats. 2022, Ch. 67, Sec. 43.   (SB 191)   Effective June 30, 2022.)
 -------------------------------------------
 
 9923.
@@ -12530,7 +12626,7 @@ The Legislature finds and declares all of the following:
 
 (3) Median earnings and employment of participants after they have exited the program.
 
-(History: Added by Stats. 2022, Ch. 67, Sec. 43.   (SB 191)   Effective June 30, 2022.   Repealed as of July 1, 2027, pursuant to Section 9925.)
+(History: Added by Stats. 2022, Ch. 67, Sec. 43.   (SB 191)   Effective June 30, 2022.)
 -------------------------------------------
 
 9924.
@@ -12559,14 +12655,14 @@ Eligible activities for the program and grant funds shall include, but are not l
 
 (k) Activities undertaken pursuant to subdivision (d) of Section 9923.
 
-(History: Added by Stats. 2022, Ch. 67, Sec. 43.   (SB 191)   Effective June 30, 2022.   Repealed as of July 1, 2027, pursuant to Section 9925.)
+(History: Added by Stats. 2022, Ch. 67, Sec. 43.   (SB 191)   Effective June 30, 2022.)
 -------------------------------------------
 
 9925.
 
-This article shall remain in effect only until July 1, 2027, and as of that date is repealed.
+Notwithstanding any other provision of this article, the department shall implement and administer this article only to the extent that funding is appropriated by the Legislature for those purposes.
 
-(History: Added by Stats. 2022, Ch. 67, Sec. 43.   (SB 191)   Effective June 30, 2022.   Repealed as of July 1, 2027, by its own provisions.   Note: Repeal affects Article 7, commencing with Section 9920.)
+(History: Repealed and added by Stats. 2026, Ch. 385, Sec. 4.   (AB 2157)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -14885,6 +14981,24 @@ The board shall assist the Governor in the following:
 (History: Amended by Stats. 2026, Ch. 83, Sec. 22.   (SB 171)   Effective July 13, 2026.   See conditional termination clause in Section 14007.)
 -------------------------------------------
 
+14013.5.
+
+(a) For purposes of this section, “bona fide labor-management cooperation committee” means an entity established pursuant to the federal Labor Management Cooperation Act of 1978 (29 U.S.C. Sec. 175a), collective bargaining agreement, or memorandum of understanding that is jointly established and administered by one or more employers and one or more labor organizations for the purpose of improving labor-management relations, workforce training, job security, organizational effectiveness, enhancing economic development, and involving workers in decisions
+ affecting their jobs.
+
+(b) The California Workforce Development Board shall, when awarding grants for a high road training partnership program or any successor program, provide a scoring preference to an applicant that meets either of the following criteria:
+
+(1) The applicant is a bona fide labor-management cooperation committee.
+
+(2) The applicant is an entity applying on behalf of, or in partnership with, a bona fide labor-management cooperation committee and submits written authorization from that committee as part of its application.
+
+(c) The board shall determine the amount of the scoring preference provided pursuant to subdivision (b) and shall incorporate that preference into program guidelines and grant solicitations.
+
+(d) This section does not require the board to award a grant to an applicant solely on the basis of the preference described in subdivision (b).
+
+(History: Added by Stats. 2026, Ch. 632, Sec. 1.   (AB 2634)   Effective January 1, 2027.)
+-------------------------------------------
+
 14014.
 
 (a) Consistent with the intent of paragraph (3) of subdivision (b) of Section 14000, the California Workforce Development Board shall collect and report program and outcome data for its high road workforce programs.
@@ -14966,34 +15080,36 @@ Members of the board may receive up to one hundred dollars ($100) for each day�
 
 (a) To ensure that job training services investments are linked to regional labor market demand and provide opportunities for upward mobility, the board and the Employment Development Department shall work collaboratively to measure and report on training-related job placement outcomes for individuals receiving job training services provided through the workforce system, including all job training services funded by Title I of the federal Workforce Innovation and Opportunity Act (Pub. L. 113-128) and through grants administered by the board, regardless of the source of the moneys.
 
-(b) For purposes of measuring training-related job placement outcomes, gathering data to report, and otherwise fulfilling subdivision (a), the board and the
- Employment Development Department shall work collaboratively to create a plan to use the existing unemployment insurance tax data collection infrastructure used to secure quarterly wage data from employers, to match relevant employee occupational data, employee place of employment data, and employee hours worked data, to persons who enroll in job training services. The plan shall include timelines, budget, funding constraints, and an outline of any additional recommended or necessary statutory changes to collect relevant data. The plan shall also outline the means for all of the following:
+(b) For purposes of measuring training-related job placement outcomes, gathering data to report, and
+ otherwise fulfilling subdivision (a), the board and the Employment Development
+ Department shall work collaboratively to create a plan to use the existing unemployment insurance tax data collection infrastructure used to secure quarterly wage data from employers, to match relevant employee occupational data, employee place of employment data, and employee hours worked data, to persons who enroll in job training services. The plan shall include timelines, budget, funding constraints, and an outline of any additional recommended or necessary statutory changes to collect relevant data. The plan shall also outline the means for all of the following:
 
-(1) Requiring local workforce development boards and grantees of board-administered grants to collect and report industry and occupation-specific data for all persons who enroll in job training services, including through the use of case management and performance reporting systems deployed for state and federal data collection and reporting.
+(1) Requiring local workforce development boards and grantees of board-administered grants to collect and report industry and occupation-specific data for all persons who enroll in job training services, including through the use of case management and performance
+ reporting systems deployed for state and federal data collection and reporting.
 
 (2) Developing and implementing a method to measure the second- and fourth-quarter prior earnings of a person, who is enrolled in a job training service, for purposes of measuring the person’s increase in earnings following their participation in and exit from a program.
 
 (3) Developing and implementing a means to measure wage and employment outcomes for a person following that person’s participation in a job training service during the second, fourth, eighth, and twelfth quarters following participation in and exit from a program for purposes of measuring the person’s increase in earnings over time.
 
-(4) Calculating, by region, industry, occupation, and job training service provider, the wages, wage gains, employment rates, and training-related job placement rates at the second, fourth, eighth, and twelfth quarters
- following a person’s participation in and exit from a program.
+(4) Calculating, by region, industry,
+ occupation, and job training service provider, the wages, wage gains, employment rates, and training-related job placement rates at the second, fourth, eighth, and twelfth quarters following a person’s participation in and exit from a program.
 
 (5) Calculating, by region, industry, occupation, and job training service provider, the rate of persons who participated in a job training service and who became employed at a wage at or above a living wage for the region. This calculation shall take into account the cost of living in the regional labor market where the person works or lives. The employment rate calculation shall be calculated at the second, fourth, eighth, and twelfth quarters following a person’s participation in and exit from a program.
 
-(6) Calculating program completion, credential attainment, and measurable skills gains rates by job training service provider, industry, occupation, and region.
+(6) Calculating program
+ completion, credential attainment, and measurable skills gains rates by job training service provider, industry, occupation, and region.
 
-(7) Determining, by region, industry, occupation, and job training service provider,
- whether participation in a job training service, completion of a job training service, credential attainment, and measurable skills gains have an empirically verifiable impact on assisting persons in achieving employment, training-related job placement, wages, and wage gain that places those persons at or above a living wage for the region. This determination shall take into account the cost of living in the regional labor market where the person works or lives.
+(7) Determining, by region, industry, occupation, and job training service provider, whether participation in a job training service, completion of a job training service, credential attainment, and measurable skills gains have an empirically verifiable impact on assisting persons in achieving employment, training-related job placement, wages, and wage gain that places those persons at or above a living wage for the region. This determination shall take into account the cost of living in the regional labor market where the person works or lives.
 
-(8) Developing and implementing a means of working with the local workforce development boards to notify, prior to their enrollment in a job training service, a person seeking to enroll in those services of the board’s and Employment Development Department’s findings on the efficacy of those services, particularly with respect to the likelihood of training related job placement, the likelihood of job placement at or above a regional living wage, and the likelihood of wage gains at the
- second, fourth, eighth, and twelfth quarters following a person’s participation in and exit from a program. Those findings shall be disaggregated by region, job training services provider, industry, and occupation.
+(8) Developing and implementing a means of working with the local workforce development boards to notify,
+ prior to their enrollment in a job training service, a person seeking to enroll in those services of the board’s and Employment Development Department’s findings on the efficacy of those services, particularly with respect to the likelihood of training-related job placement, the likelihood of job placement at or above a regional living wage, and the likelihood of wage gains at the second, fourth, eighth, and twelfth quarters following a person’s participation in and exit from a program. Those findings shall be disaggregated by region, job training services provider, industry, and occupation.
 
 (9) The board and the Employment Development Department shall, in compliance with Section 9795 of the Government Code, submit the plan to the Legislature no later than January 1, 2024.
 
-(c) (1) Upon appropriation by the Legislature, the Employment Development Department and the board shall implement the plan developed pursuant to subdivision (b) to meet the reporting requirements of this chapter. Two years after the appropriation, the Employment Development Department and the board shall summarize and provide to the Legislature an initial report on the status of the implementation plan and the initial findings using the available data in alignment
- with subdivision (b).
+(c) (1) Upon appropriation by the Legislature, the Employment Development Department and the board shall implement the plan developed pursuant to subdivision (b) to meet the reporting requirements of this chapter. Two years after the appropriation, the Employment Development Department and the board shall summarize and provide to the Legislature an initial report on the status of the implementation plan and the initial findings using the available data in alignment with subdivision (b).
 
-(2) The report and findings required by paragraph (1) shall be provided to the Senate Committee on Business, Professions and Economic Development, Assembly Committee on Business and Professions, Senate Committee on Education, Assembly Committee on Education, Senate Committee on Labor, Public Employment and Retirement, and Assembly Committee on Labor and Employment. The report shall not include any personally identifiable information.
+(2) The report and findings required by paragraph (1) shall be provided to the Senate Committee on Business, Professions and Economic Development, Assembly Committee on Business and Professions, Senate Committee on Education, Assembly Committee on Education, Senate Committee on Labor, Public Employment and Retirement,
+ and Assembly Committee on Labor and Employment. The report shall not include any personally identifiable information.
 
 (3) Following the initial report in paragraph (1), the board and Employment Development Department shall annually update and include their findings in the report required to be submitted to the Legislature by subdivision (c) of Section 14211.
 
@@ -15006,13 +15122,74 @@ Members of the board may receive up to one hundred dollars ($100) for each day�
 
 (2) “Local workforce development board” means a local workforce development board formed pursuant to Article 1 (commencing with Section 14200) of Chapter 4.
 
-(3) “Participation in a job training service” shall mean participation in, but not necessarily completion of, the service.
+(3) “Participation in a job training service” shall
+ mean participation in, but not necessarily completion of, the service.
 
 (4) “Program” means a program under Title I of the federal Workforce Innovation and Opportunity Act or a grant program administered by the California Workforce Development Board.
 
 (5) “Training-related job placement” means employment in an occupation or occupations directly related to the occupation or occupations for which the job training curricula is designed.
 
-(History: Added by Stats. 2022, Ch. 815, Sec. 2.   (SB 755)   Effective January 1, 2023.   See conditional termination clause in Section 14007.)
+(e) This section shall remain in effect only until July 1, 2028, and as of that date is repealed.
+
+(History: Amended by Stats. 2026, Ch. 519, Sec. 5.   (AB 1534)   Effective January 1, 2027.   Repealed as of July 1, 2028, by its own provisions.   See conditional termination clause in Section 14007.    See later operative version added by Sec. 6 of Stats. 2026, Ch. 519.)
+-------------------------------------------
+
+14017.1.
+
+(a) To ensure that job training services investments are linked to regional labor market demand and provide opportunities for upward mobility, the board and the Employment Development Department shall work collaboratively to measure and report on training-related job placement outcomes for individuals receiving job training services provided through the workforce system, including all job training services funded by Title I of the federal Workforce Innovation and Opportunity Act (Pub. L. 113-128) and through grants administered by the board, regardless of the source of the moneys.
+
+(b) For purposes of measuring training-related job placement outcomes, gathering data to report,
+ and otherwise fulfilling subdivision (a), the board and the Employment Development
+ Department shall work collaboratively to create a plan to use the existing unemployment insurance tax data collection infrastructure used to secure quarterly wage data from employers, to match relevant employee occupational data, employee place of employment data, and employee hours worked data, to persons who enroll in job training services. The plan shall include timelines, budget, funding constraints, and an outline of any additional recommended or necessary statutory changes to collect relevant data. The plan shall also outline the means for all of the following:
+
+(1) Requiring local workforce development boards and grantees of board-administered grants to collect and report industry and occupation-specific data for all persons who enroll in job training services, including through the use of case management and performance
+ reporting systems deployed for state and federal data collection and reporting.
+
+(2) Developing and implementing a method to measure the second- and fourth-quarter prior earnings of a person, who is enrolled in a job training service, for purposes of measuring the person’s increase in earnings following their participation in and exit from a program.
+
+(3) Developing and implementing a means to measure wage and employment outcomes for a person following that person’s participation in a job training service during the second, fourth, eighth, and twelfth quarters following participation in and exit from a program for purposes of measuring the person’s increase in earnings over time.
+
+(4) Calculating, by region, industry,
+ occupation, and job training service provider, the wages, wage gains, employment rates, and training-related job placement rates at the second, fourth, eighth, and twelfth quarters following a person’s participation in and exit from a program.
+
+(5) Calculating, by region, industry, occupation, and job training service provider, the rate of persons who participated in a job training service and who became employed at a wage at or above a living wage for the region. This calculation shall take into account the cost of living in the regional labor market where the person works or lives. The employment rate calculation shall be calculated at the second, fourth, eighth, and twelfth quarters following a person’s participation in and exit from a program.
+
+(6) Calculating program
+ completion, credential attainment, and measurable skills gains rates by job training service provider, industry, occupation, and region.
+
+(7) Determining, by region, industry, occupation, and job training service provider, whether participation in a job training service, completion of a job training service, credential attainment, and measurable skills gains have an empirically verifiable impact on assisting persons in achieving employment, training-related job placement, wages, and wage gains that places those persons at or above a living wage for the region. This determination shall take into account the cost of living in the regional labor market where the person works or lives.
+
+(8) Developing and implementing a means of working with the local workforce development boards to
+ notify, prior to their enrollment in a job training service, a person seeking to enroll in those services of the board’s and Employment Development Department’s findings on the efficacy of those services, particularly with respect to the likelihood of training-related job placement, the likelihood of job placement at or above a regional living wage, and the likelihood of wage gains at the second, fourth, eighth, and twelfth quarters following a person’s participation in and exit from a program. Those findings shall be disaggregated by region, job training services provider, industry, and occupation.
+
+(9) The board and the Employment Development Department shall, in compliance with Section 9795 of the Government Code, submit the plan to the Legislature no later than January 1, 2024.
+
+(c) (1) Upon appropriation by the Legislature, the Employment Development Department and the board shall implement the plan developed pursuant to subdivision (b) to meet the reporting requirements of this chapter. Two years after the appropriation, the Employment Development Department and the board shall summarize and provide to the Legislature an initial report on the status of the implementation plan and the initial findings using the available data in alignment with subdivision (b).
+
+(2) The report and findings required by paragraph (1) shall be provided to the Senate Committee on Business, Professions and Economic Development, Assembly Committee on Business and Professions, Senate Committee on Education, Assembly Committee on Education, Senate Committee on Labor, Public Employment and Retirement, and
+ Assembly Committee on Labor and Employment. The report shall not include any personally identifiable information.
+
+(3) Following the initial report in paragraph (1), the board and Employment Development Department shall annually update and include their findings in the report required to be submitted to the Legislature by subdivision (b) of Section 14211.
+
+(4) If any portion of the reporting requirements of this section cannot be implemented absent further statutory change, the
+ remaining requirements shall continue to be in effect.
+
+(d) For purposes of this section, both of the following definitions shall apply:
+
+(1) “Job training services” has the same meaning as “training services,” as that term is defined in Section 3174(c)(3)(D) of Title 29 of the United States Code and the corresponding sections of the Code of Federal Regulations, and as that term is expanded on in paragraph (2) of subdivision (a) of Section 14211.
+
+(2) “Local workforce development board” means a local workforce development board formed pursuant to Article 1 (commencing with Section 14200) of Chapter 4.
+
+(3) “Participation in a job training service” shall
+ mean participation in, but not necessarily completion of, the service.
+
+(4) “Program” means a program under Title I of the federal Workforce Innovation and Opportunity Act or a grant program administered by the California Workforce Development Board.
+
+(5) “Training-related job placement” means employment in an occupation or occupations directly related to the occupation or occupations for which the job training curricula is designed.
+
+(e) This section shall become operative on July 1, 2028.
+
+(History: Repealed (in Sec. 5) and added by Stats. 2026, Ch. 519, Sec. 8.   (AB 1534)   Effective January 1, 2027.   Operative July 1, 2028, by its own provisions.   See conditional termination clause in Section 14007.)
 -------------------------------------------
 
 14017.2.
@@ -15774,13 +15951,13 @@ It is the intent of the Legislature that if appointing members to any standing c
 
 (a) (1) Beginning program year 2012, an amount equal to at least 25 percent of funds available under Title I of the federal Workforce Innovation and Opportunity Act of 2014 (Public Law 113-128) provided to local workforce investment boards for adults and dislocated workers shall be spent on workforce training programs. This minimum may be met either by spending 25 percent of those base formula funds on training or by combining a portion of those base formula funds with leveraged funds as specified in subdivision (b).
 
-(2) Beginning program year 2016, an amount equal to at least 30 percent of funds available under Title I of the federal Workforce Innovation and
- Opportunity Act of 2014 (Public Law 113-128) provided to local workforce development boards for adults and dislocated workers shall be spent on workforce training programs. This minimum may be met either by spending 30 percent of those base formula funds on training or by combining a portion of those base formula funds with leveraged funds as specified in subdivision (b).
+(2) Beginning program year 2016 through program year 2027, an amount equal to at least 30 percent of funds available under Title I of the federal
+ Workforce Innovation and Opportunity Act of 2014 (Public Law 113-128) provided to local workforce development boards for adults and dislocated workers shall be spent on workforce training programs. This minimum may be met either by spending 30 percent of those base formula funds on training or by combining a portion of those base formula funds with leveraged funds as specified in subdivision (b).
 
 (3) Except as provided in subdivision (b), expenditures that shall count toward the minimum percentage of funds shall include only training services as defined in Section 3174(c)(3)(D) of Title 29 of the United States Code and the corresponding sections of the Code of Federal Regulations, including all of the following:
 
-(A) Occupational skills training, including training for nontraditional
- employment.
+(A) Occupational skills training, including training for
+ nontraditional employment.
 
 (B) On-the-job training.
 
@@ -15794,7 +15971,8 @@ It is the intent of the Legislature that if appointing members to any standing c
 
 (G) Incumbent worker training in accordance with Section 3174(d)(4) of Title 29 of the United States Code.
 
-(H) Transitional jobs in accordance with Section 3174(d)(5) of Title 29 of the United States Code.
+(H) Transitional jobs in accordance with Section 3174(d)(5) of Title
+ 29 of the United States Code.
 
 (I) Job readiness training provided in combination with any of the services described in subparagraphs (A) to (H), inclusive.
 
@@ -15802,13 +15980,13 @@ It is the intent of the Legislature that if appointing members to any standing c
 
 (K) Customized training conducted with a commitment by an employer or group of employers to employ an individual upon successful completion of the training.
 
-(b) (1) Local workforce development boards may receive a credit of up to 10 percent of their adult and dislocated worker formula fund base allocations for public education and training funds and private resources from industry
- and from joint labor-management trusts that are leveraged by a local workforce development board for expenditure on training and supportive services. This credit may be applied toward the minimum training requirements in paragraphs (1) and (2) of subdivision (a).
+(b) (1) Local workforce development boards may receive a credit of up to 10 percent of their adult and dislocated worker formula fund base allocations for public education and training funds
+ and private resources from industry and from joint labor-management trusts that are leveraged by a local workforce development board for expenditure on training and supportive
+ services. This credit may be applied toward the minimum training requirements in paragraphs (1) and (2) of subdivision (a).
 
 (A) Leveraged funds that may be applied toward the credit allowed by this subdivision shall only include the following:
 
-(i) Federal Pell Grants established under Title IV of the federal Higher
- Education Act of 1965 (20 U.S.C. Sec. 1070 et seq.).
+(i) Federal Pell Grants established under Title IV of the federal Higher Education Act of 1965 (20 U.S.C. Sec. 1070 et seq.).
 
 (ii) Programs authorized by the federal Workforce Innovation and Opportunity Act of 2014 (Public Law 113-128).
 
@@ -15816,42 +15994,44 @@ It is the intent of the Legislature that if appointing members to any standing c
 
 (iv) Department of Labor National Emergency Grants.
 
-(v) Match funds from employers, industry, and industry associations.
+(v) Match funds from employers, industry, and industry
+ associations.
 
 (vi) Match funds from joint labor-management trusts.
 
 (vii) Employment training panel grants.
 
-(viii) Supportive services as defined by the federal Workforce Innovation
- and Opportunity Act of 2014 (Public Law 113-128) and the corresponding sections of the Code of Federal Regulations, but only for those individuals enrolled in training services
- for occupations in demand by industry, as defined in Section 3174(c)(3)(D) of Title 29 of the United States Code and the corresponding sections of the Code of Federal Regulations. Supportive services may include, but are not limited to, the costs of trainees’ or students’ books, safety and lab equipment, tools and any payment of costs permitted under the rules of the federal Workforce Innovation and Opportunity Act of 2014 and corresponding regulations pertaining to supportive services expenditures, including the rule that these supportive services costs are necessary for the individual to participate in training.
+(viii) Supportive services as defined by the federal Workforce Innovation and Opportunity Act of 2014 (Public Law 113-128) and the corresponding sections of the Code of Federal Regulations, but only for those individuals enrolled in training services for occupations in demand by industry, as defined in Section 3174(c)(3)(D) of Title 29 of the United States Code and the corresponding sections of the Code of Federal Regulations. Supportive services may include, but are not limited to, the costs of trainees’ or students’ books, safety and lab equipment, tools and any payment of costs permitted under the
+ rules of the federal Workforce Innovation and Opportunity Act of 2014 and corresponding regulations pertaining to supportive services expenditures, including the rule that these supportive services costs are necessary for the individual to participate in training.
 
-(ix) Temporary Assistance for Needy Families (TANF) funds spent on supportive services as defined by the federal Workforce Innovation and
- Opportunity Act of 2014 (Public Law 113-128) and the corresponding sections of the Code of Federal Regulations, for TANF enrolled individuals coenrolled in and receiving training services for occupations in demand by industry through the federal Workforce Innovation and Opportunity Act of 2014. Supportive services may include, but are not limited to, the costs of trainees’ or students’ books, safety and lab equipment, tools and any payment of costs permitted under the rules of the federal Workforce Innovation and Opportunity Act of 2014 and corresponding regulations pertaining to supportive services expenditures, including the rule that these supportive services costs are necessary for the individual to participate in training.
+(ix) Temporary Assistance for Needy Families (TANF) funds spent on supportive services as defined by the federal Workforce Innovation and Opportunity Act of 2014 (Public Law 113-128) and the corresponding sections of the Code of Federal Regulations, for TANF enrolled individuals coenrolled in and receiving training services for occupations in demand by industry through the federal Workforce Innovation and Opportunity Act of 2014. Supportive services may include, but are not limited to, the costs of trainees’ or students’ books, safety and lab equipment, tools and any payment
+ of costs permitted under the rules of the federal Workforce Innovation and Opportunity Act of 2014 and corresponding regulations pertaining to supportive services expenditures, including the rule that these supportive services costs are necessary for the individual to participate in training.
 
 (x) Temporary Assistance for Needy Families (TANF) funds spent on transitional and subsidized employment for TANF enrolled individuals coenrolled in and receiving training services through the federal Workforce Innovation and Opportunity Act of 2014.
 
-(xi) Any other local, state, or federal funds spent on training or supportive services for individuals enrolled in training, provided the individuals receiving the training are enrolled in the federal Workforce Innovation and Opportunity Act of 2014 for performance reporting and tracking purposes.
+(xi) Any other local, state, or federal funds spent on training or supportive services for individuals enrolled in training, provided the individuals receiving the training are enrolled in the federal Workforce Innovation and Opportunity Act of 2014
+ for performance reporting and tracking purposes.
 
-(xii) With the approval of the state board, any other public or private funds source not identified in this subparagraph that is used to provide training or supportive services for individuals who are also enrolled in training provided the individuals receiving the relevant services are enrolled in the federal Workforce Innovation and Opportunity Act of 2014 for performance reporting and tracking purposes.
+(xii) With the approval of the state board, any other public or private funds source not identified in this subparagraph that is used to provide training or supportive services for individuals who are
+ also enrolled in training provided the individuals receiving the relevant services are enrolled in the federal Workforce Innovation and Opportunity Act of 2014 for performance reporting and tracking purposes.
 
-(B) Credit for leveraged funds shall only be given if the local workforce development board keeps records of all training and supportive services expenditures it chooses to apply to the credit. Training and supportive services expenditures may only be applied to the credit if the relevant training costs can be independently verified by the Employment
- Development Department and, without exception, training participants must be coenrolled in the federal Workforce Innovation and Opportunity Act of 2014 performance monitoring system.
+(B) Credit for leveraged funds shall only be given if the local workforce development board keeps records of all training and supportive services expenditures it chooses to apply to the credit. Training and supportive services expenditures may only be applied to the credit if the relevant training costs can be independently verified by the Employment Development Department and, without exception, training participants must be coenrolled in the federal Workforce Innovation and Opportunity Act of 2014 performance monitoring system.
 
-(2) The use of leveraged funds to partially meet the training requirements specified in paragraphs (1) and (2) of subdivision (a) is the prerogative of a local workforce development board. A local workforce development board shall annually provide data to the Employment Development Department on the amount of leveraged funds used to partially meet the requirements of subdivision (a). This data shall disaggregate and report separately, the amount spent on both training and supportive services. Costs arising from the recordkeeping required to demonstrate compliance with the leveraging requirements
- of this subdivision are the responsibility of the local board.
+(2) The use of leveraged
+ funds to partially meet the training requirements specified in paragraphs (1) and (2) of subdivision (a) is the prerogative of a local workforce development board. A local workforce development board shall annually provide data to the Employment Development Department on the amount of leveraged funds used to partially meet the requirements of subdivision (a). This data shall disaggregate and report separately, the amount spent on both training and supportive services. Costs arising from the recordkeeping required to demonstrate compliance with the leveraging requirements of this subdivision are the responsibility of the local board.
 
-(c) (1) At the end of each program year, the Employment Development Department shall calculate for each local workforce development board whether the local workforce development board met the expenditure requirements of this section.
+(c) (1) At the end of each program year, the Employment Development Department shall calculate for each local workforce development board whether the local workforce development board met
+ the expenditure requirements of this section.
 
-(2) The Employment Development Department shall provide to each local workforce development board its individual calculations with respect to the expenditure requirements of this section.
+(2) The Employment Development Department shall provide to each local workforce development board its individual
+ calculations with respect to the expenditure requirements of this section.
 
-(3) The Employment Development Department shall report annually to the Governor, the Legislature, and the California
- Workforce Development Board, on or before November 30, regarding the training and supportive services expenditures made by local workforce development boards pursuant to the expenditure requirements of this section.
+(3) The Employment Development Department shall report annually to the Governor, the Legislature, and the California Workforce Development Board, on or before November 30, regarding the training and supportive services expenditures made by local workforce development boards pursuant to the expenditure requirements of this section.
 
-(4) Consistent with the definitions and regulations of the federal Workforce Innovation and Opportunity Act of 2014, the Employment Development Department shall specify which expenditures qualify as training and supportive services expenditures. The annual report shall specify the total amount of federal funding provided to the state and to each of the local workforce development areas for the adult and dislocated persons programs and the amount of these federal Workforce Innovation and Opportunity Act of 2014 funds expended for training services.
+(4) Consistent with the definitions and regulations of the federal Workforce Innovation and Opportunity Act of 2014, the Employment Development Department shall specify which expenditures qualify as training and supportive services expenditures. The annual report shall specify the total amount of federal funding provided to the state and to each of the local workforce
+ development areas for the adult and dislocated persons programs and the amount of these federal Workforce Innovation and Opportunity Act of 2014 funds expended for training services.
 
-(5) Consistent with calculations required by paragraph (1), the report shall also include, for each local workforce
- development area, the total amount of leverage funds utilized as training expenditure allowances authorized by subdivision (b) to meet the expenditure requirements of this section. The report shall specify the share of leverage funds that were expended on both training and supportive services for each Local Workforce Development Area.
+(5) Consistent with calculations required by paragraph (1), the report shall also include, for each local workforce development area, the total amount of leverage funds utilized as training expenditure allowances authorized by subdivision (b) to meet the expenditure requirements of this section. The report shall specify the share of leverage funds that were expended on both training and supportive services for each Local Workforce Development Area.
 
 (6) A report submitted pursuant to this section shall comply with Section 9795 of the Government Code.
 
@@ -15859,7 +16039,69 @@ It is the intent of the Legislature that if appointing members to any standing c
 
 (e) For the purpose of this section, “program year” has the same meaning as provided in Section 667.100 of Title 20 of the Code of Federal Regulations.
 
-(History: Amended by Stats. 2017, Ch. 324, Sec. 2.   (AB 1149)   Effective January 1, 2018.   See conditional termination clause in Section 14007.)
+(f) This section shall remain in effect only until July 1, 2028, and as of that date is
+ repealed.
+
+(History: Amended by Stats. 2026, Ch. 519, Sec. 7.   (AB 1534)   Effective January 1, 2027.   Repealed as of July 1, 2028, by its own provisions.   See conditional termination clause in Section 14007.    See later operative version added by Sec. 8 of Stats. 2026, Ch. 519.)
+-------------------------------------------
+
+14211.
+
+(a) (1) Beginning program year 2028, local workforce development boards shall ensure that at least 50 percent of participants enrolled in the adult and dislocated worker programs funded under Title I of the federal Workforce Innovation and Opportunity Act of 2014 (Public Law 113-128) receive workforce training services.
+
+(2) Training services that count toward the participant training requirement set forth in paragraph (1) shall include only the following, as defined in Section 3174(c)(3)(D) of Title 29 of the United States Code and the corresponding sections of the Code of Federal Regulations:
+
+(A) Occupational skills training, including training for nontraditional employment.
+
+(B) On-the-job training.
+
+(C) Programs that combine workplace training with related instruction, which may include cooperative education programs.
+
+(D) Training programs operated by the private sector.
+
+(E) Skills upgrading and retraining.
+
+(F) Entrepreneurial training.
+
+(G) Incumbent worker training in accordance with Section 3174(d)(4) of Title 29 of the United States Code.
+
+(H) Job readiness
+ training provided in combination with any of the services described in subparagraphs (A) to (G), inclusive.
+
+(I) Adult education and literacy activities provided in combination with services described in any of subparagraphs (A) to (G), inclusive.
+
+(J) Customized training conducted with a commitment by an employer or group of employers to employ an individual upon successful completion of the training.
+
+(K) Other leveraged training programs that are not part of Title I of the federal Workforce Innovation and Opportunity Act of 2014.
+
+(b) (1) At the end of each program year, the Employment Development Department shall calculate for each local
+ workforce development board whether the local workforce development board met the participant training requirement of this section.
+
+(2) The Employment Development Department shall provide to each local workforce development board its individual calculations with respect to the participant training requirement of this section. The Employment Development Department shall also provide to each local workforce development board its individual calculations of the percentage of funds spent on training services.
+
+(3) (A) The Employment Development Department shall report annually to the Governor, the Legislature, and the California Workforce Development Board, on or before November 30, regarding the number of participants enrolled in adult and dislocated
+ worker programs and the percentage of enrolled participants receiving training services.
+
+(B) (i) The Employment Development Department shall separately report, on an annual basis, to the Governor, the Legislature, and the California Workforce Development Board, on or before November 30, the training expenditures and supportive service expenditures made by local workforce development boards for each subgrant agreement for which the two-year availability period of funds has ended. The Employment Development Department may explain the differences between the reporting periods and measures used in this report and in the report required pursuant to subparagraph (A).
+
+(ii) (I) The Employment Development Department shall specify the
+ expenditures that qualify as training and supportive services expenditures, consistent with the definitions and regulations of the federal Workforce Innovation and Opportunity Act of 2014, except as provided in subclause (II).
+
+(II) Notwithstanding subclause (I), training expenditures reported pursuant to this subparagraph shall also include expenditures for transitional jobs in accordance with Section 3174(d)(5) of Title 29 of the United States Code.
+
+(iii) The annual expenditure report required pursuant to this subparagraph shall specify the total amount of federal funding provided to the state and to each of the local workforce development areas for the adult and dislocated persons programs and the amount of federal Workforce Innovation and Opportunity Act of 2014 funds expended
+ for training services. The report shall also include, for each local workforce development area, the total amount of leverage funds used and shall specify the share of leverage funds that were expended on both training and supportive services for each local workforce development area. Leverage funds shall be reported separately from the expenditure of funds provided under Title I of the federal Workforce Innovation and Opportunity Act of 2014. If a local workforce development area does not report leverage funds, the report shall indicate that instead of reporting an amount of zero.
+
+(4) A report submitted pursuant to this section shall be submitted in compliance with Section 9795 of the Government Code.
+
+(c) A local workforce development area
+ that does not meet the requirements of subdivision (a) shall submit a corrective action plan to the Employment Development Department that provides reasons for not meeting the participant training requirement and describes actions taken to address the identified participant training deficiencies. A local workforce development area shall provide a corrective action plan to the Employment Development Department pursuant to this section within 90 days of receiving the calculations described in paragraph (1) of subdivision (b).
+
+(d) For the purpose of this section, “program year” has the same meaning as provided in Section 667.100 of Title 20 of the Code of Federal Regulations.
+
+(e) This section shall become operative on July 1, 2028.
+
+(History: Repealed (in Sec. 7) and added by Stats. 2026, Ch. 519, Sec. 8.   (AB 1534)   Effective January 1, 2027.   Operative July 1, 2028, by its own provisions.   See conditional termination clause in Section 14007.)
 -------------------------------------------
 
 
