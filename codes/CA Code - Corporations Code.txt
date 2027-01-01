@@ -5,7 +5,7 @@
 
 Source: Official California Legislative Information
         https://downloads.leginfo.legislature.ca.gov/
-Last Updated by State of California: September 26, 2026
+Last Updated by State of California: December 04, 2026
 
 
 ======================================================================
@@ -108,6 +108,43 @@ The masculine gender includes the feminine and neuter.
 “Spouse” includes “registered domestic partner,” as required by Section 297.5 of the Family Code.
 
 (History: Added by Stats. 2016, Ch. 50, Sec. 19.   (SB 1005)   Effective January 1, 2017.)
+-------------------------------------------
+
+12.4.
+
+(a) (1) Any provision that prohibits discrimination on the basis of sex, discrimination on the basis of gender, or similar discrimination shall also be interpreted as prohibiting sex discrimination, as defined in this section.
+
+(2) In case of a conflict between the provisions of this section and other provisions of this code that set forth the scope of sex discrimination, gender discrimination, or similar discrimination, the provisions
+ that would result in greater protections of individuals based on sex, gender, or similar discrimination shall prevail.
+
+(3) This section shall not be construed to impair or diminish any other civil rights protection that is broader in scope.
+
+(b) For purposes of this section, the following definitions shall apply:
+
+(1) “Discrimination” includes, but is not limited to, harassment.
+
+(2) “Pregnancy or related medical conditions” includes, but is not limited to, childbirth, abortion, lactation, miscarriage, fertility, and contraception.
+
+(3) “Sex discrimination” includes, but is not limited to,
+ discrimination based on any of the following actual or perceived characteristics or actions:
+
+(A) Assigned sex or gender category, including female, male, or nonbinary.
+
+(B) Degree of conformity to sex or gender stereotypes.
+
+(C) Gender, including gender identity, gender expression, and access to, and use of, gender affirming care and other related health care.
+
+(D) Pregnancy or related medical conditions.
+
+(E) Decisionmaking, access to care, or potential or actual use of a drug, device, product, or service relating to pregnancy or related medical conditions.
+
+(F) Sexual orientation.
+
+(G) Variations in sex characteristics, including intersex traits or differences in sex development.
+
+(c) This section reflects the existing protections of Sections 1, 1.1, 7, and 8 of Article I of the California Constitution recognizing the individual rights to pursue and obtain safety, happiness, and privacy, ensuring equal protection of the laws, protecting the ability to enter or pursue a business, profession, vocation, or employment, and protecting an individual’s reproductive freedom. This section shall be liberally construed to effectuate the purposes of these constitutional protections.
+
+(History: Added by Stats. 2026, Ch. 952, Sec. 7.   (AB 2563)   Effective January 1, 2027.)
 -------------------------------------------
 
 13.
@@ -21554,13 +21591,20 @@ The Legislature finds and declares that the formation of employee-owned business
 
 14300.
 
-(a) Any corporation organized for or engaged in the business of selling, distributing, supplying, or delivering water for irrigation purposes may provide, and any corporation organized for or engaged in the business of selling, distributing, supplying, or delivering water for domestic use shall provide, in its articles or bylaws that water shall be sold, distributed, supplied, or delivered only to owners of its shares and that the shares shall be appurtenant to certain lands when the same are described in the certificate issued therefor; and when the certificate is so issued and a certified copy of the articles or bylaws recorded in the office of the county recorder in the county where the lands are situated the shares of stock shall become
- appurtenant to the lands and shall only be transferred therewith, except after sale or forfeiture for delinquent assessments thereon as provided in Section 14303. Notwithstanding this provision in its articles or bylaws, any such corporation may sell water to the state, or any department or agency thereof, or to any school district, or to any public agency, or, to any other mutual water company or, during any emergency resulting from fire or other disaster involving danger to public health or safety, to any person at the same rates as to holders of shares of the corporations; and provided further, that any corporation may enter into a contract with a county fire protection district to furnish water to fire hydrants and for fire suppression or fire prevention purposes at a flat rate per hydrant or other connection. In the event lands to which any stock is appurtenant are owned or purchased by the state, or any department or agency thereof, or any school district, or public agency, the stock shall be canceled
- by the secretary, but shall be reissued to any person later acquiring title to the land from the state department, agency, or school district, or public agency.
+(a) A corporation organized for or engaged in the business of selling, distributing, supplying, or delivering water for irrigation purposes may provide, and a corporation organized for or engaged in the business of selling, distributing, supplying, or delivering water for domestic use shall provide, in its articles or bylaws that water shall be sold, distributed, supplied, or delivered only to owners of its shares and that the shares shall be appurtenant to certain lands when the lands are described in the certificate issued for the shares and when the certificate is so issued and a certified copy of the articles or bylaws recorded in the office of the county recorder in the county where the lands are situated the shares of stock shall become
+ appurtenant to the lands and shall only be transferred with the lands, except after sale or forfeiture for delinquent assessments as provided in Section 14303. Notwithstanding this provision in its articles or bylaws, a corporation may sell water to the state, or any department or agency of the state, or to any school district, or to any public agency, or, to any other mutual water company or, during any emergency resulting from fire or other disaster involving danger to public health or safety, to any person at the same rates as to holders of shares of the corporations; and provided further, that any corporation may enter into a contract with a county fire protection district to furnish water to fire hydrants and for fire suppression or fire prevention purposes at a flat rate per hydrant or other connection.
+ If lands to which any stock is appurtenant are owned or purchased by the state, or any department or agency of the state, or any school district, or public agency, the stock shall be canceled by the secretary, but shall be reissued to any person later acquiring title to the land from the state department, agency, or school district, or public agency.
 
-(b) A corporation described in subdivision (a) shall be known as a mutual water company.
+(b) (1) A corporation described in subdivision (a) shall not charge, issue a bill, or otherwise seek to hold tenants of shareholders responsible for the costs of water or its delivery.
 
-(History: Amended by Stats. 2011, Ch. 512, Sec. 2.   (AB 54)   Effective January 1, 2012.)
+(2) Paragraph (1) does not apply if, as provided in Section 2705 of the Public Utilities Code, the tenant is a lessee of the
+ corporation’s shares or stock, or the tenant is a lessee of land of a shareholder, and the corporation has approved the lease.
+
+(3) All notices of charges for water shall be sent to the last known address of the shareholder, or to the last known address of the tenant if applicable pursuant to paragraph (2). The notice may be provided by electronic mail if the shareholder, or tenant as applicable, has provided and verified the use of an electronic mail address to the company within the last year.
+
+(c) A corporation described in subdivision (a) shall be known as a mutual water company.
+
+(History: Amended by Stats. 2026, Ch. 1038, Sec. 1.   (SB 1417)   Effective January 1, 2027.)
 -------------------------------------------
 
 14300.5.
@@ -21624,9 +21668,62 @@ Whenever the owner of real property to which water stock by the terms of the cer
 
 14303.
 
-A corporation organized for or engaged in the business of selling, distributing, supplying, or delivering water for irrigation purposes or domestic use, and not as a public utility, may levy assessments upon its shares, whether or not fully paid, unless otherwise provided in its articles or bylaws. If any shares of the corporation that have been made appurtenant to any land as provided in this chapter, become delinquent in the payment of assessments, the right to receive water or dividends thereon may be denied, and they may be sold and transferred without those lands as if not appurtenant thereto, and the purchaser shall acquire the right to receive water as provided in the articles or bylaws of the corporation, or they may be forfeited to the corporation.
+(a) A corporation organized for or engaged in the business of selling, distributing, supplying, or delivering water for irrigation purposes or domestic use, and not as a public utility, may levy assessments upon its shares, whether or not fully paid, unless otherwise provided in its articles or bylaws. If any shares of the corporation that have been made appurtenant to any land as provided in this chapter become delinquent in the payment of assessments, the right to receive water or dividends may be denied, and they may be sold and transferred without those lands as if not appurtenant to the land, and the purchaser shall acquire the right to receive water as provided in the articles or bylaws of the corporation, or they may be forfeited to the
+ corporation.
 
-(History: Added by Stats. 1997, Ch. 598, Sec. 3.   Effective January 1, 1998.)
+(b) Before levying an assessment on its shares, a mutual water company that operates a public water system shall comply with Section 14303.5.
+
+(History: Amended by Stats. 2026, Ch. 1038, Sec. 2.   (SB 1417)   Effective January 1, 2027.)
+-------------------------------------------
+
+14303.5.
+
+A mutual water company that operates a public water system and that proposes to levy an assessment under Section 14303, or to increase the charge for water to shareholders by more than 20 percent, shall comply with this section before it seeks to collect the assessment or increase the water charge, as follows:
+
+(a) The mutual water company shall prepare a written proposal at least 45 days before a public meeting to adopt a proposal to collect an assessment or to increase the water charge that specifies the amount of the assessment or the increase of the water charge to each shareholder, explains the basis, necessity for, and use of the assessment or water charge increase.
+
+(b) The company shall convene a public meeting regarding the proposal in a city or county building in a facility that can accommodate at least 100 participants. If such a facility is not available, the company shall convene the meeting in the largest publicly accessible facility available. The selected facility shall be located in or within five miles of the company’s service area or shall serve a county government that includes the company’s service area.
+
+(c) The company shall provide or send a copy of the written proposal and notice of the public meeting, by physical or electronic
+ mail, at least 45 days before the public meeting to both of the following:
+
+(1) All eligible persons, as defined in Section 14307.
+
+(2) A general circulation newspaper, radio station, or any county maintained public notice portal or digital bulletin board serving the county in which the mutual water company operates.
+
+(d) The company shall also post a copy of the written proposal and notice of the public meeting
+ at least 45 days before the public meeting to adopt a proposal on all of the company’s internet websites or social media platforms, as applicable.
+
+(e) The notice to eligible persons who are shareholders, as required by paragraph (1) of subdivision
+ (c), shall also include the following language:
+
+“You own a share of [name of mutual water company] entitling you to vote for the company’s board of directors, which made the decision to propose this assessment or water charge increase. You also have rights pursuant to state law to participate in the meetings of the board of directors and
+ to inspect the company’s books and records pursuant to Section 1601 of the Corporations Code.”
+
+(f) The notice to eligible persons, other than shareholders, as required by paragraph (1) of subdivision (c), shall include the following language:
+
+“You or your constituents receive drinking water from [name of mutual water company], which has proposed to levy an assessment
+ on its shareholders or increase a water charge by more than 20 percent. You have a right to participate in the public meeting on this proposal and obtain copies of company documents, including all of the following:
+
+(1) Agendas and minutes of board meetings.
+
+(2) An annual budget.
+
+(3) An accounting report.
+
+(4) Any records reporting the results of a water quality test.
+
+(5) An annual report.
+
+(6) The written proposal to levy an assessment or to increase a water charge.”
+
+(g) A copy of the written proposal and the notice of the public meeting required to be given to eligible persons, as required by paragraph (1) of subdivision (c), may be provided by electronic mail if an eligible person has provided and verified the use of an electronic mail address to the company within the last year.
+
+(h) The individual votes of board members of the mutual water company on the assessment or on the increase of the water charge shall be recorded in the minutes of the board meeting at which the vote takes place.
+
+(i) The mutual water company shall not begin to collect an assessment or increase a water charge earlier than 30 days after the date of the public meeting in which the proposed assessment is adopted.
+
+(History: Added by Stats. 2026, Ch. 1038, Sec. 3.   (SB 1417)   Effective January 1, 2027.)
 -------------------------------------------
 
 14304.
@@ -21780,20 +21877,24 @@ If a shareholder of a mutual water company has not timely paid any rate, charge,
 
 (E) A copy of an annual report that has been distributed to the mutual water company’s shareholder or members.
 
-(2) Any request for records pursuant to this subdivision shall be limited to the three calendar years preceding the written request for the records.
+(F) A copy of a written proposal to levy an assessment or to increase a water charge, as provided in Section 14303.5.
+
+(2) Any request for records pursuant to this subdivision shall be limited to the three calendar years preceding the written request for the records. Notwithstanding paragraph (1), if the mutual water company provides the requested records in digital form, it shall not charge for any duplication costs or impose other fees for access to the records.
 
 (b) For the purposes of this section, “eligible person” means a person who is any of the following:
 
-(1) A stockholder or member of the mutual water company.
+(1) A shareholder or member of the mutual water company.
 
-(2) A person who is an occupant, pursuant to a lease or a rental agreement, of commercial space or a dwelling unit to which the mutual water
- company sells, distributes, supplies, or delivers drinking water.
+(2) A person who is an occupant, pursuant to a lease or a rental agreement, of commercial space or a dwelling unit to which the mutual water company sells, distributes, supplies, or delivers drinking water.
 
 (3) An elected official of a city or county who represents people who receive drinking water directly from the mutual water company on a retail basis.
 
-(4) Any other person eligible to obtain copies of the records listed in subdivision (a) under provisions of the mutual water company’s articles or bylaws.
+(4) The chief administrative officer for each city, county, and government water agency
+ in, or whose boundaries fall within five miles of, the mutual water company’s service area.
 
-(History: Added by Stats. 2013, Ch. 633, Sec. 4.   (AB 240)   Effective January 1, 2014.)
+(5) Any other person eligible to obtain copies of the records listed in subdivision (a) under provisions of the mutual water company’s articles or bylaws.
+
+(History: Amended by Stats. 2026, Ch. 1038, Sec. 4.   (SB 1417)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -33586,33 +33687,34 @@ The administration and enforcement of, and the education of the public relative 
 
 (b) The fee for filing an application for a negotiating permit under subdivision (c) of Section 25102 is fifty dollars ($50).
 
-(c) The fee for filing a notice pursuant to paragraph (5) of subdivision (h) of Section 25102, for filing a notice pursuant to paragraph (4) of subdivision (f) of Section 25102, or for filing a notice pursuant to paragraph (10) of subdivision (r) of Section
+(c) The fee for filing a notice pursuant to paragraph (5) of subdivision (h) of Section 25102, for filing a notice pursuant to paragraph (4) of subdivision (f) of Section 25102, or for filing
+ a notice pursuant to paragraph (10) of subdivision (r) of Section
  25102, in addition to the fee prescribed in those paragraphs, if applicable, shall be determined based on the value of the securities proposed to be sold in the transaction for which the notice is filed and in accordance with subdivision (g), and shall be as follows:Value of Securities
  Proposed to be SoldFiling Fee$25,000 or less$ 25$25,001 to $100,000$ 35$100,001 to $500,000$ 50$500,001 to $1,000,000$150Over $1,000,000$300(d) The fee for filing an application for designation of an issuer pursuant to subdivision (k) of Section 25100 is fifty dollars ($50).
 
-(e) The fee for filing an application for qualification of the sale of securities by notification under Section 25112 or by permit under paragraph (1) of subdivision (b) of Section 25113 (except applications for qualification by permit of the sale of any guarantee of any security, the fees for which applications are fixed in subdivision (k)) is two hundred dollars ($200) plus one-fifth of 1 percent of the aggregate value of the securities sought to be sold in this state up to a maximum aggregate fee of two thousand five hundred dollars ($2,500).
+(e) The fee for filing an application for qualification of the sale of securities by notification under Section 25112 or by permit under paragraph (1) of subdivision (b) of Section 25113 (except applications for qualification by permit of the sale of any guarantee of any security, the fees for which applications are fixed in subdivision (k)) is two hundred dollars ($200) plus one-fifth of 1 percent
+ of the aggregate value of the securities sought to be sold in this state up to a maximum aggregate fee of two thousand five hundred dollars ($2,500).
 
-The fee for filing a small company application for qualification of the
- sale of securities by permit under paragraph (2) of subdivision (b) of Section 25113 is two thousand five hundred dollars ($2,500). In the case where the costs of processing a small company application exceed the filing fee, an additional fee shall be charged, not to exceed one thousand dollars ($1,000), over and above the filing fee based on the costs of the salary or other compensation paid to persons processing the application plus overhead costs reasonably incurred in the performance of the work. In determining the costs, the commissioner may use the estimated average hourly cost for all persons processing applications for the fiscal year.
+The fee for filing a small company application for qualification of the sale of securities by permit under paragraph (2) of subdivision (b) of Section 25113 is two thousand five hundred dollars ($2,500). In the case where the costs of processing a small company application exceed the filing fee, an additional fee shall be charged, not to exceed one thousand dollars ($1,000), over and above the filing fee based on the costs of the salary or other compensation paid to persons processing the application plus overhead costs reasonably incurred in the performance of the work. In determining the costs, the commissioner may use the estimated average hourly cost for all persons processing applications for the fiscal
+ year.
 
-(f) The fee for filing an application for qualification of the sale of securities by coordination under Section 25111 or a notice of intention to sell under subdivision (t) of Section 25100 is two hundred dollars ($200) plus one-fifth of 1 percent of the aggregate value of the securities sought to be sold
- in this state up to a maximum aggregate fee of two thousand five hundred dollars ($2,500).
+(f) The fee for filing an application for qualification of the sale of securities by coordination under Section 25111 or a notice of intention to sell under subdivision (t) of Section 25100 is two hundred dollars ($200) plus one-fifth of 1 percent of the aggregate value of the securities sought to be sold in this state up to a maximum aggregate fee of two thousand five hundred dollars ($2,500).
 
 (g) For the purpose of determining the fees fixed in subdivisions (e) and (f):
 
-(1) The value of the securities shall be the price at which the company proposes to sell the securities, or the value, as alleged in the application, or the actual value, as determined by the commissioner, of the consideration (if other than money) to be received in exchange therefor, or of the securities when sold, whichever is greater.
+(1) The value of the securities shall be the price at which the company proposes to sell the securities, or the value, as alleged in the application, or the actual value, as determined by the commissioner, of the consideration (if other than
+ money) to be received in exchange therefor, or of the securities when sold, whichever is greater.
 
 (2) Interim or voting trust certificates shall have a value equal to the aggregate value of the securities to be represented by the interim or voting trust certificates.
 
-(3) The value of a warrant or right to purchase or subscribe to another security of
- the same or another issuer shall be an amount equal to the consideration to be paid for that warrant or right plus an amount equal to the consideration to be paid upon purchase of the additional securities, provided that if the latter amount is not determinable at the time of qualification, that amount shall then be the value of the additional securities as determined by the commissioner.
+(3) The value of a warrant or right to purchase or subscribe to another security of the same or another issuer shall be an amount equal to the consideration to be paid for that warrant or right plus an amount equal to the consideration to be paid upon purchase of the additional securities, provided that if the latter amount is not determinable at the time of qualification, that amount shall then be the value of the additional securities as determined by the commissioner.
 
 (4) In the case of a share dividend where the shareholders are given an option to accept either cash or additional shares of common stock, the value of the securities to be sold shall be the maximum amount of cash that would be payable in the event that all shareholders elected to accept cash.
 
 (h) The fee for filing an application for qualification of the sale of securities by permit under Section 25121 is:
 
-(1) Two hundred dollars
- ($200) in connection with any change (including any stock split or reverse stock split or stock dividend, except a stock dividend where the shareholders are given an option to accept either cash or additional shares of common stock) in the rights, preferences, privileges, or restrictions of or on outstanding securities.
+(1) Two hundred dollars ($200) in connection with any change (including any stock split or reverse stock split or stock dividend, except a stock dividend where the shareholders are given an option to accept either cash or additional shares of common stock) in the rights, preferences, privileges, or restrictions of or on
+ outstanding securities.
 
 (2) Two hundred dollars ($200) plus one-fifth of 1 percent of the value, as alleged in the application, or the actual value, as determined by the commissioner, of the consideration to be received in exchange therefor, up to a maximum aggregate fee of two thousand five hundred dollars ($2,500), in any exchange of securities by the issuer with its existing security holders exclusively, or in any exchange in connection with any merger or consolidation or purchase of corporate assets in consideration of the issuance of securities, or any entity conversion transaction.
 
@@ -33629,61 +33731,65 @@ The fee for filing a small company application for qualification of the
 
 (n) The filing fee for an amendment to an application filed after the effective date of the qualification of the sale of securities is fifty dollars ($50) plus any additional fee that would have been required to be paid with the original application for qualification of the sale of securities under this section if the matters set forth in the amendment had been included in the original application.
 
-(o) (1) The fee for filing an application for a broker-dealer certificate under Section 25211 is three hundred dollars ($300).
+(o) (1) The fee for filing an application for a broker-dealer certificate under Section 25211 is three hundred dollars
+ ($300).
 
-(2) Each broker-dealer shall pay to the
- commissioner its pro rata share of all costs and expenses, reasonably incurred in the administration of the broker-dealer program under this division, as estimated by the commissioner for the ensuing year and any deficit actually incurred or anticipated in the administration of the program in the year in which the assessment is made. The pro rata share shall be the proportion that the broker-dealer and the number of its agents in this state bears to the aggregate number of broker-dealers and agents in this state as shown by records maintained by or on behalf of the commissioner. The pro rata share may include the costs of any examinations, audit, or investigation provided for in subdivision (r).
+(2) Each broker-dealer shall pay to the commissioner its pro rata share of all costs and expenses, reasonably incurred in the administration of the broker-dealer program under this division, as estimated by the commissioner for the ensuing year and any deficit actually incurred or anticipated in the administration of the program in the year in which the assessment is made. The pro rata share shall be the proportion that the broker-dealer and the number of its agents in this state bears to the aggregate number of broker-dealers and agents in this state as shown by records maintained by or on behalf of the commissioner. The pro rata share may include the costs of any examinations, audit, or investigation provided for in subdivision (r).
 
-(3) Every broker-dealer who has secured from the commissioner a certificate shall, in order to keep the certificate in effect for an additional period, pay a minimum assessment of seventy-five dollars ($75) on or before the 31st of December in each
- year.
+(3) Every broker-dealer who has
+ secured from the commissioner a certificate shall, in order to keep the certificate in effect for an additional period, pay a minimum assessment of seventy-five dollars ($75) on or before the 31st of December in each year.
 
-(4) The commissioner may assess and levy against each broker-dealer any additional amount above the minimum assessment amount of seventy-five dollars ($75) that is reasonable and necessary to support the broker-dealer program under this division. If an additional amount is assessed, the commissioner shall notify each broker-dealer by mail of any additional amount assessed and levied against it on or before the 30th day of May in each year, and that amount shall be paid within 20 days thereafter. If payment is not made within 20 days, the commissioner shall assess and collect a penalty in addition to the assessment of 1 percent of the assessment for each month or part of a month that the payment is delayed or withheld.
+(4) The commissioner may assess and levy against each broker-dealer any additional amount above the minimum assessment amount of seventy-five dollars ($75) that is reasonable and necessary to support the broker-dealer program under this division. If an additional amount is assessed, the commissioner shall notify each broker-dealer of any additional amount assessed and levied against it on or before the 30th day of May in each year, and that amount shall be paid within 20 days thereafter. If payment is not made within 20 days, the commissioner shall assess and collect a penalty in addition to the assessment of 1 percent of
+ the assessment for each month or part of a month that the payment is delayed or withheld.
 
-(5) If a broker-dealer fails to pay any assessment on or before the 30th day of the month following the day upon which payment is due, the commissioner may by
- order summarily suspend or revoke the certificate issued to the broker-dealer. If, after that order is made, a request for hearing is filed in writing and a hearing is not held within 60 days thereafter, the order is deemed rescinded as of its effective date. During any period when its certificate is revoked or suspended, a broker-dealer shall not conduct business pursuant to this division except as may be permitted by order of the commissioner; provided, however, that the revocation, suspension, or surrender of a certificate shall not affect the powers of the commissioner as provided under this division.
+(5) If a broker-dealer fails to pay any assessment on or before the 30th day of the month following the day upon which payment is due, the commissioner may by order summarily suspend or revoke the certificate issued to the broker-dealer. If, after that order is made, a request for hearing is filed in writing and a hearing is not held within 60 days thereafter, the order is deemed rescinded as of its effective date. During any period when its certificate is revoked or suspended, a broker-dealer shall not conduct business pursuant to this division except as may be permitted by order of the commissioner; provided, however, that the revocation, suspension, or surrender of a certificate shall not affect the powers of the commissioner as provided under
+ this division.
 
-(6) In determining the amount assessed, the commissioner shall consider all appropriations from the Financial Protection Fund for the support of the broker-dealer program under this division and all reimbursements applicable to the administration of the broker-dealer program under this division.
+(6) In determining the amount assessed, the commissioner shall consider all appropriations from the Financial Protection Fund for the support of the broker-dealer program under this division and all reimbursements applicable to the administration of the
+ broker-dealer program under this division.
 
 (p) (1) The commissioner shall charge a fee of fifty dollars ($50) for the filing of a notice or report required by rules adopted pursuant to subdivision (b) of Section 25210 or subdivision (b) of Section 25230.
 
 (2) The commissioner shall charge a fee up to fifty dollars ($50) to keep in effect for the following year any notice or report required by rules adopted pursuant to subdivision (b) of Section 25210 or subdivision (b) of Section 25230.
 
-(3) No person shall, on behalf of a broker-dealer licensed pursuant to Section 25211, effect any transaction in, or induce or attempt to induce the purchase or sale of, any security in this state unless the broker-dealer pays the annual fee required by paragraph (2) of this subdivision on or before the day upon which payment is due.
+(3) No person shall, on behalf of a broker-dealer licensed pursuant to Section 25211, effect any transaction in, or induce or attempt to induce the purchase or sale of, any security in this state unless
+ the broker-dealer pays the annual fee required by paragraph (2) of this subdivision on or before the day upon which payment is due.
 
-(4) No person may, in this state, on behalf of an investment adviser licensed pursuant to Section 25231, offer or negotiate for the sale of investment advisory services of the investment adviser, determine which
- recommendations shall be made to, make recommendations to, or manage the accounts of, clients of the investment adviser, or determine the reports or analyses concerning securities to be published by the investment adviser, unless the investment adviser pays the annual fee required by paragraph (2) on or before the day upon which payment is due.
+(4) No person may, in this state, on behalf of an investment adviser licensed pursuant to Section 25231, offer or negotiate for the sale of investment advisory services of the investment adviser, determine which recommendations shall be made to, make recommendations to, or manage the accounts of, clients of the investment adviser, or determine the reports or analyses concerning securities to be published by the investment adviser, unless the investment adviser pays the annual fee required by paragraph (2) on or before the day upon which payment is due.
 
-(5) The commissioner may by order summarily enjoin an individual from performing any activity under paragraph (3) or (4) if the annual fee in paragraph (2) is not paid on or before the day upon which payment is due. An order under this paragraph may not be made before 10 days after notice by the commissioner that the fee is due and unpaid.
+(5) The commissioner may by order summarily enjoin an individual from performing any activity
+ under paragraph (3) or (4) if the annual fee in paragraph (2) is not paid on or before the day upon which payment is due. An order under this paragraph may not be made before 10 days after notice by the commissioner
+ that the fee is due and unpaid.
 
-(q) (1) Except as provided for in paragraph (2), the fee for filing an application for an investment adviser under Section 25231 is one hundred twenty-five dollars ($125), and
- payment of this amount shall keep the certificate, if granted, in effect during the calendar year during which it is granted. Every investment adviser who has secured from the commissioner a certificate shall, in order to keep the certificate in effect for an additional period, pay a renewal fee of one hundred twenty-five dollars ($125) on or before the 31st day of December.
+(q) (1) Except as provided for in paragraph (2), the fee for filing an application for an investment adviser under Section 25231 is one hundred twenty-five dollars ($125), and payment of this amount shall keep the certificate, if granted, in effect during the calendar year during which it is granted. Every investment adviser who has secured from the commissioner a certificate shall, in order to keep the certificate in effect for an additional period, pay a renewal fee of one hundred twenty-five dollars ($125) on or before the 31st day of December.
 
 (2) Paragraph (1) shall not apply to a broker-dealer licensed under Section 25210.
 
-(r) (1) Except as provided for in paragraph (2), the fee for any routine or nonroutine regulatory examination, audit, or investigation is the amount of the salary or other compensation paid to the persons making the examination, audit, or investigation plus the amount of expenses including overhead reasonably incurred in the performance of the work. In determining the costs associated with an examination,
- audit, or investigation, the commissioner may use the estimated average hourly cost for all persons performing examinations, audits, or investigations for the fiscal year.
+(r) (1) Except as provided for in paragraph (2), the fee for any routine or nonroutine regulatory examination, audit, or investigation is the amount of the salary or other compensation paid to the persons making the examination, audit, or investigation plus the amount of expenses including overhead reasonably incurred in the performance of the work. In determining the costs associated with an examination, audit, or investigation, the commissioner may use the estimated average hourly cost for all persons performing examinations, audits, or investigations for the fiscal year.
 
-(2) An investment adviser licensed under Section 25230 pursuant to the Investment Adviser Registration Depository shall not be subject to paragraph (1) only in regard to the fee for a routine regulatory examination of its investment advisory services for which it is licensed under Section 25230.
+(2) An investment adviser licensed under Section 25230 pursuant to the Investment Adviser Registration Depository shall not be subject to paragraph (1) only in regard to the fee for a routine regulatory examination of its investment advisory services for which
+ it is licensed under Section 25230.
 
-(s) The fee for any hearing held by the commissioner pursuant to Section 25142 shall be the sum determined by the commissioner to cover the actual expense of noticing and holding the hearing.
+(s) The fee for any hearing held by the commissioner pursuant to Section 25142 shall be the sum determined by the commissioner
+ to cover the actual expense of noticing and holding the hearing.
 
 (t) The commissioner may fix by rule a reasonable charge for any publications issued under the commissioner’s authority. The charges shall not apply to reports of the commissioner in the ordinary course of distribution.
 
 (u) The fee for filing an offer under subdivision (b) of Section 25507 shall be the amount of filing fee payable under subdivision (e), (f), (h), or (i) of this section if an application had been filed to qualify the transaction in which the securities upon which the offer is to be made were sold in violation of the qualification provisions of this law.
 
-(v) The fee for filing an application for exemption pursuant to subdivision (l) of Section 25100 is two hundred fifty dollars ($250).
+(v) The fee for filing an application for exemption pursuant to subdivision
+ (l) of Section 25100 is two hundred fifty dollars ($250).
 
-(w) The commissioner may by
- rule require payment of a fee for filing a notice or report required by a rule adopted pursuant to Section 25105. The fee required in connection with a transaction as defined by that rule shall not exceed the fees specified in subdivision (c) based on the value of the securities sold, but the commissioner may permit a single notice for more than one transaction.
+(w) The commissioner may by rule require payment of a fee for filing a notice or report required by a rule adopted pursuant to Section 25105. The fee required in connection with a transaction as defined by that rule shall not exceed the fees specified in subdivision (c) based on the value of the securities sold, but the commissioner may permit a single notice for more than one transaction.
 
 (x) The fee for filing the first notice of transaction under subdivision (n) of Section 25102 is six hundred dollars ($600).
 
-(y) The fee for filing a notice of transaction under subdivision (o) of Section 25102 shall be the fee for filing an application for qualification of the sale of securities by permit under paragraph (1) of subdivision (b) of Section 25113 as set forth in subdivision (e) of this section.
+(y) The fee for filing a notice of transaction under subdivision (o) of Section 25102 shall be the fee for filing an application for qualification of the
+ sale of securities by permit under paragraph (1) of subdivision (b) of Section 25113 as set forth in subdivision (e) of this section.
 
-(z) The fee for filing a notice of transaction
- under subdivision (h) of Section 25103 shall be six hundred dollars ($600).
+(z) The fee for filing a notice of transaction under subdivision (h) of Section 25103 shall be six hundred dollars ($600).
 
-(History: Amended by Stats. 2025, Ch. 20, Sec. 5.   (AB 137)   Effective June 30, 2025.)
+(History: Amended by Stats. 2026, Ch. 410, Sec. 1.   (AB 2795)   Effective January 1, 2027.)
 -------------------------------------------
 
 25608.1.
@@ -37488,13 +37594,11 @@ A registered franchise broker is subject to, and shall comply with, all of the f
 
 31526.
 
-(a) It is unlawful for a franchise broker to communicate with a prospective franchisee about investing in a franchise opportunity that is subject to registration pursuant to this division unless the
- franchise broker first provides to the prospective franchisee a copy of the completed Uniform
- Franchise Broker Disclosure Document.
+(a) It is unlawful for a franchise broker to communicate with a prospective franchisee about investing in a franchise opportunity that is subject to this law unless the franchise broker first provides to the prospective franchisee a copy of the completed Uniform Franchise Broker Disclosure Document.
 
 (b) A franchise broker may provide the Uniform Franchise Broker Disclosure Document to a prospective franchisee through electronic means, subject to any requirements or conditions imposed by the commissioner.
 
-(History: Added by Stats. 2024, Ch. 518, Sec. 5.   (SB 919)   Effective January 1, 2025.   Conditionally operative on or after July 1, 2026, pursuant to Sec. 31528)
+(History: Amended by Stats. 2026, Ch. 410, Sec. 2.   (AB 2795)   Effective January 1, 2027.   Conditionally operative on or after July 1, 2026, pursuant to Sec. 31528.)
 -------------------------------------------
 
 31527.
