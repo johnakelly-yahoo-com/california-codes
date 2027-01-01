@@ -5,7 +5,7 @@
 
 Source: Official California Legislative Information
         https://downloads.leginfo.legislature.ca.gov/
-Last Updated by State of California: November 27, 2025
+Last Updated by State of California: December 04, 2026
 
 
 ======================================================================
@@ -83,7 +83,7 @@ This chapter modifies, limits, and supersedes the federal Electronic Signatures 
 
 
 
-CHAPTER 2. General Definitions and Principles of Interpretation [1201. - 1206.]
+CHAPTER 2. General Definitions and Principles of Interpretation [1201. - 1207.]
 
 1201.
 
@@ -328,6 +328,43 @@ Except as otherwise provided in Divisions 3, 4, 5, 6, and 12, a person gives val
 Whenever this code creates a “presumption” with respect to a fact, or provides that a fact is “presumed,” the trier of fact must find the existence of the fact unless and until evidence is introduced that supports a finding of its nonexistence.
 
 (History: Repealed and added by Stats. 2006, Ch. 254, Sec. 25.   Effective January 1, 2007.)
+-------------------------------------------
+
+1207.
+
+(a) (1) Any provision that prohibits discrimination on the basis of sex, discrimination on the basis of gender, or similar discrimination shall also be interpreted as prohibiting sex discrimination, as defined in this section.
+
+(2) In case of a conflict between the provisions of this section and other provisions of this code that set forth the scope of sex discrimination, gender discrimination, or similar discrimination, the provisions
+ that would result in greater protections of individuals based on sex, gender, or similar discrimination shall prevail.
+
+(3) This section shall not be construed to impair or diminish any other civil rights protection that is broader in scope.
+
+(b) For purposes of this section, the following definitions shall apply:
+
+(1) “Discrimination” includes, but is not limited to, harassment.
+
+(2) “Pregnancy or related medical conditions” includes, but is not limited to, childbirth, abortion, lactation, miscarriage, fertility, and contraception.
+
+(3) “Sex discrimination” includes, but is not limited to, discrimination
+ based on any of the following actual or perceived characteristics or actions:
+
+(A) Assigned sex or gender category, including female, male, or nonbinary.
+
+(B) Degree of conformity to sex or gender stereotypes.
+
+(C) Gender, including gender identity, gender expression, and access to, and use of, gender affirming care and other related health care.
+
+(D) Pregnancy or related medical conditions.
+
+(E) Decisionmaking, access to care, or potential or actual use of a drug, device, product, or service relating to pregnancy or related medical conditions.
+
+(F) Sexual orientation.
+
+(G) Variations in sex characteristics, including intersex traits or differences in sex development.
+
+(c) This section reflects the existing protections of Sections 1, 1.1, 7, and 8 of Article I of the California Constitution recognizing the individual rights to pursue and obtain safety, happiness, and privacy, ensuring equal protection of the laws, protecting the ability to enter or pursue a business, profession, vocation, or employment, and protecting an individual’s reproductive freedom. This section shall be liberally construed to effectuate the purposes of these constitutional protections.
+
+(History: Added by Stats. 2026, Ch. 952, Sec. 6.   (AB 2563)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -6396,12 +6433,11 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (1) “Accession” means goods that are physically united with other goods in such a manner that the identity of the original goods is not lost.
 
-(2) “Account,” except as used in “account for,” “account statement,” “account to,” “commodity account” in paragraph (14), “customer’s account,” “deposit account” in paragraph (29), “on account of,” and “statement of account,” means a right to payment of a monetary obligation, whether or not earned by performance, (i) for property that has been or is to be sold, leased, licensed, assigned, or otherwise disposed of, (ii) for services
- rendered or to be rendered, (iii) for a policy of insurance issued or to be issued, (iv) for a secondary obligation incurred or to be incurred, (v) for energy provided or to be provided, (vi) for the use or hire of a vessel under a charter or other contract, (vii) arising out of the use of a credit or charge card or information contained on or for use with the card, or (viii) as winnings in a lottery or other game of chance operated or sponsored by a state, governmental unit of a state, or person licensed or authorized to operate the game by a state or governmental unit of a state. The term includes controllable accounts and health care insurance receivables. The term does not include (i)
- chattel paper, (ii) commercial tort claims, (iii) deposit accounts, (iv) investment property, (v) letter-of-credit rights or letters of credit, (vi) rights to payment for money or funds advanced or sold, other than rights arising out of the use of a credit or charge card or information contained on or for use with the card, or (vii) rights to payment evidenced by an instrument.
+(2) “Account,” except as used in “account for,” “account statement,” “account to,” “commodity account” in paragraph (14), “customer’s account,” “deposit account” in paragraph (29), “on account of,” and “statement of account,” means a right to payment of a monetary obligation, whether or not earned by performance, (i) for property that has been or is to be sold, leased, licensed, assigned, or otherwise disposed of, (ii) for services rendered or to be rendered, (iii)
+ for a policy of insurance issued or to be issued, (iv) for a secondary obligation incurred or to be incurred, (v) for energy provided or to be provided, (vi) for the use or hire of a vessel under a charter or other contract, (vii) arising out of the use of a credit or charge card or information contained on or for use with the card, or (viii) as winnings in a lottery or other game of chance operated or sponsored by a state, governmental unit of a state, or person licensed or authorized to operate the game by a state or governmental unit of a state. The term includes controllable accounts and health care insurance receivables. The term does not include (i) chattel paper, (ii) commercial tort claims, (iii) deposit accounts, (iv) investment property, (v) letter-of-credit rights or letters of credit, (vi) rights to payment for money or funds advanced or sold, other than rights arising out of the use of a credit
+ or charge card or information contained on or for use with the card, or (vii) rights to payment evidenced by an instrument.
 
-(3) “Account debtor” means a person obligated on an account, chattel paper, or general intangible. The term does not include persons obligated to pay a negotiable instrument, even if the
- negotiable instrument evidences chattel paper.
+(3) “Account debtor” means a person obligated on an account, chattel paper, or general intangible. The term does not include persons obligated to pay a negotiable instrument, even if the negotiable instrument evidences chattel paper.
 
 (4) “Accounting,” except as used in “accounting for,” means a record that is all of the following:
 
@@ -6413,8 +6449,7 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (5) “Agricultural lien” means an interest in farm products that meets all of the following conditions:
 
-(A) It secures payment or
- performance of an obligation for either of the following:
+(A) It secures payment or performance of an obligation for either of the following:
 
 (i) Goods or services furnished in connection with a debtor’s farming operation.
 
@@ -6444,21 +6479,22 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (9) “Cash proceeds” means proceeds that are money, checks, deposit accounts, or the like.
 
-(10) “Certificate of title” means a certificate of title with respect to which a statute provides for the security interest in question to be indicated on the certificate as a condition or result of the security interest’s obtaining priority over the rights of a lien creditor with respect to the collateral. The term includes another record maintained as an alternative to a certificate of title by the governmental unit that
- issues certificates of title if a statute permits the security interest in question to be indicated on the record as a condition or result of the security interest’s obtaining priority over the rights of a lien creditor with respect to the collateral.
+(10) “Certificate of title” means a certificate of title with respect to
+ which a statute provides for the security interest in question to be indicated on the certificate as a condition or result of the security interest’s obtaining priority over the rights of a lien creditor with respect to the collateral. The term includes another record maintained as an alternative to a certificate of title by the governmental unit that issues certificates of title if a statute permits the security interest in question to be indicated on the record as a condition or result of the security interest’s obtaining priority over the rights of a lien creditor with respect to the collateral.
 
 (11) (A) “Chattel paper” means either of the following:
 
-(i) A right to payment of a monetary obligation secured by specific goods, if the right to payment and security agreement are evidenced by a record.
+(i) A right to payment of a monetary obligation secured by specific goods, if the right to payment and security agreement
+ are evidenced by a record.
 
-(ii) A right to payment of a monetary obligation owed by a lessee under a lease agreement with respect to specific goods and a monetary obligation owed by the lessee in connection with the transaction giving rise to the lease, if both of the following
- are met:
+(ii) A right to payment of a monetary obligation owed by a lessee under a lease agreement with respect to specific goods and a monetary obligation owed by the lessee in connection with the transaction giving rise to the lease, if both of the following are met:
 
 (I) The right to payment and lease agreement are evidenced by a record.
 
 (II) The predominant purpose of the transaction giving rise to the lease was to give the lessee the right to possession and use of the goods.
 
-(B) “Chattel paper” does not include a right to payment arising out of a charter or other contract involving the use or hire of a vessel or a right to payment arising out of the use of a credit or charge card or information contained on or for use with the card.
+(B) “Chattel paper” does not include a right to payment arising out of a charter or other contract involving the use or hire of a vessel or a right
+ to payment arising out of the use of a credit or charge card or information contained on or for use with the card.
 
 (12) “Collateral” means the property subject to a security interest or agricultural lien. The term includes all of the following:
 
@@ -6480,7 +6516,8 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (14) “Commodity account” means an account maintained by a commodity intermediary in which a commodity contract is carried for a commodity customer.
 
-(15) “Commodity contract” means a commodity futures contract, an option on a commodity futures contract, a commodity option, or another contract if the contract or option is either of the following:
+(15) “Commodity contract” means a commodity futures contract, an option on a commodity futures contract, a commodity option, or another
+ contract if the contract or option is either of the following:
 
 (A) Traded on or subject to the rules of a board of trade that has been designated as a contract market for such a contract pursuant to federal commodities laws.
 
@@ -6490,7 +6527,8 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (17) “Commodity intermediary” means a person that is either of the following:
 
-(A) Is registered as a futures commission merchant under federal commodities law.
+(A) Is registered as a
+ futures commission merchant under federal commodities law.
 
 (B) In the ordinary course of its business provides clearance or settlement services for a board of trade that has been designated as a contract market pursuant to federal commodities law.
 
@@ -6504,8 +6542,7 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (19) “Consignee” means a merchant to which goods are delivered in a consignment.
 
-(20) “Consignment” means a transaction, regardless of its form, in which a person delivers goods to a merchant for the purpose of sale and all of the following conditions are
- satisfied:
+(20) “Consignment” means a transaction, regardless of its form, in which a person delivers goods to a merchant for the purpose of sale and all of the following conditions are satisfied:
 
 (A) The merchant satisfies all of the following conditions:
 
@@ -6513,8 +6550,8 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (ii) They are not an auctioneer.
 
-(iii) They
- are not generally known by its creditors to be substantially engaged in selling the goods of others.
+(iii) They are not generally known by its creditors to be substantially engaged in
+ selling the goods of others.
 
 (B) With respect to each delivery, the aggregate value of the goods is one thousand dollars ($1,000) or more at the time of delivery.
 
@@ -6526,7 +6563,8 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (22) “Consumer debtor” means a debtor in a consumer transaction.
 
-(23) “Consumer goods” means goods that are used or bought for use primarily for personal, family, or household purposes.
+(23) “Consumer goods” means goods that are used or bought for use
+ primarily for personal, family, or household purposes.
 
 (24) “Consumer-goods transaction” means a consumer transaction in which both of the following conditions are satisfied:
 
@@ -6536,14 +6574,14 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (25) “Consumer obligor” means an obligor who is an individual and who incurred the obligation as part of a transaction entered into primarily for personal, family, or household purposes.
 
-(26) “Consumer transaction” means a transaction in which (i) an individual incurs an obligation primarily for personal, family, or household purposes, (ii) a security interest secures the obligation, and (iii) the collateral is held or acquired primarily for personal, family, or household purposes. The term includes consumer-goods transactions.
+(26) “Consumer transaction” means a transaction in which (i) an individual incurs an
+ obligation primarily for personal, family, or household purposes, (ii) a security interest secures the obligation, and (iii) the collateral is held or acquired primarily for personal, family, or household purposes. The term includes consumer-goods transactions.
 
 (27) “Continuation statement” means an amendment of a financing statement which does both of the following:
 
 (A) Identifies, by its file number, the initial financing statement to which it relates.
 
-(B) Indicates that it is a continuation statement for, or that it is filed to continue the effectiveness of, the identified
- financing statement.
+(B) Indicates that it is a continuation statement for, or that it is filed to continue the effectiveness of, the identified financing statement.
 
 (28) “Debtor” means any of the following:
 
@@ -6555,8 +6593,7 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (29) “Deposit account” means a demand, time, savings, passbook, or similar account maintained with a bank. The term does not include investment property or accounts evidenced by an instrument.
 
-(30) “Document” means a document
- of title or a receipt of the type described in subdivision (b) of Section 7201.
+(30) “Document” means a document of title or a receipt of the type described in subdivision (b) of Section 7201.
 
 (31) [Reserved]
 
@@ -6580,8 +6617,7 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (35) “Farming operation” means raising, cultivating, propagating, fattening, grazing, or any other farming, livestock, or aquacultural operation.
 
-(36) “File number”
- means the number assigned to an initial financing statement pursuant to subdivision (a) of Section 9519.
+(36) “File number” means the number assigned to an initial financing statement pursuant to subdivision (a) of Section 9519.
 
 (37) “Filing office” means an office designated in Section 9501 as the place to file a financing statement.
 
@@ -6589,8 +6625,7 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (39) “Financing statement” means a record or records composed of an initial financing statement and any filed record relating to the initial financing statement.
 
-(40) “Fixture filing” means the filing of a financing statement covering goods that are or are to become fixtures and satisfying subdivisions (a) and (b) of Section 9502. The term includes the filing of a financing
- statement covering goods of a transmitting utility which are or are to become fixtures.
+(40) “Fixture filing” means the filing of a financing statement covering goods that are or are to become fixtures and satisfying subdivisions (a) and (b) of Section 9502. The term includes the filing of a financing statement covering goods of a transmitting utility which are or are to become fixtures.
 
 (41) “Fixtures” means goods that have become so related to particular real property that an interest in them arises under real property law.
 
@@ -6598,17 +6633,16 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (43) [Reserved]
 
-(44) “Goods” means all things that are movable when a
- security interest attaches. The term includes (i) fixtures, (ii) standing timber that is to be cut and removed under a conveyance or contract for sale, (iii) the unborn young of animals, (iv) crops grown, growing, or to be grown, even if the crops are produced on trees, vines, or bushes, and (v) manufactured homes. The term also includes a computer program embedded in goods and any supporting information provided in connection with a transaction relating to the program if (i) the program is associated with the goods in such a manner that it customarily is considered part of the goods, or (ii) by becoming the owner of the goods, a person acquires a right to use the program in connection with the goods. The term does not include a computer program embedded in goods that consist solely of the medium in which the program is embedded. The term also does not include accounts, chattel paper, commercial
- tort claims, deposit accounts, documents, general intangibles, instruments, investment property, letter-of-credit rights, letters of credit, money, or oil, gas, or other minerals before extraction.
+(44) “Goods” means all things that are movable when a security interest attaches. The term includes (i) fixtures, (ii) standing timber that is to be cut and removed under a conveyance or contract
+ for sale, (iii) the unborn young of animals, (iv) crops grown, growing, or to be grown, even if the crops are produced on trees, vines, or bushes, and (v) manufactured homes. The term also includes a computer program embedded in goods and any supporting information provided in connection with a transaction relating to the program if (i) the program is associated with the goods in such a manner that it customarily is considered part of the goods, or (ii) by becoming the owner of the goods, a person acquires a right to use the program in connection with the goods. The term does not include a computer program embedded in goods that consist solely of the medium in which the program is embedded. The term also does not include accounts, chattel paper, commercial tort claims, deposit accounts, documents, general intangibles, instruments, investment property, letter-of-credit rights, letters of credit,
+ money, or oil, gas, or other minerals before extraction.
 
 (45) “Governmental unit” means a subdivision, agency, department, county, parish, municipality, or other unit of the government of the United States, a state, or a foreign country. The term includes an organization having a separate corporate existence if the organization is eligible to issue debt on which interest is exempt from income taxation under the laws of the United States.
 
-(46) “Health care insurance receivable” means an interest in or claim under a policy of insurance which is a right to payment of a monetary obligation for health care goods or services provided or to be
- provided.
+(46) “Health care insurance receivable” means an interest in or claim under a policy of insurance which is a right to payment of a monetary obligation for health care goods or services provided or to be provided.
 
-(47) “Instrument” means a negotiable instrument or any other writing that evidences a right to the payment of a monetary obligation, is not itself a security agreement or lease, and is of a type that in ordinary course of business is transferred by delivery with any necessary indorsement or assignment. The term does not include (i) investment property, (ii) letters of credit, (iii) writings that evidence a right to payment arising out of the use of a credit or charge card or information contained on or for use with the
- card, or (iv) writings that evidence chattel paper.
+(47) “Instrument” means a negotiable instrument or any other writing
+ that evidences a right to the payment of a monetary obligation, is not itself a security agreement or lease, and is of a type that in ordinary course of business is transferred by delivery with any necessary indorsement or assignment. The term does not include (i) investment property, (ii) letters of credit, (iii) writings that evidence a right to payment arising out of the use of a credit or charge card or information contained on or for use with the card, or (iv) writings that evidence chattel paper.
 
 (48) “Inventory” means goods, other than farm products, which are any of the following:
 
@@ -6620,17 +6654,16 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (D) Consist of raw materials, work in process, or materials used or consumed in a business.
 
-(49) “Investment property” means a security, whether certificated or uncertificated, security entitlement, securities account,
- commodity contract, or commodity account.
+(49) “Investment property” means a security, whether certificated or uncertificated, security entitlement, securities account, commodity contract, or commodity account.
 
 (50) “Jurisdiction of organization,” with respect to a registered organization, means the jurisdiction under whose law the organization is formed or organized.
 
-(51) “Letter-of-credit right” means a right to payment or performance under a letter of credit, whether or not the beneficiary has demanded or is at the time entitled to demand payment or performance. The term does not include the right of a beneficiary to demand payment or performance under a letter of credit.
+(51) “Letter-of-credit right” means a right to payment or performance under a letter of credit, whether or not the beneficiary has
+ demanded or is at the time entitled to demand payment or performance. The term does not include the right of a beneficiary to demand payment or performance under a letter of credit.
 
 (52) (A) “Lien creditor” means any of the following:
 
-(i) A creditor that has acquired a lien on the property involved by attachment, levy,
- or the like.
+(i) A creditor that has acquired a lien on the property involved by attachment, levy, or the like.
 
 (ii) An assignee for benefit of creditors from the time of assignment.
 
@@ -6640,51 +6673,51 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (B) “Lien creditor” does not include a creditor who by filing a notice with the Secretary of State has acquired only an attachment or judgment lien on personal property, or both.
 
-(53) “Manufactured home” means a structure, transportable in one or more sections, which, in the traveling mode, is eight body-feet or more in width or 40 body-feet or more in length, or, when erected on
- site, is 320 or more square feet, and which is built on a permanent chassis and designed to be used as a dwelling with or without a permanent foundation when connected to the required utilities, and includes the plumbing, heating, air-conditioning, and electrical systems contained therein. The term includes any structure that meets all of the requirements of this paragraph except the size requirements and with respect to which the manufacturer voluntarily files a certification required by the United States Secretary of Housing and Urban Development and complies with the standards established under Title 42 of the United States Code.
+(53) “Manufactured home” means a
+ structure that was constructed on or after June 15, 1976, with or without a foundation system, and has the same meaning as defined in Section 5402 of Title 42 of the United States Code.
 
 (54) “Manufactured home transaction” means a secured transaction that satisfies either of the following:
 
-(A) It creates a purchase money security interest in
- a manufactured home, other than a manufactured home held as inventory.
+(A) It creates a purchase money security interest in a manufactured home, other than a manufactured home held as inventory.
 
 (B) It is a secured transaction in which a manufactured home, other than a manufactured home held as inventory, is the primary collateral.
 
-(55) “Mortgage” means a consensual interest in real property, including fixtures, which secures payment or performance of an obligation.
+(55) “Mortgage” means a consensual interest in real property, including fixtures, which secures
+ payment or performance of an obligation.
 
 (56) “New debtor” means a person that becomes bound as debtor under subdivision (d) of Section 9203 by a security agreement previously entered into by another person.
 
-(57) “New value” means (i) money, (ii) money’s worth in property, services, or new credit, or (iii) release by a transferee of an
- interest in property previously transferred to the transferee. The term does not include an obligation substituted for another obligation.
+(57) “New value” means (i) money, (ii) money’s worth in property, services, or new credit, or (iii) release by a transferee of an interest in property previously transferred to the transferee. The term does not include an obligation substituted for another obligation.
 
 (58) “Noncash proceeds” means proceeds other than cash proceeds.
 
-(59) “Obligor” means a person that, with respect to an obligation secured by a security interest in or an agricultural lien on the collateral, (i) owes payment or other performance of the obligation, (ii) has provided property other than the collateral to secure payment or other performance of the obligation, or (iii) is otherwise accountable in whole or in part for payment or other performance of the obligation. The term does not include issuers or nominated persons under a letter of credit.
+(59) “Obligor” means a person that, with respect to an obligation secured by a security interest in or an agricultural
+ lien on the collateral, (i) owes payment or other performance of the obligation, (ii) has provided property other than the collateral to secure
+ payment or other performance of the obligation, or (iii) is otherwise accountable in whole or in part for payment or other performance of the obligation. The term does not include issuers or nominated persons under a letter of credit.
 
-(60) “Original
- debtor,” except as used in subdivision (c) of Section 9310, means a person that, as debtor, entered into a security agreement to which a new debtor has become bound under subdivision (d) of Section 9203.
+(60) “Original debtor,” except as used in subdivision (c) of Section 9310, means a person that, as debtor, entered into a security agreement to which a new debtor has become bound under subdivision (d) of Section 9203.
 
 (61) “Payment intangible” means a general intangible under which the account debtor’s principal obligation is a monetary obligation. The term includes a controllable payment intangible.
 
-(62) “Person related to,” with respect to an individual, means any of the following:
+(62) “Person related to,” with respect to an individual, means any of the
+ following:
 
 (A) The spouse of the individual.
 
 (B) A brother, brother-in-law, sister, or sister-in-law of the individual.
 
-(C) An ancestor or
- lineal descendant of the individual or the individual’s spouse.
+(C) An ancestor or lineal descendant of the individual or the individual’s spouse.
 
 (D) Any other relative, by blood or marriage, of the individual or the individual’s spouse who shares the same home with the individual.
 
 (63) “Person related to,” with respect to an organization, means any of the following:
 
-(A) A person directly or indirectly controlling, controlled by, or under common control with the organization.
+(A) A person directly or indirectly controlling, controlled by, or under common control with the
+ organization.
 
 (B) An officer or director of, or a person performing similar functions with respect to, the organization.
 
-(C) An officer or director of, or a person performing similar functions with respect to, a
- person described in subparagraph (A).
+(C) An officer or director of, or a person performing similar functions with respect to, a person described in subparagraph (A).
 
 (D) The spouse of an individual described in subparagraph (A), (B), or (C).
 
@@ -6694,7 +6727,8 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (A) Whatever is acquired upon the sale, lease, license, exchange, or other disposition of collateral.
 
-(B) Whatever is collected on, or distributed on account of, collateral.
+(B) Whatever is collected on, or distributed on account of,
+ collateral.
 
 (C) Rights arising out of collateral.
 
@@ -6702,7 +6736,8 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (E) To the extent of the value of collateral and to the extent payable to the debtor or the secured party, insurance payable by reason of the loss or nonconformity of, defects or infringement of rights in, or damage to, the collateral.
 
-(65) “Promissory note” means an instrument that evidences a promise to pay a monetary obligation, does not evidence an order to pay, and does not contain an acknowledgment by a bank that the bank has received for deposit a sum of money or funds.
+(65) “Promissory note” means an instrument that evidences a promise to pay a monetary obligation, does not evidence an order to pay, and does not contain an acknowledgment by a
+ bank that the bank has received for deposit a sum of money or funds.
 
 (66) “Proposal” means a record signed by a secured party that includes the terms on which the secured party is willing to accept collateral in full or partial satisfaction of the obligation it secures pursuant to Sections 9620, 9621, and 9622.
 
@@ -6712,27 +6747,25 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (B) All or a portion of the securities issued have an initial stated maturity of at least 20 years.
 
-(C) The debtor, obligor, secured party, account debtor or other person obligated on collateral,
- assignor or assignee of a secured obligation, or assignor or assignee of a security interest is a state or a governmental unit of a state.
+(C) The debtor,
+ obligor, secured party, account debtor or other person obligated on collateral, assignor or assignee of a secured obligation, or assignor or assignee of a security interest is a state or a governmental unit of a state.
 
 (68) “Public organic record” means a record that is available to the public for inspection and is any of the following:
 
 (A) A record consisting of the record initially filed with or issued by a state or the United States to form or organize an organization and any record filed with or issued by the state or the United States that amends or restates the initial record.
 
-(B) An organic record of a business trust consisting of the record initially filed with a state and any record filed with the state that amends or restates the initial record, if a statute of the state governing business
- trusts requires that the record be filed with the state.
+(B) An organic record of a business trust consisting of the record initially filed with a state and any record filed with the state that amends
+ or restates the initial record, if a statute of the state governing business trusts requires that the record be filed with the state.
 
 (C) A record consisting of legislation enacted by the legislature of a state or the Congress of the United States which forms or organizes an organization, any record amending the legislation, and any record filed with or issued by the state or the United States which amends or restates the name of the organization.
 
 (69) “Pursuant to commitment,” with respect to an advance made or other value given by a secured party, means pursuant to the secured party’s obligation, whether or not a subsequent event of default or other event not within the secured party’s control has relieved or may relieve the secured party from its obligation.
 
-(70) “Record,” except as used
- in “for record,” “of record,” “record or legal title,” and “record owner,” means information that is inscribed on a tangible medium or which is stored in an electronic or other medium and is retrievable in perceivable form.
+(70) “Record,” except as used in “for record,” “of record,” “record or legal title,” and “record owner,” means information that is inscribed on a tangible medium or which is stored in an electronic or other medium and is retrievable in perceivable form.
 
 (71) “Registered organization” means an organization formed or organized solely under the law of a single state or the United States by the filing of a public organic record with, the issuance of a public organic record by, or the enactment of legislation by the state or the United States. The term includes a business trust that is formed or organized under the law of a single state if a statute of the state governing business trusts requires that the business trust’s organic record be filed with the state.
 
-(72) “Secondary obligor” means an obligor to the extent that either
- of the following conditions are satisfied:
+(72) “Secondary obligor” means an obligor to the extent that either of the following conditions are satisfied:
 
 (A) The obligor’s obligation is secondary.
 
@@ -6742,7 +6775,8 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (A) A person in whose favor a security interest is created or provided for under a security agreement, whether or not any obligation to be secured is outstanding.
 
-(B) A person that holds an agricultural lien.
+(B) A person that holds an
+ agricultural lien.
 
 (C) A consignor.
 
@@ -6760,7 +6794,8 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (77) “State” means a state of the United States, the District of Columbia, Puerto Rico, the United States Virgin Islands, or any territory or insular possession subject to the jurisdiction of the United States.
 
-(78) “Supporting obligation” means a letter-of-credit right or secondary obligation that supports the payment or performance of an account, chattel paper, document, general intangible, instrument, or investment property.
+(78) “Supporting obligation” means a letter-of-credit right or secondary obligation that supports the payment or performance of an account, chattel paper, document, general intangible, instrument, or
+ investment property.
 
 (79) [Reserved]
 
@@ -6774,8 +6809,7 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (A) Operating a railroad, subway, street railway, or trolley bus.
 
-(B) Transmitting communications electrically, electromagnetically,
- or by light.
+(B) Transmitting communications electrically, electromagnetically, or by light.
 
 (C) Transmitting goods by pipeline or sewer.
 
@@ -6783,12 +6817,12 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (82) “Assignee,” except as used in “assignee for benefit of creditors,” means a person (A) in whose favor a security interest that secures an obligation is created or provided for under a security agreement, whether or not the obligation is outstanding or (B) to which an account, chattel paper, payment intangible, or promissory note has been sold. The term includes a person to which a security interest has been transferred by a secured party.
 
-(83) “Assignor” means a person that (A) under a security agreement creates
- or provides for a security interest that secures an obligation or (B) sells an account, chattel paper, payment intangible, or promissory note. The term includes a secured party that has transferred a security interest to another person.
+(83) “Assignor” means a person that (A) under a security agreement creates or provides for a security interest that secures an obligation or (B) sells an account, chattel paper, payment intangible, or promissory note. The term includes a secured party that has transferred a security interest to another person.
 
 (84) “Controllable account” means an account evidenced by a controllable electronic record that provides that the account debtor undertakes to pay the person that has control under Section 12105 of the controllable electronic record.
 
-(85) “Controllable payment intangible” means a payment intangible evidenced by a controllable electronic record that provides that the account debtor undertakes to pay the person that has control under Section 12105 of the controllable electronic record.
+(85) “Controllable payment intangible” means a payment intangible evidenced by a controllable electronic record that provides that the account debtor undertakes to pay the person that has
+ control under Section 12105 of the controllable electronic record.
 
 (86) “Electronic money” means money in an electronic form.
 
@@ -6796,16 +6830,14 @@ This division may be cited as the Uniform Commercial Code-Secured Transactions.
 
 (88) “Tangible money” means money in a tangible form.
 
-(b) The following definitions in other divisions apply to this division:“Applicant”Section 5102.“Beneficiary”Section 5102.“Broker”Section 8102.“Certificated security”Section 8102.“Check”Section 3104.“Clearing corporation”Section 8102.“Contract for sale”Section 2106.“Control”Section 7106.“Controllable electronic record”Section
- 12102.“Customer”Section 4104.“Entitlement holder”Section 8102.“Financial asset”Section 8102.“Holder in due course”Section 3302.“Issuer” (with respect to a letter of credit or
+(b) The following definitions in other divisions apply to this division:“Applicant”Section 5102.“Beneficiary”Section 5102.“Broker”Section 8102.“Certificated security”Section
+ 8102.“Check”Section 3104.“Clearing corporation”Section 8102.“Contract for sale”Section 2106.“Control”Section 7106.“Controllable electronic record”Section 12102.“Customer”Section 4104.“Entitlement holder”Section 8102.“Financial asset”Section 8102.“Holder in due course”Section 3302.“Issuer” (with respect to a letter of credit or
  letter-of-credit right)
-Section 5102.“Issuer” (with respect to a security)Section 8201.“Issuer” (with respect to documents of title)Section 7102.“Lease”Section 10103.“Lease agreement”Section 10103.“Lease contract”Section 10103.“Leasehold interest”Section
- 10103.“Lessee”Section 10103.“Lessee in ordinary course of business”Section 10103.“Lessor”Section 10103.“Lessor’s residual interest”Section 10103.“Letter of credit”Section 5102.“Merchant”Section 2104.“Negotiable instrument”Section 3104.“Nominated
- person”Section 5102.“Note”Section 3104.“Proceeds of a letter of credit”Section 5114.“Protected purchaser”Section 8303.“Prove”Section 3103.“Qualifying purchaser”Section 12102.“Sale”Section 2106.“Securities account”Section
- 8501.“Securities intermediary”Section 8102.“Security”Section 8102.“Security certificate”Section 8102.“Security entitlement”Section 8102.“Uncertificated security”Section 8102.(c) Division 1 (commencing with Section 1101) contains general
- definitions and principles of construction and interpretation applicable throughout this division.
+Section 5102.“Issuer” (with respect to a security)Section
+ 8201.“Issuer” (with respect to documents of title)Section 7102.“Lease”Section 10103.“Lease agreement”Section 10103.“Lease contract”Section 10103.“Leasehold interest”Section 10103.“Lessee”Section 10103.“Lessee in ordinary course of business”Section 10103.“Lessor”Section 10103.“Lessor’s residual interest”Section 10103.“Letter of credit”Section 5102.“Merchant”Section 2104.“Negotiable instrument”Section 3104.“Nominated person”Section 5102.“Note”Section 3104.“Proceeds of a letter of credit”Section 5114.“Protected purchaser”Section 8303.“Prove”Section 3103.“Qualifying purchaser”Section 12102.“Sale”Section 2106.“Securities account”Section 8501.“Securities intermediary”Section 8102.“Security”Section 8102.“Security certificate”Section 8102.“Security entitlement”Section 8102.“Uncertificated security”Section 8102.(c) Division 1 (commencing with Section 1101) contains general definitions and principles of construction and
+ interpretation applicable throughout this division.
 
-(History: Amended by Stats. 2023, Ch. 210, Sec. 24.   (SB 95)   Effective January 1, 2024.)
+(History: Amended by Stats. 2026, Ch. 995, Sec. 1.   (SB 996)   Effective January 1, 2027.)
 -------------------------------------------
 
 9103.
@@ -8797,7 +8829,7 @@ The existence of a security interest, agricultural lien, or authority given to a
 
 
 
-CHAPTER 5. Filing [9501. - 9528.]
+CHAPTER 5. Filing [9501. - 9529.]
 
 9501.
 
@@ -9102,6 +9134,45 @@ A financing statement sufficiently indicates the collateral that it covers if th
 (d) Except as otherwise provided in Section 9510, upon the filing of a termination statement with the filing office, the financing statement to which the termination statement relates ceases to be effective. Except as otherwise provided in Section 9510, for purposes of subdivision (g) of Section 9519, subdivision (a) of Section 9522, and subdivision (c) of Section 9523, the filing with the filing office of a termination statement relating to a financing statement that indicates that the debtor is a transmitting utility also causes the effectiveness of the financing statement to lapse.
 
 (History: Amended by Stats. 2023, Ch. 210, Sec. 60.   (SB 95)   Effective January 1, 2024.)
+-------------------------------------------
+
+9513.1.
+
+(a) A person identified as a debtor in a financing statement or a person who reasonably appears to be the person intended to be identified as a debtor in a financing statement, including where the financing statement identifies the debtor by a trade name, fictitious business name, former name, misspelling or truncation, that was not permitted to be filed under Section 9509 of this code or was filed in violation of subdivision (b) of Section 765.010 of the Code of Civil Procedure may, under penalty of perjury, file an affidavit attesting as such with the filing office in which the statement was filed. The Secretary of State shall make available a form affidavit for use. The filing office shall reject an affidavit filed under this subdivision if the affidavit is incomplete or violates subdivision (i).
+
+(b) Following acceptance of an affidavit properly filed under subdivision (a), the filing office shall hold the affidavit in abeyance for 30 days. Upon the expiration of the 30-day period, if no court order enjoining the filing has been received, the filing office shall file a termination statement with respect to the financing statement identified in the affidavit. Notwithstanding Section 9510, the termination statement shall be immediately effective upon filing. The termination statement shall indicate that the statement was filed under this section and include a copy of the affidavit.
+
+(c) Immediately upon acceptance of an affidavit filed under subdivision (a), the filing office shall send notice of the pending termination of the financing statement to each secured party of record identified in the financing statement at the mailing address provided in the financing statement. 
+
+(d) A secured party of record identified in a financing statement for which an affidavit has been accepted under subdivision (b) may petition the superior court of the county in which the filing office is located, or in which the secured party of record resides or has its principal place of business, for preliminary injunctive relief to enjoin the filing office from filing the termination statement and for an order, which may be granted ex parte, directing the affiant to appear at a hearing before the court at which the court shall determine whether the financing statement is valid and should be reinstated. The court shall schedule the hearing no earlier than 14 days after the date of the order. The scheduled date of the hearing shall allow adequate time for notice of the hearing. An action under this subdivision must be brought not later than the 90th day after the date on which the termination statement is filed. 
+
+(e) (1) If the affiant fails to appear at the hearing after proper service, and upon a prima facie showing by the petitioner, the court may deem the financing statement valid and issue an order to that effect.
+
+(2) If the court determines that the financing statement is invalid, the court shall issue an order to that effect and may award costs and reasonable attorney’s fees to the affiant to be paid by the petitioner.
+
+(3) If the court determines that the financing statement is valid and should be reinstated, the court shall issue an order to that effect and may award costs and reasonable attorney’s fees to the petitioner to be paid by the affiant. If the court further determines that the affidavit filed was made in bad faith, it may additionally award the petitioner actual damages and may impose a
+ civil penalty not to exceed five thousand dollars ($5,000) against the affiant. This subdivision does not limit criminal liability for perjury or other applicable offenses.
+
+(f) (1) Upon receipt of a certified order of the court that a terminated financing statement is valid and should be reinstated, the filing office shall promptly file an amendment to the financing statement indicating that the financing statement has been reinstated.
+
+(2) Upon receipt of a certified order of the court that a financing statement for which no termination statement has been filed under subdivision (b) is invalid, the filing office shall promptly file such termination statement.
+
+(g) A financing statement reinstated under subdivision (f) is effective from the initial filing date and is considered to have never been
+ ineffective against all persons and for all purposes except against a purchaser of the collateral described in the financing statement who gave value in reliance on the termination statement.
+
+(h) If the period of effectiveness of a financing statement reinstated under subdivision (f) would have lapsed during the period of termination, a secured party of record may file a continuation statement not later than the 30th day after the financing statement is reinstated, and the continuation statement shall have the same effect as if it had been filed during the six-month period prescribed by subdivision (d) of Section 9515 of this code.
+
+(i) An affidavit filed under subdivision (a) and any termination statement filed under subdivision (b) are not effective with respect to a financing statement filed by or on behalf of a financial institution, as defined in subdivision (a) of Section
+ 14161 of the Penal Code or Section 481.113 of the Code of Civil Procedure, or a public entity, as defined in Section 481.200 of the Code of Civil Procedure.
+
+(j) If an affidavit under subdivision (a) is filed by or on behalf of a public officer or employee, the state or local agency that employs the public officer or employee may provide counsel for the public officer or employee in an action brought under subdivision (d).
+
+(k) The filing office or an employee of the filing office may not be subject to liability for the termination or amendment of a financing statement in the lawful performance of the duties of the filing office under this section.
+
+(l) The provisions of this section are not exclusive. The remedies provided in this section shall be in addition to any other procedures or remedies for any violation or
+ conduct provided for in any other law.
+
+(History: Added by Stats. 2026, Ch. 505, Sec. 3.   (AB 501)   Effective January 1, 2027.)
 -------------------------------------------
 
 9514.
@@ -9485,6 +9556,13 @@ Upon the request of any person, the Secretary of State shall issue a combined ce
  tax liens as specified in Section 7226 of the Government Code, the information as to attachment liens as specified in Sections 488.375 and 488.405 of the Code of Civil Procedure, the information as to judgment liens as specified in Section 697.580 of the Code of Civil Procedure, and the information as to federal liens as specified in Section 2103 of the Code of Civil Procedure.
 
 (History: Amended (as to be added by Stats. 1999, Ch. 991) by Stats. 2000, Ch. 135, Sec. 20.   Effective January 1, 2001.   Addition and amendment operative July 1, 2001, pursuant to Stats. 1999, Ch. 991, Sec. 75, and Section 9701.)
+-------------------------------------------
+
+9529.
+
+The Secretary of State shall notify the debtor named in the financing statement within 21 days after the financing statement is filed.
+
+(History: Added by Stats. 2026, Ch. 505, Sec. 4.   (AB 501)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -10285,17 +10363,19 @@ For purposes of this chapter, a default occurs in connection with an agricultura
 
 9625.
 
-(a) If it is established that a secured party is not proceeding in accordance with this division, a court may order or restrain collection, enforcement, or disposition of collateral on appropriate terms and conditions.
+(a) (1) If it is established that a secured party is not proceeding in accordance with this division, a court may order or restrain collection, enforcement, or disposition of collateral on appropriate terms and conditions.
 
-(b) Subject to subdivisions (c), (d), and (f), a person is liable for damages in the amount of any loss caused by a failure to comply with this division. Loss caused by a failure to comply may include loss resulting from the debtor’s
- inability to obtain, or increased costs of, alternative financing.
+(2) Any court fees incurred by a debtor shall be paid at the end of the judicial proceeding brought pursuant to this section. Any party deemed to have violated Section 765.010 of the Code of Civil Procedure shall be liable to the debtor for three times all of the court fees paid.
+
+(b) Subject to subdivisions (c), (d), and (f), a person is liable for damages in the amount of any loss
+ caused by a failure to comply with this division. Loss caused by a failure to comply may include loss resulting from the debtor’s inability to obtain, or increased costs of, alternative financing.
 
 (c) Except as otherwise provided in Section 9628, a person that, at the time of the failure, was a debtor, was an obligor, or held a security interest in or other lien on the collateral may recover damages under subdivision (b) for its loss.
 
-(d) A debtor whose deficiency is eliminated under Section 9626 may recover damages for the loss of any surplus. However, in a transaction other than a consumer transaction, a debtor or secondary obligor whose deficiency is eliminated or reduced under Section 9626 may not otherwise recover under subdivision (b) for noncompliance with the provisions of this chapter relating to collection, enforcement, disposition, or acceptance.
+(d) A debtor whose deficiency is eliminated under Section 9626 may recover damages for the loss of any surplus. However, in a transaction other than a consumer transaction, a debtor or secondary obligor whose deficiency is eliminated or reduced under Section 9626 may not otherwise recover under subdivision (b) for noncompliance with the
+ provisions of this chapter relating to collection, enforcement, disposition, or acceptance.
 
-(e) In addition to any damages recoverable under subdivision (b), the debtor, consumer
- obligor, or person named as a debtor in a filed record, as applicable, may recover five hundred dollars ($500) in each case from any of the following persons:
+(e) In addition to any damages recoverable under subdivision (b), the debtor, consumer obligor, or person named as a debtor in a filed record, as applicable, may recover five hundred dollars ($500) in each case from any of the following persons:
 
 (1) A person that fails to comply with Section 9208.
 
@@ -10303,19 +10383,19 @@ For purposes of this chapter, a default occurs in connection with an agricultura
 
 (3) A person that files a record that the person is not entitled to file under subdivision (a) of Section 9509.
 
-(4) A person that fails to cause the secured party of record to file or send a termination statement as required by subdivision (a) or (c) of Section 9513.
+(4) A person that fails to cause the secured party of record to file
+ or send a termination statement as required by subdivision (a) or (c) of Section 9513.
 
-(5) A person that fails to comply with paragraph (1) of subdivision (b) of Section 9616 and whose failure is part of a pattern, or consistent with a practice, of
- noncompliance.
+(5) A person that fails to comply with paragraph (1) of subdivision (b) of Section 9616 and whose failure is part of a pattern, or consistent with a practice, of noncompliance.
 
 (6) A person that fails to comply with paragraph (2) of subdivision (b) of Section 9616.
 
-(f) A debtor or consumer obligor may recover damages under subdivision (b) and, in addition, five hundred dollars ($500) in each case from a person that, without reasonable cause, fails to comply with a request under Section 9210. A recipient of a request under Section 9210 which never claimed an interest in the collateral or obligations that are the subject of a request under that section has a reasonable excuse for failure to comply with the request within the meaning of this subdivision.
+(f) A debtor or consumer obligor may recover damages under subdivision (b) and, in addition, five hundred dollars ($500) in each case from a person that, without reasonable cause, fails to comply with a request under Section 9210. A recipient of a request under Section 9210 which never claimed an interest in the collateral or obligations that are the subject of a request under
+ that section has a reasonable excuse for failure to comply with the request within the meaning of this subdivision.
 
-(g) If a secured party fails to comply with a request regarding a list of collateral or a statement of account under Section 9210, the secured party may claim a security interest only as shown in the list or statement included
- in the request as against a person that is reasonably misled by the failure.
+(g) If a secured party fails to comply with a request regarding a list of collateral or a statement of account under Section 9210, the secured party may claim a security interest only as shown in the list or statement included in the request as against a person that is reasonably misled by the failure.
 
-(History: Amended (as to be added by Stats. 1999, Ch. 991) by Stats. 2000, Ch. 1003, Sec. 46.   Effective January 1, 2001.   Addition and amendment operative July 1, 2001, by Stats. 1999, Ch. 991, Sec. 75, and Stats. 2000, Ch. 1003, Sec. 56.)
+(History: Amended by Stats. 2026, Ch. 505, Sec. 5.   (AB 501)   Effective January 1, 2027.)
 -------------------------------------------
 
 9626.
