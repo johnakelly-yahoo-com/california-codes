@@ -5,7 +5,7 @@
 
 Source: Official California Legislative Information
         https://downloads.leginfo.legislature.ca.gov/
-Last Updated by State of California: November 07, 2026
+Last Updated by State of California: December 16, 2026
 
 
 ======================================================================
@@ -151,11 +151,48 @@ Whenever used in this code, in specifying or defining the rights of employees of
 (History: Added by Stats. 2016, Ch. 50, Sec. 64.   (SB 1005)   Effective January 1, 2017.)
 -------------------------------------------
 
+20.
+
+(a) (1) Any provision that prohibits discrimination on the basis of sex, discrimination on the basis of gender, or similar discrimination shall also be interpreted as prohibiting sex discrimination, as defined in this section.
+
+(2) In case of a conflict between the provisions of this section and other provisions of this code that set forth the scope of sex discrimination, gender discrimination, or similar discrimination, the provisions
+ that would result in greater protections of individuals based on sex, gender, or similar discrimination shall prevail.
+
+(3) This section shall not be construed to impair or diminish any other civil rights protection that is broader in scope.
+
+(b) For purposes of this section, the following definitions shall apply:
+
+(1) “Discrimination” includes, but is not limited to, harassment.
+
+(2) “Pregnancy or related medical conditions” includes, but is not limited to, childbirth, abortion, lactation, miscarriage, fertility, and contraception.
+
+(3) “Sex discrimination” includes, but is not limited to,
+ discrimination based on any of the following actual or perceived characteristics or actions:
+
+(A) Assigned sex or gender category, including female, male, or nonbinary.
+
+(B) Degree of conformity to sex or gender stereotypes.
+
+(C) Gender, including gender identity, gender expression, and access to, and use of, gender affirming care and other related health care.
+
+(D) Pregnancy or related medical conditions.
+
+(E) Decisionmaking, access to care, or potential or actual use of a drug, device, product, or service relating to pregnancy or related medical conditions.
+
+(F) Sexual orientation.
+
+(G) Variations in sex characteristics, including intersex traits or differences in sex development.
+
+(c) This section reflects the existing protections of Sections 1, 1.1, 7, and 8 of Article I of the California Constitution recognizing the individual rights to pursue and obtain safety, happiness, and privacy, ensuring equal protection of the laws, protecting the ability to enter or pursue a business, profession, vocation, or employment, and protecting an individual’s reproductive freedom. This section shall be liberally construed to effectuate the purposes of these constitutional protections.
+
+(History: Added by Stats. 2026, Ch. 952, Sec. 22.   (AB 2563)   Effective January 1, 2027.)
+-------------------------------------------
+
 
 
 ======================================================================
 
-DIVISION 1. ADMINISTRATION OF MILITARY AND VETERANS AFFAIRS [50. - 91.]
+DIVISION 1. ADMINISTRATION OF MILITARY AND VETERANS AFFAIRS [50. - 92.]
 
 
 
@@ -457,20 +494,18 @@ The Military Department shall provide, at a minimum, one training per year to th
 
 59.
 
-(a) There is in the state government a Governor’s Military Council (council) that shall serve under the direction of the Military Department and consist of members appointed by the Governor. The council shall advise the Governor on efforts to retain military installations and operations within the state that are necessary for the defense of the nation, and to coordinate and focus those efforts.
+(a) There is in the state government a Governor’s Military Council that shall serve under the direction of the Military Department and consist of members appointed by the Governor. The council shall advise the Governor on efforts to retain military installations and operations within the state that are necessary for the defense of the nation, and to coordinate and focus those efforts.
 
-(b) The council shall include, but not be limited to, bipartisan representatives from
- the Senate and Assembly. Senate representatives shall be nominated by the Senate Committee on Rules, and Assembly representatives shall be nominated by the Speaker of the Assembly.
+(b) The council shall include, but not be limited to, bipartisan representatives from the Senate and Assembly. Senate representatives shall be nominated by the Senate Committee on Rules, and Assembly representatives shall be nominated by the Speaker of the Assembly.
 
-(c) This section shall remain in effect only until January 1, 2031, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1,
- 2031, deletes or extends that date.
+(c) This section shall remain in effect only until January 1, 2031, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2031, deletes or extends that date.
 
-(History: Amended by Stats. 2025, Ch. 199, Sec. 1.   (AB 1508)   Effective January 1, 2026.   Repealed as of January 1, 2031, by its own provisions.)
+(History: Amended by Stats. 2026, Ch. 57, Sec. 100.   (SB 1433)   Effective January 1, 2027.   Repealed as of January 1, 2031, by its own provisions.)
 -------------------------------------------
 
 
 
-CHAPTER 2. Department of Veterans Affairs [60. - 91.]
+CHAPTER 2. Department of Veterans Affairs [60. - 92.]
 
 60.
 
@@ -909,11 +944,18 @@ The department may apply to the California Debt Limit Allocation Committee for a
 (History: Added by Stats. 2025, Ch. 644, Sec. 1.   (AB 1509)   Effective January 1, 2026.)
 -------------------------------------------
 
+92.
+
+The department shall publish a link to the abortion.ca.gov internet website on the women veterans resources page of the department’s internet website.
+
+(History: Added by Stats. 2026, Ch. 489, Sec. 5.   (AB 2531)   Effective January 1, 2027.)
+-------------------------------------------
+
 
 
 ======================================================================
 
-DIVISION 2. THE MILITARY FORCES OF THE STATE [100. - 567.]
+DIVISION 2. THE MILITARY FORCES OF THE STATE [100. - 570.]
 
 
 
@@ -2922,22 +2964,37 @@ For the purposes of this chapter, the following definitions apply:
 (5) An annotation in a service member’s record by a creditor or a person engaged in the practice of assembling or evaluating consumer credit information identifying the service member as a member of the active
  militia, as defined in Section 120, or an active or reserve component of the Armed Forces.
 
-(b) A person shall not, in connection with the collection of any obligation, including any debt or payment, falsely claim to be a member or civilian employee of the Armed Forces, a component of the active militia, as defined in Section 120, the Department of Defense, the Department of Homeland Security, or the Military Department, or identify themselves through the use of any military rank, rating, or title.
+(b) A person shall not, in connection with the collection of any obligation, including any debt or payment, falsely claim to be a member or civilian employee of the Armed Forces, a component of the active militia, as defined in Section 120, the United States Department of Defense, the United States Department of Homeland Security, or the Military Department, or identify themselves through the use of any military rank, rating, or title.
 
-(c) A person shall not, in connection with the collection of any obligation, including any debt or payment, from a member of the active militia, as defined in Section 120, or a member of an active or reserve component of the Armed Forces, contact the member’s military unit or chain of command without the written consent of the member given after the obligation becomes due and
- payable.
+(c) A person shall not, in connection with the collection of any obligation, including any debt or payment, from a member of the active militia,
+ as defined in Section 120, or a member of an active or reserve component of the Armed Forces, contact the member’s military unit or chain of command without the written consent of the member given after the obligation becomes due and payable.
 
-(d) A person shall not, in connection with any transaction or any sale of goods or services, electronically access a Common Access Card (CAC) issued to a service member, place or require the placement of such a CAC in a smart card reader, request or request entry of the personal identification number (PIN) associated with such a CAC, or require a service member to log in to any Department of Defense or, in the case of a member of the Coast Guard, Department of Homeland Security computer system. A transaction or sale entered into in violation of this subdivision is void.
+(d) (1) A person shall not, in connection with any transaction or any sale of goods or services, do any of the following:
 
-(e) (1) A person shall not condition the receipt of a military or veteran discount, in any form, on the waiver by a recipient of the discount of any right the person has under state or federal law. Any such waiver is void.
+(A) Electronically
+ access a Common Access Card (CAC) issued to a service member, place or require the placement of such a CAC in a smart card reader, or
+ request or require entry of the personal identification number (PIN) associated with such a
+ CAC.
+
+(B) Require a current or former service member to log in to or share their credentials for accessing any United States Department of
+ Defense, United States Department of Veterans Affairs, or United States Department of Homeland Security computer system.
+
+(C) Access a United States Department of Defense, United States Department of Veterans Affairs, or United States Department of Homeland Security computer system with another person’s credentials.
+
+(2) A transaction or sale entered into or performed
+ in violation of this subdivision is void.
+
+(e) Except as provided in Sections 1984 and 5904 of Title 38 of the United States Code, a person shall not directly or indirectly solicit, contract for, charge, or receive, or attempt to solicit, contract for, charge, or receive, any fee or compensation with respect to the preparation, presentation, or prosecution of any claim for benefits under the laws administered by the United States Department of Veterans Affairs.
+
+(f) (1) A person shall not condition the receipt of a military or veteran discount, in any form, on the waiver by a recipient of the discount of any right the person has under state or federal law. Any such waiver is void.
 
 (2) Any other waiver of a right provided to service members, former service members, or their dependents by this code is void.
 
-(f) Any person violating any provision of this section is liable for actual damages, reasonable attorney’s fees, and costs incurred by the injured party.
+(g) Any person violating any provision of this section is liable for actual damages, reasonable attorney’s fees, and costs incurred by the injured party.
 
-(g) Any person violating any provision of this section is guilty of a misdemeanor, and shall be punishable by imprisonment not to exceed one year or by a fine not to exceed one thousand dollars ($1,000), or both.
+(h) Any person violating any provision of this section is guilty of a misdemeanor, and shall be punishable by imprisonment not to exceed one year or by a fine not to exceed one thousand dollars ($1,000), or both.
 
-(History: Amended by Stats. 2022, Ch. 620, Sec. 4.   (SB 1311)   Effective January 1, 2023.)
+(History: Amended by Stats. 2026, Ch. 1, Sec. 2.   (SB 694)   Effective January 1, 2027.)
 -------------------------------------------
 
 402.
@@ -5260,6 +5317,29 @@ This chapter shall take effect on the day following the day on which the Nationa
 
 
 
+PART 3. Defense of the State [570. - 570.]
+
+570.
+
+(a) Military personnel of another state, territory, or district shall not enter, or cause something to enter, the state to perform military duty or law enforcement functions for another state without the permission of the Governor.
+
+(b) This section does not apply to any of the following:
+
+(1) Military
+ personnel of another state, territory, or district who have been called into active federal service under Title 10 of the United States Code and who are acting under the authority of the President of the United States or the United States Secretary of Defense.
+
+(2) A military compact entered into between one or more states prior to January 1, 2027.
+
+(3) An educational course or training exercise involving military personnel of another state, territory, or district taking place in California.
+
+(c) The Governor may delegate the authority to grant permission to enter the state, as described in subdivision (a), to the
+ Adjutant General.
+
+(History: Added by Stats. 2026, Ch. 329, Sec. 1.   (SB 1354)   Effective January 1, 2027.)
+-------------------------------------------
+
+
+
 ======================================================================
 
 DIVISION 3. EMBLEMS AND DECORATIONS [611. - 649.]
@@ -6167,7 +6247,7 @@ A person shall not advertise, offer, or enter into an agreement with a pension b
 
 
 
-CHAPTER 3.7 Certified California Veteran Service Provider [880. - 885.]
+CHAPTER 3.7 Certified California Veteran Service Provider [880. - 886.]
 
 880.
 
@@ -6253,13 +6333,31 @@ For purposes of certification, the department may accept current certifications 
 
 885.
 
-(a) The department shall establish the Veteran’s Military Discharge Upgrade Grant Program to help fund service providers who, for free or at low cost, will educate veterans about discharge upgrades and assist qualifying veterans in filing discharge upgrade applications.
+(a) The department shall establish the Veteran’s Military Discharge Upgrade Grant Program to help fund service providers who, at no cost, will educate veterans about discharge upgrades and assist qualifying veterans in filing discharge upgrade applications.
 
-(b) The department shall develop criteria, procedures, and accountability measures as may be necessary to implement the grant program. The department may prioritize veteran recipients of the services, such as prioritizing those who are able to demonstrate their less than honorable characterization of service was connected to a mental health condition, traumatic brain injury, sexual assault or harassment, or sexual orientation.
+(b) The department shall develop criteria, procedures, and accountability measures as may be necessary to implement the grant program. The department shall prioritize veteran recipients, regardless of discharge status, who are able to demonstrate their less
+ than honorable characterization of service was connected to a behavioral health condition, traumatic brain injury, sexual assault or harassment, or sexual orientation or who are able to demonstrate their
+ characterization of service was connected to gender identity.
 
 (c) Funding for the grant program is subject to appropriation by the Legislature.
 
-(History: Added by Stats. 2022, Ch. 377, Sec. 1.   (AB 325)   Effective January 1, 2023.)
+(d) The department may adopt regulations as necessary to implement this section.
+
+(History: Amended by Stats. 2026, Ch. 467, Sec. 3.   (AB 1775)   Effective January 1, 2027.)
+-------------------------------------------
+
+886.
+
+(a) The department shall establish the Veteran’s Housing and Supportive Services Grant Program to help fund service providers who, for at no cost, will provide housing supports for veterans.
+
+(b) The department shall develop criteria, procedures, and accountability measures as may be necessary to implement the grant program. The department shall prioritize veteran
+ recipients, regardless of discharge status, who are able to demonstrate their less than honorable characterization of service was connected to a behavioral health condition, traumatic brain injury, sexual assault or harassment, or sexual orientation or who are able to demonstrate their characterization of service was connected to gender identity.
+
+(c) Funding for the grant program is subject to appropriation by the Legislature.
+
+(d) The department may adopt regulations as necessary to implement this section.
+
+(History: Added by Stats. 2026, Ch. 467, Sec. 4.   (AB 1775)   Effective January 1, 2027.)
 -------------------------------------------
 
 
@@ -6719,26 +6817,56 @@ The officers who are charged by law with raising money by taxation for maintaini
 
 970.
 
-(a) The board of supervisors of each county may, but is not required to, appoint, prescribe the qualifications of, and fix the compensation of an officer to be titled “county veterans service officer.” The appointee shall be a veteran.
+(a) The board of supervisors of each county may appoint and fix the compensation of an officer to be titled “county veterans service officer.” The appointee shall be a veteran. A vacancy in the position of county veterans service officer shall be filled within 12 months after the position becomes vacant.
 
-(b) It shall be the duty of the county veterans service officer to administer the aid provided for in this chapter, to investigate all claims, applications, or requests for aid made pursuant to the terms of this chapter, and to perform any other veteran related services as requested by the county board of supervisors.
+(b) Each county may prescribe the qualifications of the county veterans service officer except that:
 
-(c) Notwithstanding subdivision (a), two or
- more counties may jointly establish a single county veterans service office which shall serve all the counties that agree to the joint establishment of that office.
+(1) The appointee shall obtain and maintain accreditation from the Department of Veterans Affairs within nine months after appointment.
 
-(History: Amended by Stats. 2013, Ch. 186, Sec. 5.   (SB 815)   Effective January 1, 2014.)
+(2) The Department of Veterans Affairs shall establish minimum training requirements to obtain and maintain accreditation through the department that, without limitation, would do all of the following:
+
+(A) Identify and, where supported by data, address disparities in access to earned benefits based on race, color, national origin, religion, sex, gender identity, or sexual orientation.
+
+(B) Improve public awareness of free disability claim resources.
+
+(C) Ensure proper data collection to track system improvements.
+
+(c) It shall be the duty of
+ a county veterans service officer to administer the aid provided for in this chapter, investigate all claims, applications, or requests for aid made pursuant to the terms of this chapter, and perform any other veteran-related services as requested by the county board of supervisors.
+
+(d) Notwithstanding subdivision (a), two or more counties may jointly establish a single county veterans service office which shall serve all the counties that agree to the joint establishment of that office.
+
+(History: Amended by Stats. 2026, Ch. 728, Sec. 1.   (AB 2219)   Effective January 1, 2027.)
 -------------------------------------------
 
 971.
 
-(a) The county veterans service officer shall assist every veteran of any war of the United States and every qualified former member, and the dependents of every deceased veteran and every qualified former member, in presenting and pursuing any claim the veteran or the qualified former member may have against the United States and in establishing the veteran’s or qualified former member’s right to any privilege, preference, care, or compensation provided for by the laws of the United States or of this state.
+(a) A county veterans service officer shall assist every veteran of any war of the United States and every qualified former member, and the dependents of every deceased veteran and every qualified former member, in presenting and pursuing a claim the veteran or the qualified former member may have against the United States and in establishing the veteran’s or qualified former member’s right to any privilege, preference, care, or compensation
+ provided for by the laws of the United States or of this state.
 
-(b) The county veterans service officer shall present and pursue claims against the United States referred by any public agency
- pursuant to Section 721.
+(b) A county veterans service officer shall present and pursue claims against the United States referred by a public agency pursuant to Section 721.
 
-(c) For purposes of this section, “qualified former member” means any former member of the United States Armed Forces, who is eligible under federal law to receive any veterans benefit from the United States Department of Veterans Affairs or any other agency of the federal government.
+(c) (1) By no later than January 1,
+ 2029, the Department of Veterans Affairs, in consultation with the California Association of County Veterans Service Officers, shall develop and implement a statewide work queue for appointments, claims assistance, and other services provided to veterans.
 
-(History: Amended by Stats. 2013, Ch. 186, Sec. 6.   (SB 815)   Effective January 1, 2014.)
+(2) By no later than January 1, 2029, the statewide work queue shall be operational and accessible to all county veterans service officers.
+
+(3) The department shall coordinate with the California Association of County Veterans Service Officers in the design,
+ data-sharing protocols, and implementation of the statewide work queue, including integration with existing data systems.
+
+(4) Participation in the statewide work queue shall not negatively impact performance-based funding calculations.
+
+(5) The department shall establish a separate workload unit category for services provided through the statewide work queue.
+
+(d) For purposes of this section, the following terms shall apply:
+
+(1) “Qualified former member” means a former member of the Armed Forces of the United States who is eligible under federal law to receive a veterans benefit from the United States Department of Veterans Affairs or any other agency of the federal government.
+
+(2) “Statewide work queue” means an electronic workload management system under the authority of the department that distributes disability claims and appeals among county veterans services offices across the state, regardless of where the veteran lives.
+
+(e) The department may review, adopt, amend, or repeal guidelines or terms, or both, to implement this article. Any guideline or term reviewed, adopted, amended, or repealed to implement this article is not subject to the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code).
+
+(History: Amended by Stats. 2026, Ch. 728, Sec. 2.   (AB 2219)   Effective January 1, 2027.)
 -------------------------------------------
 
 972.
@@ -6756,17 +6884,66 @@ The officers who are charged by law with raising money by taxation for maintaini
 
 (a) The sum of five hundred thousand dollars ($500,000) is hereby appropriated from the General Fund to the Department of Veterans Affairs for allocation, during the 1989–90 fiscal year, for purposes of funding the activities of county veterans service officers pursuant to this section. Funds for allocation in future years shall be as provided in the annual Budget Act.
 
-(b) Funds shall be disbursed each fiscal year on a pro rata basis to counties that have established and maintain a county veterans service officer in accordance with the staffing level and workload of each county veterans service officer under a formula based upon performance that shall be developed by the Department of Veterans Affairs for these purposes, and that shall allocate county funds in
- any fiscal year for county veterans service officers in an amount not less than the amount allocated in the 1988–89 fiscal year.
+(b) (1) The department, in consultation with the California Association of County Veterans Service Officers, shall develop a service capacity and performance framework to inform funding allocations for county veterans service offices. Before implementing any substantial modification to the funding allocation methodology, the department shall prepare and submit a report to the
+ Legislature, in compliance with Section 9795 of the Government Code, describing the proposed framework and its anticipated fiscal and operational impact.
 
-(c) The department shall annually determine the amount of new or increased monetary benefits paid to eligible veterans by the federal government attributable to the assistance of county veterans service officers. The department shall, on or before October 1 of each year, prepare and transmit its determination for the preceding fiscal year to the Department of Finance and the Legislature. The Department of Finance shall review the department’s determination in time to use the information in the annual Budget Act for the budget of the department for the next fiscal year.
+(2) The service capacity and performance framework shall consider factors, including, but not limited to, each of the following:
 
-(d) (1) The Legislature finds and declares that 50 percent of the amount annually budgeted for county veterans service officers is approximately eleven million
- dollars ($11,000,000). The Legislature further finds and declares that it is an efficient and reasonable use of state funds to increase the annual budget for county veterans service officers if it is justified by the monetary benefits to the state’s veterans attributable to the effort of these officers.
+(A) The size of the veteran population.
 
-(2) It is the intent of the Legislature, after reviewing the department’s determination in subdivision (c), to consider an increase in the annual budget for county veterans service officers in an amount not to exceed five million dollars ($5,000,000), if the monetary benefits to the state’s veterans attributable to the assistance of county veteran service officers justify that increase in the budget.
+(B) Workload activity.
 
-(History: Amended by Stats. 2023, Ch. 694, Sec. 1.   (AB 1566)   Effective January 1, 2024.)
+(C) Geographic access.
+
+(D) Participation rate of veterans at that office.
+
+(E) The value
+ of new or increased federal benefits obtained.
+
+(F) The organizational structure of that office.
+
+(G) Service-related measures that indicate the experience of a veteran receiving services from an office.
+
+(3) The framework developed by the department shall not treat participation in a statewide work queue, as described in Section 971, as a negative metric for a county veterans service office when measuring its performance.
+
+(c) (1) The department shall, by no later than January 1,
+ 2029, and every three years thereafter, prepare a report that analyzes the following data regarding the configuration, structure, and operations of each county veterans service office:
+
+(A) The location of each county veterans service office, including satellite, mobile, and remote capabilities, and their hours of operation including hours for in-person and virtual appointments.
+
+(B) The number of employees in each office, including the number whose primary duties are supporting veterans benefits claims, the number of employees in administrative roles, the number of supervisors, and the number of employees dedicated to outreach or specialized
+ service populations.
+
+(C) The organizational placement of the county veterans service office within the county government structure, and its reporting relationship.
+
+(D) The primary sources of funding supporting the operations of the county veterans service office, including the county general fund support, state allocations, federal grants, and other grant-based or restricted funding streams.
+
+(E) A description of cross-program collaboration and services provided in coordination with employment services, behavioral health services, housing and homelessness programs, justice-involved veteran programs, and other initiatives serving at-risk veteran populations.
+
+(2) The department shall transmit a copy of the report, consistent with Section 9795 of the
+ Government Code, to the Department of Finance, State Department of Health Care Services, California Veterans Board, and to each Member of the Legislature.
+
+(d) Funds shall be disbursed each fiscal year on a pro rata basis to counties that have established and maintain a county veterans service
+ office in accordance with the staffing level and workload of each county veterans service office under a formula based upon performance that shall be developed by the Department of Veterans Affairs for these purposes, and that shall allocate county funds in any fiscal year for county veterans service officers in an amount not less than the amount allocated in the 1988–89 fiscal year.
+
+(e) The department shall annually determine the amount of new or increased monetary benefits paid to eligible veterans by the federal government attributable to the assistance of county veterans service officers. The department shall, on or before October 1 of each year, prepare and transmit its determination for the preceding
+ fiscal year to the Department of Finance and the Legislature. The Department of Finance shall review the department’s determination in time to use the information in the annual Budget Act for the budget of the department for the next fiscal year.
+
+(f) (1) The Legislature finds and declares that 50 percent of the amount annually budgeted for county veterans service officers is approximately eleven million dollars ($11,000,000). The Legislature further finds and declares that it is an efficient and reasonable use of state funds to increase the annual budget for county veterans service officers if it is justified by the monetary benefits to the state’s veterans attributable to the effort of these officers.
+
+(2) It is the intent of the Legislature, after reviewing the department’s determination in subdivision
+ (e), to consider an increase in the annual budget for county veterans service officers in an amount not to exceed five million dollars ($5,000,000), if the monetary benefits to the state’s veterans attributable to the assistance of county veteran service officers justify that increase in the budget.
+
+(History: Amended by Stats. 2026, Ch. 728, Sec. 3.   (AB 2219)   Effective January 1, 2027.)
+-------------------------------------------
+
+972.15.
+
+(a) The department shall, in consultation with the California Association of County Veterans Service Officers, develop a standardized statewide digital survey platform to collect feedback from veterans following appointments or services provided by county veterans service offices. The platform shall be designed to measure access, trust, service effectiveness, and overall experience while minimizing administrative burdens on counties.
+
+(b) The department shall, to the extent feasible, utilize existing reporting mechanisms and data systems to minimize administrative burden on counties.
+
+(History: Added by Stats. 2026, Ch. 728, Sec. 4.   (AB 2219)   Effective January 1, 2027.)
 -------------------------------------------
 
 972.2.
@@ -10112,15 +10289,6 @@ The bonds authorized by this article shall be prepared, executed, issued, sold, 
 
 998.547.
 
-(a) Solely for the purpose of authorizing the issuance and sale pursuant to the State General Obligation Bond Law of the bonds authorized by this article, the Housing for Veterans Finance Committee is hereby created. For purposes of this article, the Housing for Veterans Finance Committee is “the committee” as that term is used in the State General Obligation Bond Law. The committee consists of the Controller, Treasurer, Director of Finance, Secretary of Business, Consumer Services, and Housing, and Secretary of Veterans Affairs, or their designated representatives. The Treasurer shall serve as chairperson of the committee. A majority of the committee may act for the committee.
-
-(b) This section shall become inoperative on July 1, 2026, and, as of January 1, 2026, is repealed.
-
-(History: Amended by Stats. 2026, Ch. 28, Sec. 98.   (SB 170)   Effective June 29, 2026.   Inoperative July 1, 2026, by its own provisions.\n   Repealed as of January 1, 2027, by its own provisions.   See later operative version added by Sec. 99 of Stats. 2026, Ch. 28.)
--------------------------------------------
-
-998.547.
-
 (a) Solely for the purpose of authorizing the issuance and sale pursuant to the State General Obligation Bond Law of the bonds authorized by this article, the Housing for Veterans Finance Committee is hereby created. For purposes of this article, the Housing for Veterans Finance Committee is “the committee” as that term is used in the State General Obligation Bond Law. The committee consists of the Controller, Treasurer, Director of Finance, Secretary of California Housing and Homelessness, and Secretary of Veterans Affairs, or their designated representatives. The Treasurer shall serve as chairperson of the committee. A majority of the committee may act for the committee.
 
 (b) This section shall become operative on July 1,
@@ -10355,7 +10523,7 @@ The Legislature hereby finds and declares that, inasmuch as the proceeds from th
 
 Together with Part 16.1 (commencing with Section 54050) of Division 31 of the Health and Safety Code, this article shall be known, and may be cited, as the Veterans and Affordable Housing Bond Act of 2026.
 
-(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026 election.)
+(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026, election.)
 -------------------------------------------
 
 998.751.
@@ -10372,7 +10540,7 @@ Together with Part 16.1 (commencing with Section 54050) of Division 31 of the He
 
 (b) For purposes of the State General Obligation Bond Law, the Department of Veterans Affairs is designated the “board.”
 
-(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026 election.)
+(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026, election.)
 -------------------------------------------
 
 998.752.
@@ -10391,7 +10559,7 @@ As used herein, the following terms have the following meanings:
 
 (f) “Payment Fund” means the Veterans’ Bonds Payment Fund established by Section 988.6.
 
-(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026 election.)
+(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026, election.)
 -------------------------------------------
 
 998.753.
@@ -10399,7 +10567,7 @@ As used herein, the following terms have the following meanings:
 For the purpose of creating a fund to provide farm and home aid for veterans in accordance with the Veterans’ Farm and Home Purchase Act of 1974 (Article 3.1 (commencing with Section 987.50)), and of all acts amendatory thereof and supplemental thereto, the committee may create a debt or debts, liability or liabilities, of the State of California, in the aggregate amount of not more than one billion two hundred fifty million dollars ($1,250,000,000), not including
  the amount of any refunding bonds issued in accordance with Section 998.762, in the manner provided herein.
 
-(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026 election.)
+(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026, election.)
 -------------------------------------------
 
 998.754.
@@ -10411,7 +10579,7 @@ For the purpose of creating a fund to provide farm and home aid for veterans in 
 (c) On the dates on which funds are to be remitted pursuant to Section 16676 of the Government Code for the payment of debt service on the bonds in each fiscal year, there shall be transferred to the Payment Fund to pay the debt service all of the moneys in the fund, not in excess of the amount of debt service then due and payable. If the moneys transferred on the remittance dates is less than the debt service then due and payable, the balance remaining unpaid shall
  be transferred to the General Fund out of the fund as soon as it shall become available, together with interest thereon from the remittance date until paid, at the same rate of interest as borne by the bonds, compounded semiannually. Notwithstanding any other provision of law to the contrary, this subdivision shall apply to all veterans’ farm and home purchase bond acts pursuant to this chapter. This subdivision does not grant any lien on the fund, the Payment Fund, or the moneys therein to the holders of any bonds issued under this article. For the purposes of this subdivision, “debt service” means the principal (whether due at maturity, by redemption, or acceleration), premium, if any, or interest payable on any date with respect to any series of bonds. This subdivision shall not apply, however, in the case of any debt service that is payable from the proceeds of any refunding bonds.
 
-(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026 election.)
+(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026, election.)
 -------------------------------------------
 
 998.755.
@@ -10423,7 +10591,7 @@ Notwithstanding Section 13340 of the Government Code, there is hereby continuous
 
 (b) That sum necessary to carry out Section 998.756.
 
-(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026 election.)
+(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026, election.)
 -------------------------------------------
 
 998.756.
@@ -10431,7 +10599,7 @@ Notwithstanding Section 13340 of the Government Code, there is hereby continuous
 For the purposes of this article, the Director of Finance may authorize the withdrawal from the General Fund of a sum of moneys not to exceed the amount of the unsold bonds which have been authorized by the committee to be sold pursuant to this article, excluding any refunding bonds authorized pursuant to Section 998.762, less any amount loaned pursuant to Section 998.757 and not yet repaid and any amount withdrawn pursuant to this section and not yet returned to
  the General Fund. Any sums withdrawn shall be deposited into the fund. Any moneys made available under this section to the board shall be returned by the board to the General Fund, plus the interest that the amounts would have earned in the Pooled Money Investment Account, from the sale of bonds for the purpose of carrying out this article.
 
-(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026 election.)
+(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026, election.)
 -------------------------------------------
 
 998.757.
@@ -10439,7 +10607,7 @@ For the purposes of this article, the Director of Finance may authorize the with
 The board may request the Pooled Money Investment Board to make a loan from the Pooled Money Investment Account, in accordance with Section 16312 of the Government Code, for the purposes of carrying out this article, less any amount withdrawn pursuant to Section 998.756 and not yet returned to the General Fund. The amount of the request shall not exceed the amount of unsold bonds which the committee has, by resolution, authorized to be sold for the purpose of
  carrying out this article, excluding any refunding bonds authorized pursuant to Section 998.762, less any amount loaned pursuant to this section and not yet repaid and any amount withdrawn pursuant to Section 998.756 and not yet returned to the General Fund. The board shall execute whatever documents are required by the Pooled Money Investment Board to obtain and repay the loan. Any amounts loaned shall be deposited into the fund to be allocated by the board in accordance with this article.
 
-(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026 election.)
+(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026, election.)
 -------------------------------------------
 
 998.758.
@@ -10447,7 +10615,7 @@ The board may request the Pooled Money Investment Board to make a loan from the 
 Upon request of the board, supported by a statement of its plans and projects approved by the Governor, the committee shall determine by resolution whether or not it is necessary or desirable to issue any bonds authorized pursuant to this article in order to carry out the board’s plans and projects, and, if so, the amount of bonds to be issued and sold. Successive issues of bonds may be authorized and sold to carry out these plans and projects, progressively, and
  it is not necessary that all the bonds be issued or sold at any one time.
 
-(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026 election.)
+(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026, election.)
 -------------------------------------------
 
 998.759.
@@ -10457,7 +10625,7 @@ Upon request of the board, supported by a statement of its plans and projects ap
 
 (b) The Division of Farm and Home Purchases shall reimburse the public accountant for these services out of any moneys that the division may have available on deposit with the Treasurer.
 
-(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026 election.)
+(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026, election.)
 -------------------------------------------
 
 998.760.
@@ -10467,7 +10635,7 @@ Upon request of the board, supported by a statement of its plans and projects ap
 (b) Whenever the committee deems
  it necessary for an effective sale of the bonds, the committee may authorize the Treasurer to sell any issue of bonds at less than their par value, notwithstanding Section 16754 of the Government Code. However, the discount on the bonds shall not exceed 3 percent of the par value thereof.
 
-(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026 election.)
+(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026, election.)
 -------------------------------------------
 
 998.761.
@@ -10475,7 +10643,7 @@ Upon request of the board, supported by a statement of its plans and projects ap
 Out of the first moneys realized from the sale of bonds as provided herein, there shall be redeposited into the General Obligation Bond Expense Revolving Fund, established by Section 16724.5 of the Government Code, the amount of all expenditures made for the purposes specified in that section, and the moneys may be used for the same purpose and repaid in the same manner whenever additional bond sales are made. All moneys deposited in the fund that are derived from
  premium and accrued interest on bonds sold pursuant to this article shall be reserved in the fund and shall be available for transfer to the General Fund as a credit to expenditures for bond interest, except that amounts derived from premium may be reserved and used to pay costs of bond issuance prior to any transfer to the General Fund.
 
-(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026 election.)
+(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026, election.)
 -------------------------------------------
 
 998.762.
@@ -10483,7 +10651,7 @@ Out of the first moneys realized from the sale of bonds as provided herein, ther
 Any bonds issued and sold pursuant to this article may be refunded in accordance with Article 6 (commencing with Section 16780) of Chapter 4 of Part 3 of Division 4 of Title 2 of the Government Code. The approval of the voters for the issuance of bonds pursuant to this article includes approval for the issuance of bonds issued to refund bonds originally issued under this article or any previously issued refunding bonds. Any bond refunded with the proceeds of
  refunding bonds as authorized by this section may be legally defeased to the extent permitted by law in the manner and to the extent set forth in the resolution, as amended from time to time, authorizing that refunded bond.
 
-(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026 election.)
+(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026, election.)
 -------------------------------------------
 
 998.763.
@@ -10491,7 +10659,7 @@ Any bonds issued and sold pursuant to this article may be refunded in accordance
 Notwithstanding any provision of the State General Obligation Bond Law or this article, if the Treasurer sells bonds pursuant to this article for which bond counsel has issued an opinion to the effect that the interest on the bonds is excludable from gross income for purposes of federal income tax purposes, subject to any conditions that may be designated, or otherwise entitled to any federal tax advantage, the Treasurer may maintain separate accounts for the
  investment of bond proceeds and for the earnings on those proceeds, and may use or direct those proceeds or earnings to pay any rebate, penalty, or other payment required by federal law or take any other action with respect to the investment and use of bond proceeds required or permitted pursuant to federal law necessary or desirable to maintain the tax-exempt status of the bonds or to obtain any other advantage pursuant to federal law on behalf of the funds of this state.
 
-(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026 election.)
+(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026, election.)
 -------------------------------------------
 
 998.764.
@@ -10499,7 +10667,7 @@ Notwithstanding any provision of the State General Obligation Bond Law or this a
 The proceeds from the sale of bonds authorized by this article are not “proceeds of taxes” as that term is used in Article XIIIB of the California Constitution, and the disbursement of these proceeds is not subject to the limitations imposed by Article XIIIB. “Declaration of Intent” proceeds of the bonds, in an amount not to exceed the principal amount of bonds authorized to be issued by this article (excluding any
  refunding bonds issued pursuant to Section 998.762), are expected to be and may be used to reimburse any lawfully available source used to pay costs of projects or programs (including funds of particular state departments or agencies that may be spent on costs of those projects or programs) authorized pursuant to this article and paid after November 3, 2026, provided, however, any costs that are to be reimbursed from proceeds of bonds shall not have been paid from the proceeds of any other indebtedness unless that prior indebtedness will be retired with the proceeds of the bonds.
 
-(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026 election.)
+(History: Added by Stats. 2026, Ch. 16, Sec. 3.   (SB 417)   Effective Nov. 4, 2026.    Approved at the Nov. 3, 2026, election.)
 -------------------------------------------
 
 
